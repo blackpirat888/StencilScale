@@ -1,0 +1,27 @@
+# StencilScale 1:1
+
+> Offline mobile app (iPhone, iPad, Android) by Colibri Labs that turns a photo or finished sketch into a clean stencil, cut mask or pattern and prints it at true physical size (1:1) through AirPrint / Android Print or as a PDF. No account, no ads, no analytics, no tracking. 2 complete projects free, then Lifetime Pro for $14.99 once (no subscription).
+
+Package: app.colibrilabs.stencilscale · Developer: individual developer trading as Colibri Labs, Republic of Kazakhstan
+
+## Four domains
+- Tattoo · Thermal: auto transfer mirror with a double-mirror letters check; hollow-black guard (dark 5x5 mm blocks over 60 % become a 1.0 mm wall + 1.5 mm hatch); line floor 0.25 mm at 203 dpi / 0.17 mm at 300 dpi; 90/100/110 % ladder on one sheet.
+- Auto · Moto: straight print; cut masks with 2.5 mm auto-bridges; centre line and X/Y level cross; Left + Right pair in one PDF counts as 1 project; grid up to 4x4.
+- Wall · Graffiti XL: floating-island detection (inside of O, A, R, B, 8), two-support auto-bridges 2.0-6.0 mm (3.5 mm default), tap to add/remove; up to 6x6 sheets (about 1.67 x 2.41 m on A3, 1.57 x 2.48 m on Tabloid); Sheet 0 assembly map; blank sheets skipped.
+- Workshop (leather, wood, stained glass, embroidery, EVA cosplay): scale by two points A-B with a 4x loupe; fixed cut line widths 0.25 / 0.35 / 0.80 / 1.60 mm; Toner/Iron mirror switch; free reprint of any single sheet.
+
+## Flow (4 screens)
+Home (calibration status, SPECIMEN demo, import from Photos, Files or Android Share) -> Contour -> True 1:1 size & orientation -> Paper, kx/ky, sheet grid and PDF.
+
+## Printing accuracy
+Prints that come out 4-6 % small are the "Fit to page" setting. Print the free calibration sheet, measure the 100.0 x 200.0 mm frame, enter X and Y; the app stores kx = X/100 and ky = Y/200 per printer. Every PDF carries a 50.0 x 50.0 mm control square.
+
+## Pages
+- [Home](https://blackpirat888.github.io/StencilScale/)
+- [Download](https://blackpirat888.github.io/StencilScale/get/)
+- [Free printer calibration tool (works offline in a browser)](https://blackpirat888.github.io/StencilScale/calibration/)
+- [Privacy Policy](https://blackpirat888.github.io/StencilScale/legal/#privacy) · [RU](https://blackpirat888.github.io/StencilScale/legal/#privacy-ru)
+- [Terms of Use](https://blackpirat888.github.io/StencilScale/legal/#terms) · [RU](https://blackpirat888.github.io/StencilScale/legal/#terms-ru)
+
+## Not in v1.0
+Text-to-image AI, vector CAD/DXF export, seamless roll printing, multi-layer colour stencils.
