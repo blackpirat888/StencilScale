@@ -8,7 +8,7 @@
 **Трафареты и лекала 1:1 · Авто-мостики · Склейка PDF до 6×6 листов**
 
 
-[Home](https://blackpirat888.github.io/StencilScale/) · [Download](https://blackpirat888.github.io/StencilScale/get/) · [1:1 calibration](https://blackpirat888.github.io/StencilScale/calibration/) · [Privacy](https://blackpirat888.github.io/StencilScale/legal/#privacy) · [Terms](https://blackpirat888.github.io/StencilScale/legal/#terms)
+[Home](https://blackpirat888.github.io/StencilScale/?lang=en) · [Download](https://blackpirat888.github.io/StencilScale/get/?lang=en) · [1:1 calibration](https://blackpirat888.github.io/StencilScale/calibration/?lang=en) · [Privacy](https://blackpirat888.github.io/StencilScale/legal/?lang=en#privacy) · [Terms](https://blackpirat888.github.io/StencilScale/legal/?lang=en#terms)
 
 [Главная](https://blackpirat888.github.io/StencilScale/?lang=ru) · [Скачать](https://blackpirat888.github.io/StencilScale/get/?lang=ru) · [Калибровка 1:1](https://blackpirat888.github.io/StencilScale/calibration/?lang=ru) · [Конфиденциальность](https://blackpirat888.github.io/StencilScale/legal/#privacy-ru) · [Условия](https://blackpirat888.github.io/StencilScale/legal/#terms-ru)
 </div>
