@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printer Printing Smaller Than Actual Size? Fix 3–6% Shrinkage (Windows, Mac, iOS, Android)</title>
+<meta name="description" content="Step-by-step checklist to stop Windows, macOS Preview, iPhone AirPrint, and Android Default Print Service from shrinking 1:1 stencils and templates by 3–6%.">
+<link rel="canonical" href="https://blackpirat888.github.io/StencilScale/print-actual-size/">
+<style>
+  body{margin:0 auto;max-width:740px;padding:5vw;color:#18242e;background:#faf8f2;font:18px/1.58 system-ui,sans-serif}
+  a{color:#006257;text-underline-offset:4px}
+  nav,footer{font-size:15px;padding:18px 0;border-bottom:1px solid #cec6b6}
+  footer{border-bottom:none;border-top:1px solid #cec6b6;margin-top:36px}
+  h1{font-size:clamp(30px,5.2vw,48px);letter-spacing:-.03em;line-height:1.08}
+  h2{margin-top:30px;font-size:23px;line-height:1.25}
+  .lead{border-left:4px solid #c9a451;padding-left:18px;font-size:20px}
+  .cta{display:inline-block;background:#00564b;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin-top:12px}
+</style>
+</head>
+<body>
+<nav><a href="https://blackpirat888.github.io/">Colibri Labs</a> / <a href="https://blackpirat888.github.io/StencilScale/">StencilScale 1:1</a> / Print Actual Size Guide</nav>
+<article>
+  <h1>Why is my printer printing 3–6% smaller than actual size?</h1>
+  <p class="lead">Almost every consumer printer reserves a 4–6 mm unprintable hardware border. When a PDF dialog defaults to <strong>Fit</strong>, it shrinks the entire 210 × 297 mm (A4) or 8.5 × 11 in (Letter) page inside those margins — costing you 3–6% of physical dimension.</p>
+
+  <h2>How to lock 100% scale by platform</h2>
+  <ul>
+    <li><strong>Windows (Chrome / Edge / Acrobat Reader):</strong> Open <em>More settings → Scale → Custom (100%)</em> or <em>Actual Size</em>, and disable <em>Fit to printable area</em>.</li>
+    <li><strong>macOS Preview:</strong> In the Print dialog, select <em>Scale: 100%</em> (do not leave <em>Scale to Fit → Print Entire Image</em> selected) and confirm paper size matches the PDF (`A4` vs `US Letter`).</li>
+    <li><strong>iPhone &amp; iPad (AirPrint) and Android:</strong> Native mobile print sheets rarely expose a custom X/Y scale slider! If AirPrint shrinks your PDF, bake your measured `kx / ky` hardware compensation directly into the PDF geometry before sending it to the printer.</li>
+  </ul>
+
+  <h2>Verify with a physical ruler in 60 seconds</h2>
+  <p>Print our single-page 100.0 × 200.0 mm reference frame first and measure both axes with a steel ruler before printing multi-sheet stencils.</p>
+  <p><a class="cta" href="https://blackpirat888.github.io/StencilScale/calibration/">Open Free 100 × 200 mm Calibration PDF Tool</a></p>
+</article>
+<footer>Colibri Labs · Offline-first utilities for makers and field pros.</footer>
+</body>
+</html>

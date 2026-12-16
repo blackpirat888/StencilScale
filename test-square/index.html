@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Pattern Test Square Wrong Size? 1-Inch &amp; 100 mm Scale Calculator</title>
+<meta name="description" content="Measured 0.94 in instead of 1 inch or 95 mm instead of 100 mm on your sewing or leather PDF pattern? Calculate exact printer scale correction offline in your browser.">
+<link rel="canonical" href="https://blackpirat888.github.io/StencilScale/test-square/">
+<style>
+  body{margin:0 auto;max-width:740px;padding:5vw;color:#18242e;background:#faf8f2;font:18px/1.58 system-ui,sans-serif}
+  a{color:#006257;text-underline-offset:4px}
+  nav,footer{font-size:15px;padding:18px 0;border-bottom:1px solid #cec6b6}
+  footer{border-bottom:none;border-top:1px solid #cec6b6;margin-top:36px}
+  h1{font-size:clamp(30px,5.2vw,48px);letter-spacing:-.03em;line-height:1.08}
+  h2{margin-top:32px;font-size:23px;line-height:1.25}
+  .lead{border-left:4px solid #c9a451;padding-left:18px;font-size:20px}
+  .calc{background:#fff;border:1px solid #d6cfc2;border-radius:12px;padding:20px;margin:24px 0}
+  .row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+  label{display:flex;flex-direction:column;font-size:15px;font-weight:600;flex:1;min-width:180px}
+  input,select{margin-top:6px;padding:10px;font-size:17px;border:1px solid #b8b0a0;border-radius:8px}
+  .res{background:#eef5f3;padding:14px 16px;border-radius:8px;font-size:17px;margin-top:10px}
+  .cta{display:inline-block;background:#00564b;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin-top:12px}
+</style>
+</head>
+<body>
+<nav><a href="https://blackpirat888.github.io/">Colibri Labs</a> / <a href="https://blackpirat888.github.io/StencilScale/">StencilScale 1:1</a> / Test Square Calculator</nav>
+<article>
+  <h1>Why did my PDF pattern test square print the wrong size?</h1>
+  <p class="lead">When a 1-inch test square measures 0.94–0.97 in (or a 100 mm square prints at 94–97 mm), your PDF viewer or mobile AirPrint dialog silently applied <strong>Fit to Printable Area</strong> instead of <strong>Actual Size (100%)</strong>.</p>
+
+  <div class="calc">
+    <h2 style="margin-top:0">Instant Test Square Scale Diagnostic</h2>
+    <div class="row">
+      <label>Expected Square Size
+        <input id="exp" type="number" step="0.01" value="100" oninput="calc()">
+      </label>
+      <label>Measured on Paper (Steel Ruler)
+        <input id="meas" type="number" step="0.01" value="95.5" oninput="calc()">
+      </label>
+      <label>Unit
+        <select id="unit" onchange="setUnit()">
+          <option value="mm">Millimeters (100 mm)</option>
+          <option value="in">Inches (1.00 in)</option>
+        </select>
+      </label>
+    </div>
+    <div id="out" class="res"></div>
+  </div>
+
+  <h2>3 checks before wasting paper on a full pattern</h2>
+  <ol>
+    <li><strong>Match paper standard first:</strong> Printing an A4 PDF on US Letter with Fit enabled shrinks height to ~94%. Printing US Letter on A4 shrinks width to ~97%.</li>
+    <li><strong>Disable Fit / Shrink Oversized Pages:</strong> Select <em>Actual Size</em> or <em>Custom Scale: 100%</em> in Adobe Reader, macOS Preview, or desktop browser print settings.</li>
+    <li><strong>Check both X and Y axes:</strong> Some inkjet feed rollers stretch or compress vertical feed by 0.5–1.5% independently of horizontal width. Single-number zoom cannot fix asymmetric drift.</li>
+  </ol>
+
+  <p><a class="cta" href="https://blackpirat888.github.io/StencilScale/calibration/">Download Free 2-Axis 100 × 200 mm Calibration PDF</a></p>
+</article>
+<footer>Colibri Labs · Zero uploads · All calculations run locally in your browser.</footer>
+<script>
+function setUnit(){
+  const u = document.getElementById('unit').value;
+  document.getElementById('exp').value = (u === 'in') ? '1.00' : '100';
+  document.getElementById('meas').value = (u === 'in') ? '0.95' : '95.5';
+  calc();
+}
+function calc(){
+  const exp = parseFloat(document.getElementById('exp').value);
+  const meas = parseFloat(document.getElementById('meas').value);
+  const out = document.getElementById('out');
+  if(!exp || !meas || exp <= 0 || meas <= 0){ out.textContent = 'Enter positive numbers above.'; return; }
+  const ratio = (meas / exp) * 100;
+  const fix = (exp / meas) * 100;
+  const diff = (meas - exp).toFixed(2);
+  const u = document.getElementById('unit').value;
+  out.innerHTML = '<strong>Printed at ' + ratio.toFixed(2) + '%</strong> (delta: ' + diff + ' ' + u + '). ' +
+    'If Actual Size (100%) still produces this measurement, set custom print scale to <strong>' + fix.toFixed(2) + '%</strong> — or test both X and Y axes with our 100 × 200 mm sheet below.';
+}
+calc();
+</script>
+</body>
+</html>
