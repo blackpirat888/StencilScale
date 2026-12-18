@@ -34,15 +34,15 @@ Switch domains at the top at any time — your custom dimensions, reference poin
 
 ### 01　Projects · Проекты
 
-Choose EN or RU and Dark Onyx or Warm Daylight. Switch languages and themes offline in one tap. Open the built-in SPECIMEN demo for free, import from Photos, Files or Procreate Share, and reprint any finished project or single sheet at zero quota cost.
+Choose EN or RU and Dark Onyx or Warm Daylight. Switch languages and themes offline in one tap. Open the built-in SPECIMEN demo for free, manage multiple calibrated printer profiles, import from Camera (still photo), Photos, Files or Procreate Share, and reprint any finished project or single sheet at zero quota cost.
 
-Выберите EN или RU и тёмную или светлую тему. Язык и тема меняются офлайн в одно касание. Откройте встроенный демо-проект SPECIMEN бесплатно, импортируйте эскиз из Фото, Файлов или Procreate, повторяйте весь проект или один лист без расхода квоты.
+Выберите EN или RU и тёмную или светлую тему. Язык и тема меняются офлайн в одно касание. Откройте встроенный демо-проект SPECIMEN бесплатно, сохраняйте профили нескольких принтеров, импортируйте эскиз с Камеры (фото), из Фото, Файлов или Procreate, повторяйте весь проект или один лист без расхода квоты.
 
 ### 02　Contour & Bridges · Контур и мостики
 
-Pick Photo to Contour or Clean Lines and trim blank margins by ink edge. Enable Hollow-Black thermal protection for tattoo paper, or inspect ruby-highlighted floating islands and tap on screen to add or remove holding bridges. Hold to compare Before and After.
+Optionally remove table background with on-device AI (keeping full-frame ruler coordinates intact for 2-point A—B scaling), pick Photo to Contour or Clean Lines and trim blank margins by ink edge. Enable Hollow-Black thermal protection for tattoo paper, or inspect ruby-highlighted floating islands and tap on screen to add or remove holding bridges. Hold to compare Before and After.
 
-Выберите «Фото → Контур» или «Готовые линии» и обрежьте пустые поля по краю рисунка. Включите термопредохранитель для тату-бумаги либо проверьте подсвеченные красным выпадающие островки, добавляя или убирая мостики касанием пальца. Удержание показывает «До / После».
+При необходимости уберите фон стола локальным ИИ (сохраняя полный кадр с линейкой для масштаба по 2 точкам A—B), выберите «Фото → Контур» или «Готовые линии» и обрежьте пустые поля по краю рисунка. Включите термопредохранитель для тату-бумаги либо проверьте подсвеченные красным выпадающие островки, добавляя или убирая мостики касанием пальца. Удержание показывает «До / После».
 
 ### 03　True 1:1 Size · Размер 1:1
 
@@ -62,7 +62,7 @@ Choose A4, US Letter, Legal 14", A3 or Tabloid 11×17", shift seams away from fi
 |---|---|---|
 | SQLite + Local Masks | Sketches, masks and PDFs stay on your device. No studio cloud sync. | Эскизы, маски и PDF остаются на устройстве. Облака студии нет. |
 | SHA-256 Frozen PDF | Verifies issued PDFs on disk and reprints single sheets like C4 offline. | Проверяет целостность готового PDF и допечатывает отдельные листы офлайн. |
-| Zero EXIF & No Camera | No Camera, Microphone, GPS Location or Ad ID permissions. | Без доступа к Камере, Микрофону, Геолокации и рекламному идентификатору. |
+| Zero EXIF & Optional Still Camera | Camera is requested only on tap for still photos (no video or mic). On-device AI cutout runs locally (Apple Vision / Google ML Kit). No GPS Location or Ad ID. | Камера запрашивается только по нажатию для фотоснимка (без видео и микрофона). ИИ-вырезка фона работает локально (Apple Vision / Google ML Kit). Без геолокации и рекламного ID. |
 | Android | `allowBackup="false"` · device-transfer extraction disabled | Облачный автобэкап и фоновый перенос данных отключены. |
 | iOS & iPadOS | `Documents` excluded from iCloud Backup · `NSPrivacyTracking = false` | Папка проектов исключена из iCloud Backup, трекинг отключён. |
 

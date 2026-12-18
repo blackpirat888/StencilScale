@@ -11,7 +11,7 @@ Package: app.colibrilabs.stencilscale · Developer: individual developer trading
 - Workshop (leather, wood, stained glass, embroidery, EVA cosplay): scale by two points A-B with a 4x loupe; fixed cut line widths 0.25 / 0.35 / 0.80 / 1.60 mm; Toner/Iron mirror switch; free reprint of any single sheet.
 
 ## Flow (4 screens)
-Home (calibration status, SPECIMEN demo, import from Photos, Files or Android Share) -> Contour -> True 1:1 size & orientation -> Paper, kx/ky, sheet grid and PDF.
+Home (multi-printer calibration profiles, SPECIMEN demo, import from Camera still photo, Photos, Files or Android Share, voluntary 1-tap Lifetime Pro unlock) -> Contour (optional on-device AI background cutout via Apple Vision / Google ML Kit preserving 1:1 ruler coordinates, XDoG contour, islands & bridges) -> True 1:1 size & orientation (mm/in or 2-point A-B ruler scaling on full raw photo + gold contour frame) -> Paper, kx/ky, sheet grid and PDF.
 
 ## Printing accuracy
 Prints that come out 4-6 % small are the "Fit to page" setting. Print the free calibration sheet, measure the 100.0 x 200.0 mm frame, enter X and Y; the app stores kx = X/100 and ky = Y/200 per printer. Every PDF carries a 50.0 x 50.0 mm control square.
