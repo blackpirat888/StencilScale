@@ -8,9 +8,15 @@
 **Трафареты и лекала 1:1 · Авто-мостики · Склейка PDF до 6×6 листов**
 
 
-[Home](https://blackpirat888.github.io/StencilScale/?lang=en) · [Download](https://blackpirat888.github.io/StencilScale/get/?lang=en) · [1:1 calibration](https://blackpirat888.github.io/StencilScale/calibration/?lang=en) · [Privacy](https://blackpirat888.github.io/StencilScale/legal/?lang=en#privacy) · [Terms](https://blackpirat888.github.io/StencilScale/legal/?lang=en#terms)
+<p>
+  <a href="https://apps.apple.com/app/id6849062784"><img src="https://img.shields.io/badge/App_Store-Download_v1.0-E5C158?style=for-the-badge&logo=apple&logoColor=090A0D&labelColor=12151E" alt="Download on the App Store"></a>
+  <a href="https://blackpirat888.github.io/StencilScale/get/"><img src="https://img.shields.io/badge/iOS_%26_Android-Get_App-10B981?style=for-the-badge&logo=googleplay&logoColor=090A0D&labelColor=12151E" alt="Get StencilScale 1:1"></a>
+  <a href="https://blackpirat888.github.io/StencilScale/calibration/"><img src="https://img.shields.io/badge/Free_Web_Tool-1%3A1_Calibration-52A89E?style=for-the-badge&labelColor=12151E" alt="Free 1:1 Printer Calibration Tool"></a>
+</p>
 
-[Главная](https://blackpirat888.github.io/StencilScale/?lang=ru) · [Скачать](https://blackpirat888.github.io/StencilScale/get/?lang=ru) · [Калибровка 1:1](https://blackpirat888.github.io/StencilScale/calibration/?lang=ru) · [Конфиденциальность](https://blackpirat888.github.io/StencilScale/legal/#privacy-ru) · [Условия](https://blackpirat888.github.io/StencilScale/legal/#terms-ru)
+[App Store](https://apps.apple.com/app/id6849062784) · [Home](https://blackpirat888.github.io/StencilScale/?lang=en) · [Download](https://blackpirat888.github.io/StencilScale/get/?lang=en) · [1:1 calibration](https://blackpirat888.github.io/StencilScale/calibration/?lang=en) · [Privacy](https://blackpirat888.github.io/StencilScale/legal/?lang=en#privacy) · [Terms](https://blackpirat888.github.io/StencilScale/legal/?lang=en#terms)
+
+[App Store](https://apps.apple.com/app/id6849062784) · [Главная](https://blackpirat888.github.io/StencilScale/?lang=ru) · [Скачать](https://blackpirat888.github.io/StencilScale/get/?lang=ru) · [Калибровка 1:1](https://blackpirat888.github.io/StencilScale/calibration/?lang=ru) · [Конфиденциальность](https://blackpirat888.github.io/StencilScale/legal/#privacy-ru) · [Условия](https://blackpirat888.github.io/StencilScale/legal/#terms-ru)
 </div>
 
 Turn a photo, blueprint or Procreate sketch into a clean stencil, cut mask or pattern and print it at exact 1:1 physical size offline. No account, ads, watermarks or subscription.
@@ -79,6 +85,6 @@ Export important PDFs separately before changing devices. Restoring Pro restores
 
 Google Play or the App Store shows the final local price and taxes before purchase. Точную цену в местной валюте и налоги покажет Google Play или App Store перед покупкой.
 
-`app.colibrilabs.stencilscale` · `stencilscale_lifetime_pro`
+`id6849062784` (Apple App Store) · `app.colibrilabs.stencilscale` · `stencilscale_lifetime_pro`
 
 **[Colibri Labs](https://blackpirat888.github.io/)** · Republic of Kazakhstan / Республика Казахстан · [blackpirat888@gmail.com](mailto:blackpirat888@gmail.com)
