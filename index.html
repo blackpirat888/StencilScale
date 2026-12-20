@@ -101,11 +101,52 @@ footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer a{color:var(--muted);text-decoration:none;margin-right:16px}footer a:hover{color:var(--text)}
 @media(max-width:920px){.hero,.stage,.tour,.grid2{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.passport{border-left:0;border-top:1px solid var(--line)}nav.main{display:none}}
 @media(max-width:560px){.grid4{grid-template-columns:1fr}.tabs button{font-size:12px}}
+
+html[lang="ru"] .cl-en, html:not([lang="ru"]) .cl-ru { display: none !important; }
+.cl-hub-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 6px 12px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 750; text-decoration: none;
+  color: var(--gold); background: var(--surf);
+  border: 1px solid var(--line); transition: 0.15s ease;
+}
+.cl-hub-pill:hover { border-color: var(--gold); }
+.cl-eco {
+  margin: 28px auto 12px; padding: 22px; border-radius: 22px;
+  background: var(--surf); border: 1px solid var(--line); color: var(--text);
+}
+.cl-eco-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
+}
+.cl-eco-kicker {
+  font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--green); display: block; margin-bottom: 4px;
+}
+.cl-eco-title { margin: 0; font-size: 20px; line-height: 1.25; color: var(--text); }
+.cl-eco-cta {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 10px 16px; border-radius: 12px; font-size: 13.5px; font-weight: 800;
+  text-decoration: none; color: var(--onGold); background: var(--gold);
+  white-space: nowrap;
+}
+.cl-eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.cl-eco-card {
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 14px; border-radius: 15px; text-decoration: none;
+  background: var(--card); border: 1px solid var(--line); color: var(--text); transition: 0.15s ease;
+}
+.cl-eco-card:hover { border-color: var(--gold); transform: translateY(-2px); }
+.cl-eco-card strong { font-size: 15px; color: var(--gold); display: block; margin-bottom: 5px; }
+.cl-eco-card span { font-size: 13px; line-height: 1.45; color: var(--muted); display: block; }
+.cl-eco-tag { margin-top: 9px; font-size: 11.5px; font-weight: 800; color: var(--green); display: inline-block; }
+@media (max-width: 720px) { .cl-eco-grid { grid-template-columns: 1fr; } }
+
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" width="38" height="38">StencilScale 1:1</a>
+  <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" width="38" height="38">StencilScale 1:1</a><a class="cl-hub-pill" href="https://blackpirat888.github.io/" target="_blank" rel="noopener"><span class="cl-en">All Colibri Tools · 8 ↗</span><span class="cl-ru">Все проекты · 8 ↗</span></a></div>
   <nav class="main">
     <a href="#spheres"><span lang="en">4 domains</span><span lang="ru">4 сферы</span></a>
     <a href="#tour"><span lang="en">How it works</span><span lang="ru">Как работает</span></a>
@@ -255,6 +296,50 @@ footer a{color:var(--muted);text-decoration:none;margin-right:16px}footer a:hove
   <details><summary><span lang="en">What counts as one of the 2 free projects?</span><span lang="ru">Что считается одним из 2 бесплатных проектов?</span></summary><p><span lang="en">One user project the first time its PDF is written and verified — a whole 6×6 wall with its assembly map or a Left + Right pair is still one. Re-exporting the same project, SPECIMEN, the test sheet and reprinting a sheet are free.</span><span lang="ru">Один пользовательский проект при первой успешной записи PDF — вся стена 6×6 с картой сборки или пара бортов тоже один. Повторный экспорт того же проекта, SPECIMEN, тестовый лист и допечатка листа бесплатны.</span></p></details>
   <details><summary><span lang="en">Can I import from Procreate?</span><span lang="ru">Можно импортировать из Procreate?</span></summary><p><span lang="en">Yes: export a PNG or JPG and open it from Photos or Files, or share it to StencilScale on Android. Auto-Trim measures the real size from the edge of the ink, not from the empty canvas.</span><span lang="ru">Да: экспортируйте PNG или JPG и откройте из Фото или Файлов, на Android — через «Поделиться». Auto-Trim считает размер по краю рисунка, а не по пустому холсту.</span></p></details>
 </div></section>
+<div class="wrap"><aside class="cl-eco" aria-label="Colibri Labs Ecosystem">
+  <div class="cl-eco-top">
+    <div>
+      <span class="cl-eco-kicker">
+        <span class="cl-en">COLIBRI LABS · 100% OFFLINE-FIRST ECOSYSTEM</span>
+        <span class="cl-ru">COLIBRI LABS · ЭКОСИСТЕМА АВТОНОМНЫХ УТИЛИТ</span>
+      </span>
+      <h2 class="cl-eco-title">
+        <span class="cl-en">Explore Other Privacy-First Tools by Colibri Labs</span>
+        <span class="cl-ru">Другие офлайн-инструменты студии Colibri Labs</span>
+      </h2>
+    </div>
+    <a class="cl-eco-cta" href="https://blackpirat888.github.io/" target="_blank" rel="noopener">
+      <span class="cl-en">All 8 Colibri Labs Projects →</span>
+      <span class="cl-ru">Все 8 проектов Colibri Labs →</span>
+    </a>
+  </div>
+  <div class="cl-eco-grid">
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/CakeStencil/" target="_blank" rel="noopener">
+      <div>
+        <strong>CakeStencil 1:1</strong>
+        <span class="cl-en">1:1 cookie batches, curved cake arcs, Lambeth strips &amp; multi-pan recipe scaler.</span>
+        <span class="cl-ru">Именные пряники 1:1, дуги на торт, лента Lambeth и пересчёт теста и крема.</span>
+      </div>
+      <b class="cl-eco-tag"><span class="cl-en">Free Web Studio ($0) ↗</span><span class="cl-ru">Веб-студия ($0) ↗</span></b>
+    </a>
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/OnSitePair/" target="_blank" rel="noopener">
+      <div>
+        <strong>OnSite Pair</strong>
+        <span class="cl-en">Offline Before/After angle-matched photo proof &amp; client-signed SHA-256 PDF acts.</span>
+        <span class="cl-ru">Фотофиксация «До/После» с совмещением ракурса и подписанный PDF-акт приёмки.</span>
+      </div>
+      <b class="cl-eco-tag"><span class="cl-en">App + Free 4:5 Tool ↗</span><span class="cl-ru">Приложение + 4:5 фото ↗</span></b>
+    </a>
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/spoolfit/" target="_blank" rel="noopener">
+      <div>
+        <strong>SpoolFit 3D</strong>
+        <span class="cl-en">Exact subset-DP print queue planner across leftover 3D filament spools.</span>
+        <span class="cl-ru">Точная раскладка очереди 3D-печати по остаткам катушек филамента без обрыва.</span>
+      </div>
+      <b class="cl-eco-tag"><span class="cl-en">Free 3D Tool ($0) ↗</span><span class="cl-ru">Бесплатно ($0) ↗</span></b>
+    </a>
+  </div>
+</aside></div>
 </main>
 
 <footer><div class="wrap cols">
