@@ -54,9 +54,9 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 34px;text-align:center}f
       <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg>
       <span><b>App Store</b><small id="iosSub"><span lang="en">iPhone &amp; iPad · Available now</span><span lang="ru">iPhone и iPad · Доступно в App Store</span></small></span>
     </a>
-    <a class="store" id="play" href="https://play.google.com/store/apps/details?id=app.colibrilabs.stencilscale" rel="noopener">
+    <a class="store soon" id="play" aria-disabled="true">
       <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#10B981" d="M4 2.5v19l10-9.5z"/><path fill="#06B6D4" d="M14 12l3.2 3.1L5.3 21.9z"/><path fill="#E5C158" d="M14 12l3.2-3.1L5.3 2.1z"/><path fill="#F43F5E" d="M17.2 8.9L21 11c.9.5.9 1.5 0 2l-3.8 2.1L14 12z"/></svg>
-      <span><b>Google Play</b><small><span lang="en">Android 7.0 and newer</span><span lang="ru">Android 7.0 и новее</span></small></span>
+      <span><b>Google Play</b><small id="playSub"><span lang="en">Android · Closed Beta (Coming soon)</span><span lang="ru">Android · Закрытый тест (скоро выход)</span></small></span>
     </a>
     <a class="store" id="calib" href="../calibration/index.html">
       <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#E5C158" stroke-width="2"/><path d="M3 8h3M3 12h5M3 16h3M8 3v3M12 3v5M16 3v3" stroke="#E5C158" stroke-width="2"/></svg>
@@ -65,12 +65,13 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 34px;text-align:center}f
   </div>
   <p class="note"><span lang="en">The exact price in your local currency and any taxes are shown by the store before you buy.</span><span lang="ru">Точная цена в местной валюте и налоги показываются магазином перед покупкой.</span></p>
 </div></main>
-<footer><a href="../index.html">StencilScale 1:1</a>·<a href="../legal/index.html#privacy" data-legal="privacy"><span lang="en">Privacy &amp; support</span><span lang="ru">Конфиденциальность и поддержка</span></a>·<a href="../legal/index.html#terms" data-legal="terms"><span lang="en">Terms</span><span lang="ru">Условия</span></a></footer>
+<footer><a href="https://blackpirat888.github.io/"><span lang="en">All Apps ↗</span><span lang="ru">Все приложения ↗</span></a>·<a href="../index.html">StencilScale 1:1</a>·<a href="../legal/index.html#privacy" data-legal="privacy"><span lang="en">Privacy &amp; support</span><span lang="ru">Конфиденциальность и поддержка</span></a>·<a href="../legal/index.html#terms" data-legal="terms"><span lang="en">Terms</span><span lang="ru">Условия</span></a></footer>
 <script>
 (function(){
 "use strict";
 /* Fill IOS_APP_ID (digits only) once Apple approves the app; the button switches automatically. */
 var IOS_APP_ID="6849062784";
+var ANDROID_LIVE=false; /* Flip to true once Google Play Production is live */
 var PACKAGE="app.colibrilabs.stencilscale";
 var D=document.documentElement;
 function $(i){return document.getElementById(i);}
@@ -79,17 +80,26 @@ var q;try{q=new URLSearchParams(location.search);}catch(e){q=null;}
 var KEYS=["utm_source","utm_medium","utm_campaign","utm_term","utm_content","ct"];
 var utm=[];if(q)KEYS.forEach(function(k){var v=q.get(k);if(v)utm.push(k+"="+encodeURIComponent(v.slice(0,100)));});
 var play=$("play");
-if(play){var href="https://play.google.com/store/apps/details?id="+PACKAGE;if(utm.length)href+="&referrer="+encodeURIComponent(utm.join("&"));play.setAttribute("href",href);}
+if(play&&ANDROID_LIVE){
+  var href="https://play.google.com/store/apps/details?id="+PACKAGE;if(utm.length)href+="&referrer="+encodeURIComponent(utm.join("&"));
+  play.setAttribute("href",href);play.setAttribute("target","_blank");play.setAttribute("rel","noopener");
+  play.classList.remove("soon");play.removeAttribute("aria-disabled");
+  var psub=$("playSub");if(psub)psub.innerHTML='<span lang="en">Android 7.0 and newer · Available now</span><span lang="ru">Android 7.0 и новее · Доступно в Google Play</span>';
+}
 var ios=$("ios");
 if(ios&&/^\d{6,}$/.test(IOS_APP_ID)){
-  var ct=q&&q.get("ct")?"?ct="+encodeURIComponent(q.get("ct").slice(0,40)):"";
+  var ctVal=q&&(q.get("ct")||q.get("utm_campaign"));
+  var ct=ctVal?"?ct="+encodeURIComponent(ctVal.slice(0,40))+"&mt=8":"";
   ios.setAttribute("href","https://apps.apple.com/app/id"+IOS_APP_ID+ct);
   ios.classList.remove("soon");ios.removeAttribute("aria-disabled");
   var sub=$("iosSub");if(sub)sub.innerHTML='<span lang="en">iPhone &amp; iPad · Available now</span><span lang="ru">iPhone и iPad · Доступно в App Store</span>';
 }
 var calib=$("calib");if(calib&&utm.length)calib.setAttribute("href","../calibration/index.html?"+utm.join("&"));
 var ua=navigator.userAgent||"",isAndroid=/Android/i.test(ua);
-if(isAndroid&&play){if(ios)ios.classList.remove("primary");play.classList.add("primary");}else if(ios&&!ios.classList.contains("soon")){ios.classList.add("primary");}
+if(isAndroid){
+  if(ANDROID_LIVE&&play){if(ios)ios.classList.remove("primary");play.classList.add("primary");}
+  else if(calib){if(ios)ios.classList.remove("primary");calib.classList.add("primary");}
+}else if(ios&&!ios.classList.contains("soon")){ios.classList.add("primary");}
 function sync(){
   document.querySelectorAll("#langSeg button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-lang")===D.lang?"true":"false");});
   var light=D.classList.contains("light");
