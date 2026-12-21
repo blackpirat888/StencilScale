@@ -16,6 +16,10 @@
   <a href="https://blackpirat888.github.io/StencilScale/legal/"><img src="https://img.shields.io/badge/LEGAL-PRIVACY_%26_TERMS-243D33?style=for-the-badge&labelColor=111615" alt="Privacy Policy & Terms" /></a>
 </p>
 
+<p>
+  🌐 <b>Site &amp; 1:1 Calibration Tool in 7 Languages:</b> <a href="https://blackpirat888.github.io/StencilScale/">English</a> · <a href="https://blackpirat888.github.io/StencilScale/ru/">Русский</a> · <a href="https://blackpirat888.github.io/StencilScale/de/">Deutsch</a> · <a href="https://blackpirat888.github.io/StencilScale/es/">Español</a> · <a href="https://blackpirat888.github.io/StencilScale/zh/">简体中文</a> · <a href="https://blackpirat888.github.io/StencilScale/ja/">日本語</a> · <a href="https://blackpirat888.github.io/StencilScale/ko/">한국어</a>
+</p>
+
 ---
 
 ### Ecosystem & Store Links
@@ -24,8 +28,8 @@
 | :--- | :--- | :--- | :--- |
 | **StencilScale 1:1** *(iOS & iPadOS)* | iPhone & iPad (`app.colibrilabs.stencilscale`) | 🟢 **Live on App Store** *(2 free projects · `$14.99` once)* | [https://apps.apple.com/app/id6849062784](https://apps.apple.com/app/id6849062784) |
 | **StencilScale 1:1** *(Android)* | Android (`app.colibrilabs.stencilscale`) | 🟡 **Closed Beta** *(14-day testing phase)* | [Release Status (`/StencilScale/get/`)](https://blackpirat888.github.io/StencilScale/get/) |
-| **1:1 Printer Calibration & Grid Tool** | Desktop & Mobile Browser (`EN` / `RU`) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/StencilScale/calibration/](https://blackpirat888.github.io/StencilScale/calibration/) |
-| **Official Product Landing Page** | Bilingual Overview & Guides (`EN` / `RU`) | 🟢 **Live** | [https://blackpirat888.github.io/StencilScale/](https://blackpirat888.github.io/StencilScale/) |
+| **1:1 Printer Calibration & Grid Tool** | Desktop & Mobile Browser (`7` UI Languages) | 🟢 **Live (`$0` Free)** | [EN](https://blackpirat888.github.io/StencilScale/calibration/) · [RU](https://blackpirat888.github.io/StencilScale/ru/calibration/) · [DE](https://blackpirat888.github.io/StencilScale/de/calibration/) · [ES](https://blackpirat888.github.io/StencilScale/es/calibration/) · [中文](https://blackpirat888.github.io/StencilScale/zh/calibration/) · [日本語](https://blackpirat888.github.io/StencilScale/ja/calibration/) · [한국어](https://blackpirat888.github.io/StencilScale/ko/calibration/) |
+| **Official Product Landing Page** | 7-Language Overview & Guides | 🟢 **Live** | [EN](https://blackpirat888.github.io/StencilScale/) · [RU](https://blackpirat888.github.io/StencilScale/ru/) · [DE](https://blackpirat888.github.io/StencilScale/de/) · [ES](https://blackpirat888.github.io/StencilScale/es/) · [中文](https://blackpirat888.github.io/StencilScale/zh/) · [日本語](https://blackpirat888.github.io/StencilScale/ja/) · [한국어](https://blackpirat888.github.io/StencilScale/ko/) |
 | **Official Legal Page** | Privacy Policy & Terms (`EN` / `RU`) | 🟢 **Live** | [https://blackpirat888.github.io/StencilScale/legal/](https://blackpirat888.github.io/StencilScale/legal/) |
 
 ---
@@ -62,7 +66,7 @@
 ### Support & Colibri Labs Ecosystem
 
 - **Colibri Labs Studio Hub (All Apps ↗):** [https://blackpirat888.github.io/](https://blackpirat888.github.io/)
-- **Companion Free Scale Check:** [PaperScale 100×100 mm PDF Standard (EN / RU / DE / ES)](https://blackpirat888.github.io/paperscale/)
+- **Companion Free Scale Check:** [PaperScale 100×100 mm PDF Standard (7 Languages)](https://blackpirat888.github.io/paperscale/)
 - **Developer Support:** [blackpirat888@gmail.com](mailto:blackpirat888@gmail.com)
 
 © 2026–2027 **Colibri Labs**. All rights reserved.

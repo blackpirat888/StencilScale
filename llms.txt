@@ -1,28 +1,17 @@
-# StencilScale 1:1
+# StencilScale 1:1 — True-Size Stencils, Auto-Bridges & 6×6 Tiled PDF
 
-> Offline mobile app (iPhone, iPad, Android) by Colibri Labs that turns a photo or finished sketch into a clean stencil, cut mask or pattern and prints it at true physical size (1:1) through AirPrint / Android Print or as a PDF. No account, no ads, no analytics, no tracking. 2 complete projects free, then Lifetime Pro for $14.99 once (no subscription).
+> Offline mobile app (iPhone, iPad, Android) by Colibri Labs that turns a photo or finished sketch into a clean stencil, cut mask or pattern and prints it at true physical size (1:1) through AirPrint / Android Print or as a PDF. No account, no ads, no analytics, no tracking. 2 complete projects free, then Lifetime Pro for $14.99 once (no subscription). Web ecosystem & calibration tools available in 7 languages: EN, RU, DE, ES, ZH-Hans, JA, KO.
 
-Apple App Store: https://apps.apple.com/app/id6849062784 (App ID: 6849062784, Live v1.0) · Package: app.colibrilabs.stencilscale · Developer: individual developer trading as Colibri Labs, Republic of Kazakhstan
+Apple App Store: https://apps.apple.com/app/id6849062784 (App ID: 6849062784, Live v1.0) · Package: app.colibrilabs.stencilscale · Developer: Colibri Labs, Republic of Kazakhstan
 
-## Four domains
-- Tattoo · Thermal: auto transfer mirror with a double-mirror letters check; hollow-black guard (dark 5x5 mm blocks over 60 % become a 1.0 mm wall + 1.5 mm hatch); line floor 0.25 mm at 203 dpi / 0.17 mm at 300 dpi; 90/100/110 % ladder on one sheet.
-- Auto · Moto: straight print; cut masks with 2.5 mm auto-bridges; centre line and X/Y level cross; Left + Right pair in one PDF counts as 1 project; grid up to 4x4.
-- Wall · Graffiti XL: floating-island detection (inside of O, A, R, B, 8), two-support auto-bridges 2.0-6.0 mm (3.5 mm default), tap to add/remove; up to 6x6 sheets (about 1.67 x 2.41 m on A3, 1.57 x 2.48 m on Tabloid); Sheet 0 assembly map; blank sheets skipped.
-- Workshop (leather, wood, stained glass, embroidery, EVA cosplay): scale by two points A-B with a 4x loupe; fixed cut line widths 0.25 / 0.35 / 0.80 / 1.60 mm; Toner/Iron mirror switch; free reprint of any single sheet.
+## Official 7-Language Product Pages
+- [English](https://blackpirat888.github.io/StencilScale/) · [Русский](https://blackpirat888.github.io/StencilScale/ru/) · [Deutsch](https://blackpirat888.github.io/StencilScale/de/) · [Español](https://blackpirat888.github.io/StencilScale/es/) · [简体中文](https://blackpirat888.github.io/StencilScale/zh/) · [日本語](https://blackpirat888.github.io/StencilScale/ja/) · [한국어](https://blackpirat888.github.io/StencilScale/ko/)
 
-## Flow (4 screens)
-Home (multi-printer calibration profiles, SPECIMEN demo, import from Camera still photo, Photos, Files or Android Share, voluntary 1-tap Lifetime Pro unlock) -> Contour (optional on-device AI background cutout via Apple Vision / Google ML Kit preserving 1:1 ruler coordinates, XDoG contour, islands & bridges) -> True 1:1 size & orientation (mm/in or 2-point A-B ruler scaling on full raw photo + gold contour frame) -> Paper, kx/ky, sheet grid and PDF.
+## Free 1:1 Printer Calibration (kx / ky) & 6×6 Wall Planner (7 Languages)
+- [Calibration Tool (EN)](https://blackpirat888.github.io/StencilScale/calibration/) · [RU](https://blackpirat888.github.io/StencilScale/ru/calibration/) · [DE](https://blackpirat888.github.io/StencilScale/de/calibration/) · [ES](https://blackpirat888.github.io/StencilScale/es/calibration/) · [中文](https://blackpirat888.github.io/StencilScale/zh/calibration/) · [日本語](https://blackpirat888.github.io/StencilScale/ja/calibration/) · [한국어](https://blackpirat888.github.io/StencilScale/ko/calibration/)
+- [1-Inch & 100 mm Test Square Scale Calculator](https://blackpirat888.github.io/StencilScale/test-square/)
+- [Guide: Fix 3–6% Printer Shrinkage on Windows, Mac, AirPrint & Android](https://blackpirat888.github.io/StencilScale/print-actual-size/)
+- [Download & Platform Status](https://blackpirat888.github.io/StencilScale/get/)
+- [Privacy Policy & Terms of Use](https://blackpirat888.github.io/StencilScale/legal/)
 
-## Printing accuracy
-Prints that come out 4-6 % small are the "Fit to page" setting. Print the free calibration sheet, measure the 100.0 x 200.0 mm frame, enter X and Y; the app stores kx = X/100 and ky = Y/200 per printer. Every PDF carries a 50.0 x 50.0 mm control square.
-
-## Pages
-- [Home](https://blackpirat888.github.io/StencilScale/)
-- [Download on the App Store (iPhone & iPad)](https://apps.apple.com/app/id6849062784)
-- [Download Page (iOS & Android)](https://blackpirat888.github.io/StencilScale/get/)
-- [Free printer calibration tool (works offline in a browser)](https://blackpirat888.github.io/StencilScale/calibration/)
-- [Privacy Policy](https://blackpirat888.github.io/StencilScale/legal/#privacy) · [RU](https://blackpirat888.github.io/StencilScale/legal/#privacy-ru)
-- [Terms of Use](https://blackpirat888.github.io/StencilScale/legal/#terms) · [RU](https://blackpirat888.github.io/StencilScale/legal/#terms-ru)
-
-## Not in v1.0
-Text-to-image AI, vector CAD/DXF export, seamless roll printing, multi-layer colour stencils.
+Support: blackpirat888@gmail.com

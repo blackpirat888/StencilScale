@@ -1,39 +1,86 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Printer Printing Smaller Than Actual Size? Fix 3–6% Shrinkage (Windows, Mac, iOS, Android)</title>
-<meta name="description" content="Step-by-step checklist to stop Windows, macOS Preview, iPhone AirPrint, and Android Default Print Service from shrinking 1:1 stencils and templates by 3–6%.">
+<meta name="description" content="Almost every consumer printer reserves a 4–6 mm unprintable hardware border. When a PDF dialog defaults to Fit, it shrinks the entire A4 or US Letter page inside those margins — costing you 3–6% of physical dimension.">
 <link rel="canonical" href="https://blackpirat888.github.io/StencilScale/print-actual-size/">
+<link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/StencilScale/print-actual-size/?lang=en">
+<link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/StencilScale/print-actual-size/?lang=ru">
+<link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/StencilScale/print-actual-size/?lang=de">
+<link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/StencilScale/print-actual-size/?lang=es">
+<link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/StencilScale/print-actual-size/?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/StencilScale/print-actual-size/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/StencilScale/print-actual-size/?lang=ko">
+<link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/StencilScale/print-actual-size/">
+<link rel="icon" href="../assets/icon-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Why is my printer printing 3–6% smaller than actual size?", "url": "https://blackpirat888.github.io/StencilScale/print-actual-size/", "description": "Almost every consumer printer reserves a 4–6 mm unprintable hardware border. When a PDF dialog defaults to Fit, it shrinks the entire A4 or US Letter page inside those margins — costing you 3–6% of physical dimension.", "inLanguage": ["en", "ru", "de", "es", "zh-Hans", "ja", "ko"], "publisher": {"@type": "Organization", "name": "Colibri Labs", "url": "https://blackpirat888.github.io/"}}</script>
 <style>
-  body{margin:0 auto;max-width:740px;padding:5vw;color:#18242e;background:#faf8f2;font:18px/1.58 system-ui,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0 auto;max-width:780px;padding:4vw 5vw;color:#18242e;background:#faf8f2;font:17.5px/1.6 system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans","Malgun Gothic",sans-serif}
   a{color:#006257;text-underline-offset:4px}
-  nav,footer{font-size:15px;padding:18px 0;border-bottom:1px solid #cec6b6}
-  footer{border-bottom:none;border-top:1px solid #cec6b6;margin-top:36px}
-  h1{font-size:clamp(30px,5.2vw,48px);letter-spacing:-.03em;line-height:1.08}
-  h2{margin-top:30px;font-size:23px;line-height:1.25}
-  .lead{border-left:4px solid #c9a451;padding-left:18px;font-size:20px}
-  .cta{display:inline-block;background:#00564b;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin-top:12px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #cec6b6}
+  .seg{display:flex;gap:3px;background:#ece7da;border:1px solid #d4ccb8;border-radius:999px;padding:3px;flex-wrap:wrap}
+  .seg button{border:0;background:none;padding:5px 9px;border-radius:999px;font:700 12.5px/1.2 inherit;color:#42525e;cursor:pointer}
+  .seg button[aria-pressed=true]{background:#00564b;color:#fff}
+  footer{font-size:15px;padding:18px 0;border-top:1px solid #cec6b6;margin-top:36px}
+  h1{font-size:clamp(28px,5vw,46px);letter-spacing:-.03em;line-height:1.1;margin:24px 0 16px}
+  h2{margin-top:30px;font-size:22px;line-height:1.25}
+  .lead{border-left:4px solid #c9a451;padding-left:18px;font-size:19px}
+  .cta{display:inline-block;background:#00564b;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:650;margin-top:12px}
 </style>
 </head>
 <body>
-<nav><a href="https://blackpirat888.github.io/">Colibri Labs</a> / <a href="https://blackpirat888.github.io/StencilScale/">StencilScale 1:1</a> / Print Actual Size Guide</nav>
+<header>
+  <div style="font-size:15px"><a id="hubCrumb" href="https://blackpirat888.github.io/">Colibri Labs</a> / <a id="homeCrumb" href="../index.html">StencilScale 1:1</a></div>
+  <div class="seg" role="group" aria-label="Language" id="langSeg"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button><button type="button" data-lang="de" aria-pressed="false">DE</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="ko" aria-pressed="false">한국어</button></div>
+</header>
 <article>
-  <h1>Why is my printer printing 3–6% smaller than actual size?</h1>
-  <p class="lead">Almost every consumer printer reserves a 4–6 mm unprintable hardware border. When a PDF dialog defaults to <strong>Fit</strong>, it shrinks the entire 210 × 297 mm (A4) or 8.5 × 11 in (Letter) page inside those margins — costing you 3–6% of physical dimension.</p>
-
-  <h2>How to lock 100% scale by platform</h2>
+  <h1 id="h1Txt">Why is my printer printing 3–6% smaller than actual size?</h1>
+  <p class="lead" id="leadTxt">Almost every consumer printer reserves a 4–6 mm unprintable hardware border. When a PDF dialog defaults to Fit, it shrinks the entire A4 or US Letter page inside those margins — costing you 3–6% of physical dimension.</p>
+  <h2 id="h2_1">How to lock 100% scale by platform</h2>
   <ul>
-    <li><strong>Windows (Chrome / Edge / Acrobat Reader):</strong> Open <em>More settings → Scale → Custom (100%)</em> or <em>Actual Size</em>, and disable <em>Fit to printable area</em>.</li>
-    <li><strong>macOS Preview:</strong> In the Print dialog, select <em>Scale: 100%</em> (do not leave <em>Scale to Fit → Print Entire Image</em> selected) and confirm paper size matches the PDF (`A4` vs `US Letter`).</li>
-    <li><strong>iPhone &amp; iPad (AirPrint) and Android:</strong> Native mobile print sheets rarely expose a custom X/Y scale slider! If AirPrint shrinks your PDF, bake your measured `kx / ky` hardware compensation directly into the PDF geometry before sending it to the printer.</li>
+    <li id="p_win">Windows (Chrome / Edge / Acrobat Reader): Open More settings → Scale → Custom (100%) or Actual Size, and turn OFF Fit to printable area.</li>
+    <li id="p_mac">macOS Preview: Select Scale: 100% (do not leave Scale to Fit selected) and confirm paper size matches the PDF (A4 vs US Letter).</li>
+    <li id="p_mob">iPhone / iPad (AirPrint) &amp; Android: Mobile system print sheets rarely expose a custom X/Y scale slider! If AirPrint shrinks your PDF, StencilScale 1:1 bakes your measured kx / ky hardware compensation directly into the PDF geometry.</li>
   </ul>
-
-  <h2>Verify with a physical ruler in 60 seconds</h2>
-  <p>Print our single-page 100.0 × 200.0 mm reference frame first and measure both axes with a steel ruler before printing multi-sheet stencils.</p>
-  <p><a class="cta" href="https://blackpirat888.github.io/StencilScale/calibration/">Open Free 100 × 200 mm Calibration PDF Tool</a></p>
+  <h2 id="h2_2">Verify with a steel ruler in 60 seconds</h2>
+  <p id="p_ver">Print our single-page 100.0 × 200.0 mm reference frame first and measure both axes before printing multi-sheet stencils.</p>
+  <p><a class="cta" id="ctaBtn" href="../calibration/index.html">Open Free 100 × 200 mm Calibration PDF Tool →</a></p>
 </article>
-<footer>Colibri Labs · Offline-first utilities for makers and field pros.</footer>
+<footer>Colibri Labs · <a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></footer>
+<script>
+(function(){
+  const A={"en": {"title": "Printer Printing Smaller Than Actual Size? Fix 3–6% Shrinkage (Windows, Mac, iOS, Android)", "h1": "Why is my printer printing 3–6% smaller than actual size?", "lead": "Almost every consumer printer reserves a 4–6 mm unprintable hardware border. When a PDF dialog defaults to Fit, it shrinks the entire A4 or US Letter page inside those margins — costing you 3–6% of physical dimension.", "h2_1": "How to lock 100% scale by platform", "p_win": "Windows (Chrome / Edge / Acrobat Reader): Open More settings → Scale → Custom (100%) or Actual Size, and turn OFF Fit to printable area.", "p_mac": "macOS Preview: Select Scale: 100% (do not leave Scale to Fit selected) and confirm paper size matches the PDF (A4 vs US Letter).", "p_mob": "iPhone / iPad (AirPrint) & Android: Mobile system print sheets rarely expose a custom X/Y scale slider! If AirPrint shrinks your PDF, StencilScale 1:1 bakes your measured kx / ky hardware compensation directly into the PDF geometry.", "h2_2": "Verify with a steel ruler in 60 seconds", "p_ver": "Print our single-page 100.0 × 200.0 mm reference frame first and measure both axes before printing multi-sheet stencils.", "cta": "Open Free 100 × 200 mm Calibration PDF Tool →"}, "ru": {"title": "Принтер печатает меньше реального размера? Убираем усадку 3–6% (Windows, Mac, iOS, Android)", "h1": "Почему принтер печатает на 3–6% меньше реального масштаба?", "lead": "Почти каждый бытовой принтер оставляет аппаратные поля 4–6 мм. Когда в окне печати по умолчанию активно «Подогнать (Fit)», весь лист A4 или Letter сжимается внутрь этих полей — съедая 3–6% размера.", "h2_1": "Как зафиксировать масштаб 100% на каждой системе", "p_win": "Windows (Chrome / Edge / Acrobat Reader): откройте Дополнительные настройки → Масштаб → Другой (100%) или «Реальный размер», отключив подгонку под область печати.", "p_mac": "macOS Просмотр (Preview): выберите «Масштаб: 100%» вместо «Масштабировать по размеру листа» и проверьте совпадение формата бумаги (A4 или US Letter).", "p_mob": "iPhone / iPad (AirPrint) и Android: системное меню телефона почти никогда не даёт ползунок масштаба! Если AirPrint уменьшает лист, StencilScale 1:1 вшивает вашу аппаратную поправку kx / ky прямо в геометрию PDF.", "h2_2": "Проверка металлической линейкой за 60 секунд", "p_ver": "Сначала распечатайте одностраничную рамку 100.0 × 200.0 мм и замерьте обе оси перед печатью крупных трафаретов.", "cta": "Открыть бесплатный калибровочный PDF 100 × 200 мм →"}, "de": {"title": "Drucker druckt zu klein? 3–6 % Schrumpfung beheben (Windows, Mac, iOS, Android)", "h1": "Warum druckt mein Drucker 3–6 % kleiner als die Originalgröße?", "lead": "Fast jeder Drucker reserviert 4–6 mm unbedruckbaren Rand. Steht der PDF-Dialog auf „Anpassen (Fit)“, schrumpft die gesamte A4- oder Letter-Seite um 3–6 %.", "h2_1": "So erzwingen Sie 100 % Originalgröße je System", "p_win": "Windows (Chrome / Edge / Acrobat): Weitere Einstellungen → Skalierung → Benutzerdefiniert (100 %) bzw. „Tatsächliche Größe“ wählen.", "p_mac": "macOS Vorschau: „Größe: 100 %“ aktivieren (nicht „An Bildgröße anpassen“) und A4 vs. US Letter prüfen.", "p_mob": "iPhone / iPad (AirPrint) & Android: Mobile Druckmenüs bieten kaum Skalierungsregler — StencilScale 1:1 rechnet Ihre gemessene kx/ky-Korrektur direkt vorab in das PDF ein.", "h2_2": "In 60 Sekunden mit dem Stahllineal prüfen", "p_ver": "Drucken Sie zuerst den 100,0 × 200,0 mm Referenzrahmen und messen Sie X und Y nach.", "cta": "Kostenloses 100 × 200 mm Kalibrier-PDF öffnen →"}, "es": {"title": "¿La impresora imprime más pequeño que el tamaño real? Corrija el 3–6 % (Windows, Mac, iOS, Android)", "h1": "¿Por qué mi impresora reduce un 3–6 % el tamaño real?", "lead": "Casi toda impresora reserva un borde físico no imprimible de 4–6 mm. Cuando el diálogo PDF activa «Ajustar (Fit)», encoge toda la hoja A4 o Carta un 3–6 %.", "h2_1": "Cómo fijar escala 100 % en cada plataforma", "p_win": "Windows (Chrome / Edge / Acrobat): Más ajustes → Escala → Personalizado (100 %) o «Tamaño real», desactivando ajustar al área.", "p_mac": "macOS Vista Previa: elija «Escala: 100 %» y verifique que el papel coincida con el PDF (A4 o Carta).", "p_mob": "iPhone / iPad (AirPrint) y Android: los menús móviles rara vez permiten ajustar porcentaje; StencilScale 1:1 integra la compensación kx / ky directamente en el PDF.", "h2_2": "Verifique con regla metálica en 60 segundos", "p_ver": "Imprima primero nuestro marco vectorial de 100,0 × 200,0 mm y compruebe ambos ejes.", "cta": "Abrir herramienta PDF gratuita de calibración 100 × 200 mm →"}, "zh": {"title": "打印机打出来比实际尺寸小 3–6%？全平台 100% 原尺寸设置指南 (Windows, Mac, iOS, Android)", "h1": "为什么打印机打出来的图纸总是比实际尺寸小 3–6%？", "lead": "几乎所有家用与办公打印机四周都留有 4–6 mm 的物理不可打印白边。当打印对话框默认勾选“适应页面（Fit）”时，整张 A4 或 Letter 页面会被二次缩小塞进白边内，直接损失 3–6% 的物理尺寸。", "h2_1": "各平台锁定 100% 原尺寸打印方法", "p_win": "Windows（Chrome / Edge / Acrobat Reader）：展开“更多设置 → 缩放 → 自定义 (100%)”或勾选“实际大小”，关闭“适应可打印区域”。", "p_mac": "macOS 预览（Preview）：在打印面板中点选“缩放比例：100%”（切勿停留在“缩放以适应页面”），并确认纸盒规格与 PDF 一致（A4 或 Letter）。", "p_mob": "iPhone / iPad（隔空打印 AirPrint）与 Android：手机系统打印菜单几乎不提供自定义百分比滑块！若手机直连打印仍发生缩水，StencilScale 1:1 会将实测 kx / ky 硬件补偿直接预烘焙进 PDF 坐标中。", "h2_2": "60 秒钢尺快速核验", "p_ver": "在批量打印多页模板前，先打印单页 100.0 × 200.0 mm 基准框测量水平与垂直双轴。", "cta": "打开免费 100 × 200 mm 打印机校准 PDF 工具 →"}, "ja": {"title": "実寸より 3〜6% 小さく印刷される原因と 100% 等倍印刷の設定方法 (Windows, Mac, iOS, Android)", "h1": "なぜプリンターで印刷すると実寸より 3〜6% 小さくなるのか？", "lead": "ほとんどの家庭用・業務用プリンターには周囲 4〜6 mm の印刷不可領域があります。印刷設定が初期値の「用紙に合わせる（Fit）」になっていると、ページ全体がその内側に縮小され 3〜6% 寸法が狂います。", "h2_1": "OS別・100% 実寸スケールを固定する手順", "p_win": "Windows (Chrome / Edge / Acrobat Reader)：詳細設定 → 倍率 → カスタム（100%）または「実際のサイズ」を選び、印刷可能領域に合わせるをオフにします。", "p_mac": "macOS プレビュー：プリント画面で「倍率: 100%」を選択し（「用紙サイズに合わせる」を外す）、A4 / Letter の用紙設定を一致させます。", "p_mob": "iPhone / iPad (AirPrint) ＆ Android：スマホの標準印刷シートには倍率スライダーがありません。AirPrint 等で縮小される場合でも、StencilScale 1:1 なら実測した kx / ky 補正値を PDF 座標へ直接焼き込めます。", "h2_2": "金尺を使って60秒で実寸チェック", "p_ver": "本番の大型ステンシルを刷る前に、1ページの 100.0 × 200.0 mm 基準フレームで縦横を確認しましょう。", "cta": "無料の 100 × 200 mm 校正 PDF ツールを開く →"}, "ko": {"title": "프린터 출력물이 실제 크기보다 3~6% 작게 나올 때 100% 정사이즈 고정법 (Windows, Mac, iOS, Android)", "h1": "왜 프린터로 뽑으면 원래 치수보다 3~6% 작게 인쇄될까요?", "lead": "거의 모든 프린터는 가장자리에 4~6 mm의 인쇄 불가 하드웨어 여백을 둡니다. 인쇄 창의 기본값이 ‘용지에 맞춤(Fit)’으로 되어 있으면 A4나 Letter 전체 페이지를 여백 안으로 다시 축소해 물리 치수가 3~6% 줄어듭니다.", "h2_1": "운영체제별 100% 실제 크기 고정 방법", "p_win": "Windows (Chrome / Edge / Acrobat Reader): 추가 설정 → 배율 → 사용자 지정(100%) 또는 ‘실제 크기’를 선택하고 인쇄 가능 영역에 맞춤을 끄세요.", "p_mac": "macOS 미리보기(Preview): 인쇄 창에서 ‘크기 조절: 100%’를 직접 선택하고 용지 규격(A4 vs US Letter)이 일치하는지 확인하세요.", "p_mob": "iPhone / iPad (AirPrint) 및 Android: 모바일 기본 인쇄 메뉴에는 배율 입력 칸이 없습니다! 모바일 인쇄가 강제로 축소될 때 StencilScale 1:1은 측정된 kx / ky 하드웨어 보정값을 PDF 좌표 자체에 미리 반영해 정사이즈로 출력합니다.", "h2_2": "철자로 60초 만에 정확도 검증하기", "p_ver": "여러 장짜리 대형 도안을 뽑기 전에 1페이지짜리 100.0 × 200.0 mm 기준 프레임으로 가로·세로를 먼저 확인하세요.", "cta": "무료 100 × 200 mm 프린터 보정 PDF 도구 열기 →"}};
+  const HL={"en": "en", "ru": "ru", "de": "de", "es": "es", "zh": "zh-Hans", "ja": "ja", "ko": "ko"};
+  const el=id=>document.getElementById(id);
+  const p=new URLSearchParams(location.search);
+  let cur=p.get('lang')||'';
+  if(!A[cur]){try{cur=localStorage.getItem('ss-lang')||'';}catch{}}
+  if(!A[cur])cur='en';
+  function paint(){
+    const c=A[cur]||A.en;
+    document.documentElement.lang=HL[cur]||'en';
+    document.title=c.title;
+    for(const k of ['h1','lead','h2_1','p_win','p_mac','p_mob','h2_2','p_ver']){
+      const id=k==='h1'?'h1Txt':k==='lead'?'leadTxt':k;
+      el(id).textContent=c[k];
+    }
+    el('ctaBtn').textContent=c.cta;
+    el('ctaBtn').href=cur==='en'?'../calibration/index.html':'../'+cur+'/calibration/index.html';
+    el('homeCrumb').href=cur==='en'?'../index.html':'../'+cur+'/index.html';
+    el('hubCrumb').href=cur==='en'?'https://blackpirat888.github.io/':'https://blackpirat888.github.io/'+cur+'/';
+    document.querySelectorAll('#langSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===cur)));
+  }
+  el('langSeg').addEventListener('click',e=>{
+    const b=e.target.closest('[data-lang]');if(!b)return;
+    cur=b.dataset.lang;
+    try{localStorage.setItem('ss-lang',cur);const u=new URL(location.href);u.searchParams.set('lang',cur);history.replaceState(null,'',u);}catch{}
+    paint();
+  });
+  paint();
+})();
+</script>
 </body>
 </html>

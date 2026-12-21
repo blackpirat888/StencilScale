@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StencilScale 1:1 — 실물 크기 1:1 스텐실 &amp; 도안 출력 · 타투 · 커스텀 도색 · 대형 벽화 · 가죽공예</title>
+<meta name="description" content="StencilScale 1:1은 사진이나 스케치를 모든 프린터에서 정확한 실물 크기(1:1) 스텐실, 커팅 마스크, 공예 패턴으로 출력합니다. 타투 열전사, 차량 에어브러시, 최대 6×6장 대형 벽화, 가죽·목공 도안 지원. 100% 오프라인.">
+<link rel="canonical" href="https://blackpirat888.github.io/StencilScale/ko/">
+<link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/StencilScale/">
+<link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/StencilScale/ru/">
+<link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/StencilScale/de/">
+<link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/StencilScale/es/">
+<link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/StencilScale/zh/">
+<link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/StencilScale/ja/">
+<link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/StencilScale/ko/">
+<link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/StencilScale/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Colibri Labs">
+<meta property="og:title" content="StencilScale 1:1 — 실물 크기 1:1 스텐실 &amp; 도안 출력 · 타투 · 커스텀 도색 · 대형 벽화 · 가죽공예">
+<meta property="og:description" content="StencilScale 1:1은 사진이나 스케치를 모든 프린터에서 정확한 실물 크기(1:1) 스텐실, 커팅 마스크, 공예 패턴으로 출력합니다. 타투 열전사, 차량 에어브러시, 최대 6×6장 대형 벽화, 가죽·목공 도안 지원. 100% 오프라인.">
+<meta property="og:url" content="https://blackpirat888.github.io/StencilScale/ko/">
+<meta property="og:image" content="https://blackpirat888.github.io/StencilScale/assets/og-card-1200x630.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#090A0D">
+<meta name="apple-itunes-app" content="app-id=6849062784">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://blackpirat888.github.io/StencilScale/ko/#software",
+      "name": "StencilScale 1:1",
+      "url": "https://blackpirat888.github.io/StencilScale/ko/",
+      "operatingSystem": "Android, iOS, iPadOS",
+      "applicationCategory": "DesignApplication",
+      "inLanguage": "ko",
+      "downloadUrl": "https://apps.apple.com/app/id6849062784",
+      "installUrl": "https://blackpirat888.github.io/StencilScale/get/",
+      "description": "StencilScale 1:1은 사진이나 스케치를 모든 프린터에서 정확한 실물 크기(1:1) 스텐실, 커팅 마스크, 공예 패턴으로 출력합니다. 타투 열전사, 차량 에어브러시, 최대 6×6장 대형 벽화, 가죽·목공 도안 지원. 100% 오프라인.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "name": "Free Starter — 2 projects"
+        },
+        {
+          "@type": "Offer",
+          "price": "14.99",
+          "priceCurrency": "USD",
+          "name": "Lifetime Pro"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Colibri Labs",
+        "url": "https://blackpirat888.github.io/",
+        "email": "blackpirat888@gmail.com"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://blackpirat888.github.io/StencilScale/ko/#faq-schema",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "출력물이 실제 치수보다 4~6% 작게 나오는 이유가 뭔가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "인쇄 창에서 ‘용지에 맞춤(Fit to Page)’이 켜져 있을 때 나타나는 전형적인 현상입니다. 무료 보정 시트를 출력해 100.0 × 200.0 mm 테두리를 자로 재어 X, Y를 입력하면 앱이 kx / ky 보정값을 저장하고 축소 여부를 알려줍니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "제가 쓰는 타투 열전사 프린터와도 호환되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. AirPrint / Android Print 시스템 인쇄는 물론 표준 PDF 파일을 프린터 제조사 전용 앱으로 바로 공유할 수 있어 어떤 프린터와도 작동합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "‘고립된 섬(Floating Island)’과 브릿지가 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O, A, R, 8 같은 글자를 오려낼 때 가운데 막힌 조각이 통째로 빠져버립니다. StencilScale은 모든 섬을 자동 탐색해 양쪽에 2.0~6.0 mm 연결 다리(브릿지)를 자동으로 놓아줍니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "벽화 스텐실은 최대 얼마나 크게 만들 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "최대 6×6장(A3 기준 약 1.67 × 2.41 m, Tabloid 기준 1.57 × 2.48 m)까지 지원하며, 도안이 없는 빈 칸은 자동으로 인쇄에서 제외됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내 도안이나 사진이 외부 서버로 전송되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "절대 전송되지 않습니다. 계정, 서버, 분석 코드가 아예 없으며 직접 인쇄하거나 공유할 때만 기기 밖으로 나갑니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료 프로젝트 2개는 어떤 기준으로 차감되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사용자 프로젝트의 첫 PDF가 성공적으로 생성될 때만 1회 차감됩니다(6×6 대형 벽화 전체도 1회). 재출력과 보정 시트는 언제나 무료입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Procreate에서 그린 그림을 불러올 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네! PNG나 JPG로 내보내 불러오면 Auto-Trim이 빈 여백을 제외한 실제 잉크 외곽선 기준으로 정확한 물리 치수를 계산합니다."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script>(function(){try{if(localStorage.getItem('ss-theme')==='light')document.documentElement.classList.add('light');}catch(e){}})();</script>
+<style>
+:root{--bg:#090A0D;--surf:#12151E;--card:#1A1F2C;--line:#2E374B;--text:#F3F5F9;--muted:#9BA6B9;--gold:#E5C158;--onGold:#090A0D;--violet:#8B5CF6;--cyan:#06B6D4;--green:#10B981;--rose:#F43F5E;--amber:#F59E0B;--paper:#F6F3EB;--ink:#13171F}
+html.light{--bg:#F6F3EC;--surf:#FFFDF9;--card:#EFECE4;--line:#D6CEBE;--text:#14181F;--muted:#57534E;--gold:#C89B27;--onGold:#fff;--violet:#6D28D9;--cyan:#0E7490;--green:#047857;--rose:#BE123C;--amber:#B45309;--paper:#fff}
+html[lang=en] [lang=ru],html[lang=ru] [lang=en]{display:none!important}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold)}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;color:var(--text);text-decoration:none;font-weight:800;letter-spacing:-.3px;font-size:18px}
+.brand img{width:38px;height:38px;border-radius:10px}
+nav.main{display:flex;gap:20px;flex-wrap:wrap}nav.main a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}nav.main a:hover{color:var(--text)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:11px;padding:3px;gap:2px;background:var(--surf)}
+.seg{flex-wrap:wrap}
+.seg button,.seg a{font:inherit;font-size:12.5px;font-weight:700;border:0;background:none;color:var(--muted);padding:6px 9px;border-radius:8px;cursor:pointer;min-height:34px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.seg button:hover,.seg a:hover{color:var(--text)}
+.seg button[aria-pressed=true],.seg a[aria-current=page]{background:var(--gold);color:var(--onGold)}
+:root:is(:lang(zh),:lang(ja),:lang(ko)) :is(h1,h2,h3){letter-spacing:0;line-height:1.2}:root:lang(ko){word-break:keep-all}
+.tools{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:14px;border:1px solid var(--line);background:var(--surf);color:var(--text);text-decoration:none;font-weight:750;cursor:pointer;font-size:15px}
+.btn.primary{background:var(--gold);color:var(--onGold);border-color:transparent}
+.btn:hover{filter:brightness(1.08)}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.04em;margin:0 0 18px}
+h2{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.03em;line-height:1.1;margin:0 0 14px}
+h3{margin:0 0 8px;font-size:19px}
+.lead{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 26px}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.pill{border:1px solid var(--line);background:var(--surf);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:650;color:var(--muted)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:22px}
+.stand{padding:0;overflow:hidden}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px;background:var(--card);border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-weight:800;font-size:14px;border:0;border-radius:12px;padding:11px 6px;background:none;color:var(--muted);cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--gold);color:var(--onGold)}
+.stage{display:grid;grid-template-columns:1.25fr 1fr;gap:0}
+.view{padding:18px;display:flex;align-items:center;justify-content:center;min-height:330px;position:relative}
+.view svg,.view canvas{max-width:100%;height:auto;display:block;border-radius:14px}
+.passport{padding:18px 20px;border-left:1px solid var(--line);font-size:14px}
+.passport dl{display:grid;grid-template-columns:auto 1fr;gap:7px 12px;margin:10px 0 0}
+.passport dt{color:var(--muted)}.passport dd{margin:0;font-weight:650}
+.mono{font-family:ui-monospace,"DejaVu Sans Mono",Menlo,monospace}
+.hint{font-size:12.5px;color:var(--muted);margin-top:10px}
+.badge{display:inline-block;border-radius:8px;padding:3px 8px;font-size:12px;font-weight:800}
+.b-rose{background:var(--rose);color:#fff}.b-green{background:var(--green);color:#03140d}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sphere h3{display:flex;gap:10px;align-items:center}
+.sphere ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
+.sphere li{margin:5px 0}
+.tour{display:grid;grid-template-columns:330px 1fr;gap:40px;align-items:center}
+.phone{width:310px;height:640px;border-radius:44px;background:#000;padding:10px;margin:auto;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.scr{height:100%;border-radius:35px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column;font-size:12.5px}
+.sb{display:flex;justify-content:space-between;padding:12px 22px 4px;font-weight:700;font-size:12px}
+.sh{display:flex;justify-content:space-between;align-items:center;padding:4px 14px 8px}
+.sh b{font-size:18px}
+.mini-seg{display:flex;gap:3px}.mini-seg span{border:1px solid var(--line);border-radius:7px;padding:2px 6px;font-size:10px;font-weight:800;color:var(--muted)}.mini-seg .on{background:var(--gold);color:var(--onGold);border-color:var(--gold)}
+.dom{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:0 12px 8px;padding:3px;border:1px solid var(--line);border-radius:11px;background:var(--surf)}
+.dom span{text-align:center;padding:6px 0;border-radius:8px;font-weight:800;font-size:10.5px;color:var(--muted)}.dom .on{background:var(--gold);color:var(--onGold)}
+.sbody{flex:1;padding:0 12px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.mcard{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:9px}
+.scta{margin:8px 12px 18px;height:46px;border-radius:14px;background:var(--gold);color:var(--onGold);font-weight:850;display:flex;align-items:center;justify-content:center;font-size:14px}
+.steps{display:flex;flex-direction:column;gap:10px}
+.steps button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--surf);color:var(--text);border-radius:16px;padding:14px 16px;cursor:pointer;display:flex;gap:14px;align-items:flex-start}
+.steps button b{display:block;font-size:16px}.steps button span.d{color:var(--muted);font-size:14px}
+.steps button[aria-selected=true]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.num{flex:none;width:30px;height:30px;border-radius:9px;background:var(--card);display:grid;place-items:center;font-weight:900;color:var(--gold)}
+.price{display:flex;flex-direction:column;gap:10px}
+.price .amt{font-size:46px;font-weight:900;letter-spacing:-.03em}
+.price ul{margin:0;padding-left:18px;color:var(--muted)}
+.price.pro{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.fine{font-size:12.5px;color:var(--muted);margin-top:14px}
+.fit li{margin:7px 0}.fit .yes li::marker{content:"✓  ";color:var(--green)}.fit .no li::marker{content:"✕  ";color:var(--rose)}
+details{border:1px solid var(--line);border-radius:16px;background:var(--surf);padding:14px 18px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:750;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--gold);font-weight:900}details[open] summary:after{content:"–"}
+details p{color:var(--muted);margin:10px 0 0}
+footer{padding:36px 0 60px;color:var(--muted);font-size:14px}
+footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:none;margin-right:16px}footer a:hover{color:var(--text)}
+@media(max-width:920px){.hero,.stage,.tour,.grid2{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.passport{border-left:0;border-top:1px solid var(--line)}nav.main{display:none}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}.tabs button{font-size:12px}}
+
+html[lang="ru"] .cl-en, html:not([lang="ru"]) .cl-ru { display: none !important; }
+.cl-hub-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 6px 12px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 750; text-decoration: none;
+  color: var(--gold); background: var(--surf);
+  border: 1px solid var(--line); transition: 0.15s ease;
+}
+.cl-hub-pill:hover { border-color: var(--gold); }
+.cl-eco {
+  margin: 28px auto 12px; padding: 22px; border-radius: 22px;
+  background: var(--surf); border: 1px solid var(--line); color: var(--text);
+}
+.cl-eco-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
+}
+.cl-eco-kicker {
+  font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--green); display: block; margin-bottom: 4px;
+}
+.cl-eco-title { margin: 0; font-size: 20px; line-height: 1.25; color: var(--text); }
+.cl-eco-cta {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 10px 16px; border-radius: 12px; font-size: 13.5px; font-weight: 800;
+  text-decoration: none; color: var(--onGold); background: var(--gold);
+  white-space: nowrap;
+}
+.cl-eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.cl-eco-card {
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 14px; border-radius: 15px; text-decoration: none;
+  background: var(--card); border: 1px solid var(--line); color: var(--text); transition: 0.15s ease;
+}
+.cl-eco-card:hover { border-color: var(--gold); transform: translateY(-2px); }
+.cl-eco-card strong { font-size: 15px; color: var(--gold); display: block; margin-bottom: 5px; }
+.cl-eco-card span { font-size: 13px; line-height: 1.45; color: var(--muted); display: block; }
+.cl-eco-tag { margin-top: 9px; font-size: 11.5px; font-weight: 800; color: var(--green); display: inline-block; }
+@media (max-width: 720px) { .cl-eco-grid { grid-template-columns: 1fr; } }
+
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+    <a class="brand" href="./index.html"><img src="../assets/icon-192.png" alt="" width="38" height="38">StencilScale 1:1</a>
+    <a class="cl-hub-pill" href="https://blackpirat888.github.io/ko/">모든 앱 보기 ↗</a>
+  </div>
+  <nav class="main">
+    <a href="#spheres">4가지 분야</a>
+    <a href="#tour">작동 원리</a>
+    <a href="#pricing">요금 안내</a>
+    <a href="#faq">FAQ</a>
+    <a href="./calibration/index.html">무료 프린터 보정</a>
+    <a href="https://apps.apple.com/app/id6849062784" target="_blank" rel="noopener">App Store</a>
+  </nav>
+  <div class="tools">
+    <nav class="seg" aria-label="Language">
+      <a href="https://blackpirat888.github.io/StencilScale/" data-lang="en" hreflang="en" lang="en">EN</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ru/" data-lang="ru" hreflang="ru" lang="ru">RU</a>
+      <a href="https://blackpirat888.github.io/StencilScale/de/" data-lang="de" hreflang="de" lang="de">DE</a>
+      <a href="https://blackpirat888.github.io/StencilScale/es/" data-lang="es" hreflang="es" lang="es">ES</a>
+      <a href="https://blackpirat888.github.io/StencilScale/zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ko/" data-lang="ko" hreflang="ko" lang="ko" aria-current="page">한국어</a>
+    </nav>
+    <div class="seg" id="themeSeg"><button type="button" data-theme="dark" aria-label="Dark">☾</button><button type="button" data-theme="light" aria-label="Light">☀</button></div>
+  </div>
+</div></header>
+
+<main>
+<section><div class="wrap hero">
+  <div>
+    <div class="kicker">Colibri Labs · App Store 정식 출시 · 100% 오프라인 작동</div>
+    <h1>오차 없는 실물 1:1.<br>어떤 프린터에서든.</h1>
+    <p class="lead">StencilScale은 사진이나 완성된 도안을 깔끔한 스텐실, 도색 마스크, 공예 본으로 변환해 정확한 물리적 1:1 치수로 인쇄합니다 — 타투 전사, 자동차·바이크 에어브러시, 최대 6×6장 대형 벽화, 가죽공예·목공·스테인드글라스 도안까지 한 번에 해결하세요.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://apps.apple.com/app/id6849062784" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg>App Store에서 다운로드</a>
+      <a class="btn" href="../get/index.html?lang=ko">Android 및 다운로드</a>
+      <a class="btn" href="./calibration/index.html">무료 프린터 배율 보정</a>
+    </div>
+    <div class="pills">
+      <span class="pill">비행기 모드 작동</span>
+      <span class="pill">계정 불필요 · 광고 없음 · 추적 없음</span>
+      <span class="pill">AirPrint · Android Print · PDF</span>
+      <span class="pill">프로젝트 2개 무료 · $14.99 평생 소장</span>
+    </div>
+  </div>
+
+  <div class="card stand">
+    <div class="tabs" role="tablist" id="tabs">
+      <button type="button" role="tab" data-d="tattoo">타투 전사</button>
+      <button type="button" role="tab" data-d="auto">차량 도색</button>
+      <button type="button" role="tab" data-d="wall">대형 벽화 XL</button>
+      <button type="button" role="tab" data-d="craft">공방·공예</button>
+    </div>
+    <div class="stage">
+      <div class="view" id="view"></div>
+      <div class="passport" id="passport"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="spheres"><div class="wrap">
+  <h2>네 가지 전문 작업, 단 4단계 화면으로 끝</h2>
+  <p class="lead">상단에서 작업 분야를 고르면 좌우 반전, 열전사 블랙 과열 방지, 스프레이 브릿지, 추천 치수, 용지 분할 그리드가 자동 세팅됩니다(직접 입력한 치수와 프린터 보정값은 절대 덮어쓰지 않습니다).</p>
+  <div class="grid4">
+    <div class="card sphere"><h3>✒ 타투 · 열전사(써멀)</h3><ul>
+      <li>전사용 자동 좌우 반전(T = 1) 및 레터링 이중 반전 실수 방지 체크</li><li>할로우 블랙 과열 방지: 5×5 mm 흑색 &gt; 60% 영역을 1.0 mm 외벽 + 1.5 mm 해칭으로 자동 변환</li><li>명암 점선 표현 및 최소 선 굵기 보장(203 dpi ≥ 0.25 mm / 300 dpi ≥ 0.17 mm)</li><li>Procreate 빈 캔버스 여백 자동 재단 및 1장에 90 / 100 / 110% 크기 비교 출력</li><li>A4 · US Letter · Legal 14" (Spirit 전사지) · 194 mm 좁은 급지 경로 지원</li>
+    </ul></div>
+    <div class="card sphere"><h3>🚗 자동차 · 바이크 에어브러시</h3><ul>
+      <li>정방향 출력(T = 0); 2.5 mm 자동 브릿지 커팅 마스크 또는 일회용 시트지 윤곽선</li><li>마스킹 테이프 정렬용 중심선 및 X/Y 수평 십자선 표시</li><li>좌·우 대칭(Left + Right) 한 쌍을 단일 PDF로 출력(프로젝트 1개로 계산, 숫자 반전 알림 포함)</li><li>A3, Tabloid 11×17", A4, Letter 용지 최대 4×4 분할 그리드</li>
+    </ul></div>
+    <div class="card sphere"><h3>▦ 벽화 · 그래피티 스텐실 XL</h3><ul>
+      <li>BFS 고립 섬 자동 감지(O, A, R, B, 8 내부 탈락 부위 탐색) 및 2 mm² 미만 노이즈 제거</li><li>양방향 자동 브릿지(2.0–6.0 mm, 기본 3.5 mm) + 화면 탭으로 브릿지 추가/삭제</li><li>최대 6×6장 분할(A3 기준 약 1.67 × 2.41 m): 빈 페이지는 자동 건너뛰기</li><li>0번 시트 전체 조립 지도, ▲ 8 mm 분필 마킹 창, 초경량 1-bit 스트리밍 PDF</li>
+    </ul></div>
+    <div class="card sphere"><h3>⚒ 가죽 · 목공 · 스테인드글라스 공방</h3><ul>
+      <li>가죽공예 패턴, 목공, 티파니 스테인드글라스, 자수, EVA 코스프레 소품</li><li>정방향 T = 0 + 토너/다리미 열전사용 반전 스위치(T = 1)</li><li>손가락 위 4× 돋보기로 정밀하게 맞추는 A—B 두 점 실측 스케일링</li><li>고정 재단선 두께(0.25 · 0.35 칼날 · 0.80 동테이프 · 1.60 납선 mm) 및 이음매 이동</li><li>원하는 낱장 시트(예: C4 페이지) 언제든 무료 재출력</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="tour"><div class="wrap tour">
+  <div class="phone"><div class="scr" id="phone"></div></div>
+  <div>
+    <h2>네 개의 화면. 각 단계는 3초면 충분합니다.</h2>
+    <div class="steps" id="steps">
+      <button type="button" data-s="0"><span class="num">1</span><span><b>프로젝트 보관함</b><span class="d">여러 프린터의 kx / ky 보정 프로필 저장, 무료 SPECIMEN 데모, 카메라·사진·파일 불러오기 및 낱장 무료 재인쇄.</span></span></button>
+      <button type="button" data-s="1"><span class="num">2</span><span><b>윤곽선 추출 &amp; 브릿지</b><span class="d">온디바이스 오프라인 AI 배경 제거(A—B 치수 보정용 1:1 좌표 유지), 적응형 XDoG 선화, 열전사 보호 및 실시간 브릿지 편집.</span></span></button>
+      <button type="button" data-s="2"><span class="num">3</span><span><b>실물 1:1 치수 &amp; 방향 확인</b><span class="d">mm / inch 치수 입력 또는 4× 돋보기 A—B 두 점 지정. ‘종이 위 방향 ↔ 피부·표면 전사 후 방향’(M = A ⊕ D ⊕ T) 직관적 표시.</span></span></button>
+      <button type="button" data-s="3"><span class="num">4</span><span><b>용지 · kx/ky 보정 · 최대 6×6 PDF</b><span class="d">A4, Letter, Legal, A3, Tabloid 지원. 빈 용지 자동 생략 및 50.0 × 50.0 mm 실측 검수 사각형 포함 PDF 내보내기.</span></span></button>
+    </div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <h2>투명하고 정직한 가격</h2>
+  <p class="lead">구독료 없음, 회원가입 없음, 워터마크 없음, 기간 제한 없음.</p>
+  <div class="grid2">
+    <div class="card price">
+      <h3>Free Starter</h3><div class="amt">$0</div>
+      <ul>
+        <li>4개 전 분야 모든 기능을 그대로 쓰는 사용자 PDF 프로젝트 2개 무료 출력</li><li>6×6 대형 벽화 전체나 좌+우 대칭 세트를 뽑아도 단 1개 프로젝트로 계산</li><li>항상 무료(횟수 차감 0): SPECIMEN 데모, 프린터 보정 시트, 완료 프로젝트 재출력 및 낱장 보충 인쇄</li><li>첫 PDF 생성 전에 삭제한 초안은 무료 횟수를 차감하지 않습니다</li>
+      </ul>
+    </div>
+    <div class="card price pro">
+      <h3>Lifetime Pro</h3><div class="amt">$14.99</div>
+      <div>일회성 결제 · 평생 소장</div>
+      <ul>
+        <li>4개 전 분야 무제한 프로젝트 및 PDF 출력</li><li>월 구독료 없음, 클라우드 계정 불필요</li><li>2/2 FREE 배지에서 원탭 업그레이드 및 ‘구매 복원’ 기본 제공</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fine">최종 현지 통화 금액과 세금은 결제 전 App Store 또는 Google Play 화면에서 안내됩니다.</p>
+  <div class="cta" style="margin-top:18px">
+    <a class="btn primary" href="https://apps.apple.com/app/id6849062784" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg>App Store에서 StencilScale 1:1 받기</a>
+    <a class="btn" href="../get/index.html?lang=ko">모든 플랫폼 보기</a>
+  </div>
+</div></section>
+
+<section><div class="wrap grid2 fit">
+  <div class="card yes"><h3>이런 분께 완벽히 맞습니다…</h3><ul>
+    <li>PC 없이 iPhone, iPad, 스마트폰만으로 정확한 1:1 치수 도안이나 스텐실을 뽑고 싶을 때</li><li>타투 열전사 프린터에서 진한 블랙 면 때문에 용지가 걸리거나 번지는 문제를 막고 싶을 때</li><li>스프레이 스텐실 작업 시 글자 안쪽 섬이 떨어지지 않게 자동 브릿지를 넣고 싶을 때</li><li>대형 도안을 A3 / A4 여러 장으로 나누어 조립 지도와 함께 정확히 이어 붙이고 싶을 때</li><li>100% 오프라인 환경에서 도안 유출 걱정 없이 한 번 결제로 평생 쓰고 싶을 때</li>
+  </ul></div>
+  <div class="card no"><h3>다음 용도에는 적합하지 않습니다…</h3><ul>
+    <li>프롬프트 텍스트를 입력해 그림을 새로 그려주는 클라우드 생성형 AI</li><li>CNC 조각기나 커팅 플로터용 벡터 CAD / DXF 편집기 (v1.0 미지원)</li><li>용지를 이어 붙이지 않는 대형 롤지 연속 출력 (v1.0은 낱장 분할 출력)</li><li>다색 스텐실용 레이어 색상 분리 기능 (향후 업데이트 예정)</li>
+  </ul></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>출력물이 실제 치수보다 4~6% 작게 나오는 이유가 뭔가요?</summary><p>인쇄 창에서 ‘용지에 맞춤(Fit to Page)’이 켜져 있을 때 나타나는 전형적인 현상입니다. 무료 보정 시트를 출력해 100.0 × 200.0 mm 테두리를 자로 재어 X, Y를 입력하면 앱이 kx / ky 보정값을 저장하고 축소 여부를 알려줍니다.</p></details><details><summary>제가 쓰는 타투 열전사 프린터와도 호환되나요?</summary><p>네. AirPrint / Android Print 시스템 인쇄는 물론 표준 PDF 파일을 프린터 제조사 전용 앱으로 바로 공유할 수 있어 어떤 프린터와도 작동합니다.</p></details><details><summary>‘고립된 섬(Floating Island)’과 브릿지가 무엇인가요?</summary><p>O, A, R, 8 같은 글자를 오려낼 때 가운데 막힌 조각이 통째로 빠져버립니다. StencilScale은 모든 섬을 자동 탐색해 양쪽에 2.0~6.0 mm 연결 다리(브릿지)를 자동으로 놓아줍니다.</p></details><details><summary>벽화 스텐실은 최대 얼마나 크게 만들 수 있나요?</summary><p>최대 6×6장(A3 기준 약 1.67 × 2.41 m, Tabloid 기준 1.57 × 2.48 m)까지 지원하며, 도안이 없는 빈 칸은 자동으로 인쇄에서 제외됩니다.</p></details><details><summary>내 도안이나 사진이 외부 서버로 전송되나요?</summary><p>절대 전송되지 않습니다. 계정, 서버, 분석 코드가 아예 없으며 직접 인쇄하거나 공유할 때만 기기 밖으로 나갑니다.</p></details><details><summary>무료 프로젝트 2개는 어떤 기준으로 차감되나요?</summary><p>사용자 프로젝트의 첫 PDF가 성공적으로 생성될 때만 1회 차감됩니다(6×6 대형 벽화 전체도 1회). 재출력과 보정 시트는 언제나 무료입니다.</p></details><details><summary>Procreate에서 그린 그림을 불러올 수 있나요?</summary><p>네! PNG나 JPG로 내보내 불러오면 Auto-Trim이 빈 여백을 제외한 실제 잉크 외곽선 기준으로 정확한 물리 치수를 계산합니다.</p></details>
+</div></section>
+
+<div class="wrap"><aside class="cl-eco" aria-label="Colibri Labs Ecosystem">
+  <div class="cl-eco-top">
+    <div>
+      <span class="cl-eco-kicker">COLIBRI LABS · 100% 오프라인 중심 유틸리티 생태계</span>
+      <h2 class="cl-eco-title">Colibri Labs의 다른 프라이버시 우선 도구 둘러보기</h2>
+    </div>
+    <a class="cl-eco-cta" href="https://blackpirat888.github.io/ko/">Colibri Labs 모든 앱 보기 →</a>
+  </div>
+  <div class="cl-eco-grid">
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/CakeStencil/ko/">
+      <div><strong>CakeStencil 1:1</strong><span>실물 1:1 아이싱 쿠키 대량 스텐실, 케이크 곡선 레터링, Lambeth 가이드 &amp; 팬 레시피 환산.</span></div>
+      <b class="cl-eco-tag">무료 웹 스튜디오 ($0) ↗</b>
+    </a>
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/OnSitePair/ko/">
+      <div><strong>OnSite Pair</strong><span>카메라 고스트 정렬 기반 작업 전·후 사진 비교 및 고객 화면 서명 SHA-256 PDF 보고서.</span></div>
+      <b class="cl-eco-tag">앱 + 무료 4:5 도구 ↗</b>
+    </a>
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/ko/spoolfit/">
+      <div><strong>SpoolFit 3D</strong><span>남은 3D 필라멘트 자투리 스풀을 끊김 없이 소진하는 정밀 대기열 플래너.</span></div>
+      <b class="cl-eco-tag">무료 3D 도구 ($0) ↗</b>
+    </a>
+  </div>
+</aside></div>
+</main>
+
+<footer><div class="wrap cols">
+  <div><b>StencilScale 1:1</b> · Colibri Labs · 카자흐스탄 공화국<br><a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></div>
+  <div>
+    <a href="https://apps.apple.com/app/id6849062784" target="_blank" rel="noopener">App Store</a>
+    <a href="../get/index.html?lang=ko">다운로드</a>
+    <a href="./calibration/index.html">프린터 보정</a>
+    <a href="../legal/index.html?lang=ko#privacy">개인정보 처리방침</a>
+    <a href="../legal/index.html?lang=ko#terms">이용약관</a>
+    <a href="https://blackpirat888.github.io/ko/">모든 앱 보기 ↗</a>
+  </div>
+</div></footer>
+<div style="text-align:center;padding:10px 16px 22px;font-size:13px;">
+  <a href="../test-square/index.html?lang=ko" style="color:inherit;opacity:0.8;">1인치 / 100 mm 테스트 사각형 배율 계산기</a> · <a href="../print-actual-size/index.html?lang=ko" style="color:inherit;opacity:0.8;">가이드: 프린터 3~6% 축소 출력 해결법</a>
+</div>
+<script>
+(function(){
+"use strict";
+var L={"d1_h": "타투 · 열전사(써멀)", "d2_h": "자동차 · 바이크 에어브러시", "d3_h": "벽화 · 그래피티 스텐실 XL", "d4_h": "가죽 · 목공 · 스테인드글라스 공방", "js_mirror": "반전 모드", "js_prep": "열전사 보호", "js_hollow": "할로우 블랙: 외벽 1.0 mm + 해칭 1.5 mm", "js_floor": "최소 선폭", "js_sizes": "기본 치수", "js_paper": "지원 용지", "js_tat_hint": "왼쪽: 써멀 헤드를 과열시키는 단색 블랙 면. 오른쪽: 열전사 보호 적용 후 깔끔한 해칭.", "js_lr": "좌 + 우 대칭 쌍", "js_mask": "마스크 방식", "js_mask_v": "2.5 mm 브릿지 또는 일회용 시트지", "js_marks": "정렬 마크", "js_marks_v": "중심선 + X/Y 수평 십자선", "js_grid": "분할 그리드", "js_auto_hint": "우측 도안은 자동 반전 생성되며 반대편 숫자·문자 방향 확인 알림을 띄워줍니다.", "js_isl": "고립 섬", "js_4n": "4방향 BFS", "js_specks": "미세 점 제거", "js_br": "자동 브릿지", "js_2sup": "양방향 지지 ≥ 120°", "js_up6": "최대 6×6 · 1.67 × 2.41 m (A3)", "js_sh0": "0번 조립도 · 빈 장 생략 · ▲ 8 mm", "js_wall_hint": "앱과 동일한 BFS 자동 브릿지 엔진이 브라우저에서 실시간 실행 중입니다.", "js_toner": "토너 / 다리미 전사 → T = 1", "js_scale": "치수 보정", "js_loupe": "4× 돋보기", "js_cut": "재단선 두께", "js_craft_hint": "조준점 A와 B를 드래그하면 커서 위에 실시간 4× 확대 돋보기가 나타납니다.", "js_w_isl": "개 섬", "js_w_br": "개 브릿지", "js_w_hang": "개 미고정", "js_w_tap": "청록색 브릿지를 탭하면 제거되고 빨간 섬을 탭하면 다시 연결됩니다. 오른쪽: 1.40 × 2.01 m 벽면, 5×5 A3 그리드(회색 = 자동 생략된 빈 용지).", "js_w_print": "{P} / 25장 인쇄", "js_ph_doms": ["타투", "차량", "벽화", "공방"], "js_ph_proj": "프로젝트", "js_ph_shelf": "내 작업 선반", "js_ph_demo": "샘플 · 항상 무료", "js_ph_wall": "벽화", "js_ph_sh": "{P} / 25장", "js_ph_sheath": "가죽 칼집", "js_ph_imp": "도안 불러오기", "js_ph_cont": "윤곽선 & 브릿지", "js_ph_ab": "자동 브릿지", "js_ph_w": "두께", "js_ph_is4": "섬: 4 · 미고정: 0", "js_ph_nx1": "다음: 1:1 치수 지정", "js_ph_sz": "1:1 실물 치수", "js_ph_wh": "가로 × 세로", "js_ph_onp": "종이 위", "js_ph_onw": "벽면 결과", "js_ph_nx2": "다음: 용지 및 인쇄", "js_ph_pp": "용지 & PDF 출력", "js_ph_seam": "이음매 이동", "js_ph_exp": "PDF 내보내기 · {N}쪽", "badge_lang": "KO"};
+var D=document.documentElement;
+function $(id){return document.getElementById(id);}
+function store(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+function cssv(n){return getComputedStyle(D).getPropertyValue(n).trim();}
+function syncTheme(){
+  var light=D.classList.contains("light");
+  document.querySelectorAll("#themeSeg button").forEach(function(b){b.setAttribute("aria-pressed",(b.getAttribute("data-theme")==="light")===light?"true":"false");});
+}
+var ts=$("themeSeg");if(ts)ts.addEventListener("click",function(e){var b=e.target.closest("[data-theme]");if(!b)return;D.classList.toggle("light",b.getAttribute("data-theme")==="light");store("ss-theme",D.classList.contains("light")?"light":"dark");syncTheme();renderAll();});
+
+var WU="M106 84 C132 44,188 40,186 88 C184 116,142 118,108 102 Z",WL="M107 108 C140 110,172 132,152 164 C136 186,112 162,105 126 Z",IU="M114 88 C136 60,172 60,172 88 C170 104,142 106,116 98",AN="M103 70 C108 52,118 40,134 34";
+function moth(fill,st,sw,iso){
+  var ex=iso?'<path d="'+IU+'" fill="none" stroke="'+st+'" stroke-width="'+sw*.7+'" stroke-dasharray="'+sw*2.2+' '+sw*1.6+'"/>':"";
+  var h='<path d="'+WU+'" fill="'+fill+'" stroke="'+st+'" stroke-width="'+sw+'"/><path d="'+WL+'" fill="'+fill+'" stroke="'+st+'" stroke-width="'+sw+'"/><path d="'+AN+'" fill="none" stroke="'+st+'" stroke-width="'+sw+'" stroke-linecap="round"/>'+ex;
+  return '<g>'+h+'<g transform="translate(200,0) scale(-1,1)">'+h+'</g><ellipse cx="100" cy="108" rx="7" ry="40" fill="'+(fill==="none"?"none":st)+'" stroke="'+st+'" stroke-width="'+sw+'"/></g>';
+}
+function tattooView(){
+  var p=cssv("--paper"),v=cssv("--violet");
+  return '<svg viewBox="0 0 420 220" width="420"><defs><pattern id="hp" width="5.2" height="5.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5.2" stroke="'+v+'" stroke-width="1.1"/></pattern><clipPath id="hc"><path d="'+WU+'"/><path d="'+WL+'"/><path d="'+WU+'" transform="translate(200,0) scale(-1,1)"/><path d="'+WL+'" transform="translate(200,0) scale(-1,1)"/></clipPath></defs>'+
+    '<g transform="translate(0 10)"><rect width="200" height="200" rx="14" fill="'+p+'"/>'+moth("#111","#111",1.5,false)+'<rect x="126" y="60" width="44" height="44" fill="none" stroke="#F43F5E" stroke-width="2.4" stroke-dasharray="4 3"/><text x="148" y="54" font-size="10" font-weight="800" fill="#F43F5E" text-anchor="middle">5×5 mm · 92%</text></g>'+
+    '<g transform="translate(220 10)"><rect width="200" height="200" rx="14" fill="'+p+'"/><rect width="200" height="200" fill="url(#hp)" clip-path="url(#hc)"/>'+moth("none",v,2,true)+'</g></svg>';
+}
+function autoView(){
+  var p=cssv("--paper"),c=cssv("--cyan"),g=cssv("--gold");
+  var flame='<path d="M10 60 C40 58,60 40,80 44 C70 52,72 58,90 54 C110 46,118 30,140 34 C128 42,130 50,150 48 C168 44,176 36,190 40 C176 56,150 70,120 72 C90 74,60 72,10 70 Z" fill="#13171F"/><path d="M60 64 C80 60,96 62,110 58 C104 64,90 68,66 68 Z" fill="'+p+'"/>';
+  function side(m,l){return '<g transform="translate('+(m?420:0)+' 0) '+(m?"scale(-1,1)":"")+'"><rect x="4" y="4" width="200" height="170" rx="12" fill="'+p+'"/><path d="M22 136 C24 52,88 28,150 34 C188 36,198 64,196 98 C194 130,162 146,112 148 C74 150,38 148,22 136 Z" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-dasharray="4 3"/><g transform="translate(6 34) scale(1.05)">'+flame+'</g><line x1="104" y1="6" x2="104" y2="172" stroke="'+c+'" stroke-width="1.6" stroke-dasharray="6 4"/><line x1="6" y1="90" x2="202" y2="90" stroke="'+c+'" stroke-width="1.3" stroke-dasharray="2 3"/></g><text x="'+(m?314:104)+'" y="160" text-anchor="middle" font-weight="900" font-size="24" fill="#13171F">77</text><rect x="'+(m?378:14)+'" y="12" width="30" height="18" rx="4" fill="#13171F"/><text x="'+(m?393:29)+'" y="25" text-anchor="middle" font-size="12" font-weight="900" fill="'+g+'">'+l+'</text>';}
+  return '<svg viewBox="0 0 420 178" width="420">'+side(false,"L")+side(true,"R")+'</svg>';
+}
+function rasterize(W,H,draw){var c=document.createElement("canvas");c.width=W;c.height=H;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);x.fillStyle="#000";x.strokeStyle="#000";draw(x,W,H);var d=x.getImageData(0,0,W,H).data,b=new Uint8Array(W*H);for(var i=0,j=0;i<b.length;i++,j+=4)b[i]=(d[j]+d[j+1]+d[j+2])<384?1:0;return b;}
+function build(src,W,H,pxmm,wmm,removed){
+  var n=W*H,bin=new Uint8Array(src),lab=new Int32Array(n),q=new Int32Array(n),head=0,tail=0,i,p,x,y;
+  function seed(p){if(bin[p]===0&&lab[p]===0){lab[p]=1;q[tail++]=p;}}
+  function grow(id){while(head<tail){p=q[head++];x=p%W;y=(p/W)|0;if(x>0&&bin[p-1]===0&&lab[p-1]===0){lab[p-1]=id;q[tail++]=p-1;}if(x<W-1&&bin[p+1]===0&&lab[p+1]===0){lab[p+1]=id;q[tail++]=p+1;}if(y>0&&bin[p-W]===0&&lab[p-W]===0){lab[p-W]=id;q[tail++]=p-W;}if(y<H-1&&bin[p+W]===0&&lab[p+W]===0){lab[p+W]=id;q[tail++]=p+W;}}}
+  for(x=0;x<W;x++){seed(x);seed((H-1)*W+x);}for(y=0;y<H;y++){seed(y*W);seed(y*W+W-1);}grow(1);
+  var isl=[],id=2,minPx=2*pxmm*pxmm;
+  for(i=0;i<n;i++){if(bin[i]!==0||lab[i]!==0)continue;head=0;tail=0;var me=id++;lab[i]=me;q[tail++]=i;grow(me);var sx=0,sy=0;for(var k=0;k<tail;k++){sx+=q[k]%W;sy+=(q[k]/W)|0;}if(tail<minPx){for(k=0;k<tail;k++)bin[q[k]]=1;}else isl.push({id:me,n:tail,cx:sx/tail+.5,cy:sy/tail+.5});}
+  var before=Int32Array.from(lab),wpx=Math.max(2,Math.round(wmm*pxmm)),bridges=[];
+  function ray(s,a){var dx=Math.cos(a),dy=Math.sin(a),X=s.cx,Y=s.cy,lx=null,ly=null;for(var t=0;t<W+H;t++){var ix=Math.floor(X),iy=Math.floor(Y);if(ix<0||iy<0||ix>=W||iy>=H)return null;var P=iy*W+ix,Lb=lab[P];if(Lb===s.id){lx=ix;ly=iy;}else if(lx!==null&&bin[P]===0){if(Lb===1)return{x1:lx+.5,y1:ly+.5,x2:ix+.5,y2:iy+.5,a:a,s:s.id,len:Math.hypot(ix-lx,iy-ly)};return null;}X+=dx;Y+=dy;}return null;}
+  function paint(b){var r=wpx/2,vx=b.x2-b.x1,vy=b.y2-b.y1,l2=Math.max(1e-9,vx*vx+vy*vy),ext=1.5/Math.sqrt(l2);for(var Y=Math.max(0,Math.floor(Math.min(b.y1,b.y2)-r-2));Y<=Math.min(H-1,Math.ceil(Math.max(b.y1,b.y2)+r+2));Y++)for(var X=Math.max(0,Math.floor(Math.min(b.x1,b.x2)-r-2));X<=Math.min(W-1,Math.ceil(Math.max(b.x1,b.x2)+r+2));X++){var px=X+.5,py=Y+.5,t=((px-b.x1)*vx+(py-b.y1)*vy)/l2;if(t<-ext||t>1+ext)continue;t=Math.max(0,Math.min(1,t));var qx=b.x1+t*vx,qy=b.y1+t*vy;if((px-qx)*(px-qx)+(py-qy)*(py-qy)<=r*r){bin[Y*W+X]=0;lab[Y*W+X]=1;}}}
+  var pend=isl.slice().sort(function(a,b){return b.n-a.n;});
+  for(var pass=0;pass<4&&pend.length;pass++){var still=[];pend.forEach(function(s){var c=[];for(var k=0;k<16;k++){var b=ray(s,k*Math.PI/8);if(b)c.push(b);}var ch=[];if(c.length){c.sort(function(a,b){return a.len-b.len;});ch.push(c[0]);for(var j=1;j<c.length;j++){var d=Math.abs(c[j].a-c[0].a);d=Math.min(d,2*Math.PI-d);if(d>=2*Math.PI/3-1e-9&&c[j].len<=Math.max(3*c[0].len,c[0].len+30)){ch.push(c[j]);break;}}}
+      ch=ch.filter(function(b){return !removed.some(function(r){return Math.hypot((b.x1+b.x2)/2-r[0],(b.y1+b.y2)/2-r[1])<=6*pxmm;});});
+      if(!ch.length){still.push(s);return;}ch.forEach(function(b){paint(b);bridges.push(b);});for(var k2=0;k2<n;k2++)if(lab[k2]===s.id)lab[k2]=1;});
+    if(still.length===pend.length)break;pend=still;}
+  var done={};bridges.forEach(function(b){done[b.s]=1;});
+  return {bin:bin,before:before,islands:isl,bridges:bridges,hanging:isl.filter(function(s){return !done[s.id];})};
+}
+var WALL={removed:[]};
+function wallView(){
+  return '<div style="width:100%"><canvas id="wallCv" style="width:100%;cursor:pointer"></canvas><div style="display:flex;gap:12px;align-items:center;margin-top:10px"><svg id="wallGrid" viewBox="0 0 150 150" width="150" height="150"></svg><div class="hint" id="wallStat"></div></div></div>';
+}
+function gridSVG(){
+  var uw=289,uh=412,ov=10,cols=5,rows=5,artW=1400,artH=2000,covW=uw+(cols-1)*(uw-ov),covH=uh+(rows-1)*(uh-ov),offX=(covW-artW)/2,offY=(covH-artH)/2;
+  var s=Math.min(146/covW,146/covH),ox=(150-covW*s)/2,oy=(150-covH*s)/2;
+  function ink(x0,y0,x1,y1){for(var t=0;t<=1;t+=0.01){var ax=artW*(0.08+0.84*t),ay=artH*(0.92-0.84*t);if(ax+180>x0&&ax-180<x1&&ay+180>y0&&ay-180<y1)return true;}return false;}
+  var h='<rect x="'+(ox+offX*s)+'" y="'+(oy+offY*s)+'" width="'+(artW*s)+'" height="'+(artH*s)+'" fill="'+cssv("--paper")+'"/>'+
+    '<line x1="'+(ox+(offX+artW*0.08)*s)+'" y1="'+(oy+(offY+artH*0.92)*s)+'" x2="'+(ox+(offX+artW*0.92)*s)+'" y2="'+(oy+(offY+artH*0.08)*s)+'" stroke="#13171F" stroke-width="'+(360*s)+'" stroke-linecap="round"/>';
+  var printed=0;
+  for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){var x0=c*(uw-ov)-offX,y0=r*(uh-ov)-offY,blank=!ink(Math.max(0,x0),Math.max(0,y0),Math.min(artW,x0+uw),Math.min(artH,y0+uh));if(!blank)printed++;
+    var X=ox+c*(uw-ov)*s,Y=oy+r*(uh-ov)*s,w=uw*s,hh=uh*s;
+    h+=blank?'<rect x="'+X+'" y="'+Y+'" width="'+w+'" height="'+hh+'" fill="#6B7280" fill-opacity=".6" stroke="#9AA3B2" stroke-width=".5"/><path d="M'+(X+4)+' '+(Y+4)+' L'+(X+w-4)+' '+(Y+hh-4)+' M'+(X+w-4)+' '+(Y+4)+' L'+(X+4)+' '+(Y+hh-4)+'" stroke="#E5E7EB" stroke-width="1"/>':'<rect x="'+X+'" y="'+Y+'" width="'+w+'" height="'+hh+'" fill="none" stroke="'+cssv("--green")+'" stroke-width=".8"/>';}
+  return {svg:h,printed:printed};
+}
+function drawWall(){
+  var cv=$("wallCv");if(!cv)return;
+  var W=760,H=230,pxmm=2.4;
+  var src=rasterize(W,H,function(x){x.font='900 150px system-ui,"Arial Black",Arial,sans-serif';x.textAlign="center";x.textBaseline="middle";x.fillText("ROAR 8",W/2,H/2+6);});
+  var r=build(src,W,H,pxmm,3.5,WALL.removed);WALL.r=r;WALL.pxmm=pxmm;WALL.W=W;WALL.H=H;
+  cv.width=W;cv.height=H;var ctx=cv.getContext("2d"),im=ctx.createImageData(W,H),d=im.data;
+  var hang={};r.hanging.forEach(function(s){hang[s.id]=1;});
+  for(var i=0,j=0;i<r.bin.length;i++,j+=4){var c=r.bin[i]?[19,23,31]:(hang[r.before[i]]?[244,63,94]:[246,243,235]);d[j]=c[0];d[j+1]=c[1];d[j+2]=c[2];d[j+3]=255;}
+  ctx.putImageData(im,0,0);
+  ctx.strokeStyle="rgba(6,182,212,.55)";ctx.lineCap="round";ctx.lineWidth=12;
+  r.bridges.forEach(function(b){ctx.beginPath();ctx.moveTo(b.x1,b.y1);ctx.lineTo(b.x2,b.y2);ctx.stroke();});
+  var g=$("wallGrid"),G=gridSVG();
+  if(g)g.innerHTML=G.svg;
+  var st=$("wallStat");
+  if(st)st.innerHTML='<span class="badge '+(r.hanging.length?"b-rose":"b-green")+'">'+r.islands.length+' '+L.js_w_isl+' · '+r.bridges.length+' '+L.js_w_br+' · '+r.hanging.length+' '+L.js_w_hang+'</span><br>'+L.js_w_tap+'<br><b class="mono">'+L.js_w_print.replace("{P}",G.printed)+'</b>';
+}
+function craftView(){return '<canvas id="craftCv" width="420" height="240" style="width:100%;touch-action:none;cursor:grab"></canvas>';}
+var CR={a:[120,150],b:[300,100],drag:null};
+function drawCraft(){
+  var cv=$("craftCv");if(!cv)return;var x=cv.getContext("2d"),p=cssv("--paper"),cy=cssv("--cyan"),gd=cssv("--gold");
+  x.fillStyle=p;x.fillRect(0,0,420,240);
+  x.strokeStyle="#13171F";x.lineWidth=2;x.beginPath();x.moveTo(90,30);x.lineTo(330,30);x.lineTo(340,170);x.lineTo(210,225);x.lineTo(80,170);x.closePath();x.stroke();
+  x.setLineDash([4,3]);x.lineWidth=1;x.beginPath();x.moveTo(100,40);x.lineTo(320,40);x.lineTo(328,164);x.lineTo(210,214);x.lineTo(92,164);x.closePath();x.stroke();x.setLineDash([]);
+  for(var i=0;i<8;i++){var hx=110+i*28,hy=56;x.strokeStyle="#13171F";x.beginPath();x.arc(hx,hy,3,0,7);x.stroke();x.strokeStyle=cy;x.beginPath();x.moveTo(hx-7,hy);x.lineTo(hx+7,hy);x.moveTo(hx,hy-7);x.lineTo(hx,hy+7);x.stroke();}
+  x.strokeStyle=gd;x.lineWidth=2;x.setLineDash([6,4]);x.beginPath();x.moveTo(CR.a[0],CR.a[1]);x.lineTo(CR.b[0],CR.b[1]);x.stroke();x.setLineDash([]);
+  [[CR.a,"A"],[CR.b,"B"]].forEach(function(t){x.strokeStyle=cy;x.lineWidth=2;x.beginPath();x.arc(t[0][0],t[0][1],9,0,7);x.moveTo(t[0][0]-16,t[0][1]);x.lineTo(t[0][0]+16,t[0][1]);x.moveTo(t[0][0],t[0][1]-16);x.lineTo(t[0][0],t[0][1]+16);x.stroke();x.fillStyle=cy;x.font="900 15px system-ui";x.fillText(t[1],t[0][0]+12,t[0][1]-12);});
+  if(CR.drag!==null){var pt=CR.drag===0?CR.a:CR.b,Lp=[Math.min(370,Math.max(50,pt[0])),Math.max(50,pt[1]-80)];
+    x.save();x.beginPath();x.arc(Lp[0],Lp[1],44,0,7);x.clip();x.fillStyle="#fff";x.fillRect(Lp[0]-44,Lp[1]-44,88,88);x.translate(Lp[0],Lp[1]);x.scale(4,4);x.translate(-pt[0],-pt[1]);
+    x.strokeStyle="#13171F";x.lineWidth=.5;x.beginPath();x.moveTo(90,30);x.lineTo(330,30);x.lineTo(340,170);x.lineTo(210,225);x.lineTo(80,170);x.closePath();x.stroke();x.restore();
+    x.strokeStyle=gd;x.lineWidth=3;x.beginPath();x.arc(Lp[0],Lp[1],44,0,7);x.stroke();x.strokeStyle=cy;x.lineWidth=1;x.beginPath();x.moveTo(Lp[0]-44,Lp[1]);x.lineTo(Lp[0]+44,Lp[1]);x.moveTo(Lp[0],Lp[1]-44);x.lineTo(Lp[0],Lp[1]+44);x.stroke();}
+  var d=Math.hypot(CR.a[0]-CR.b[0],CR.a[1]-CR.b[1]);
+  var o=$("craftOut");if(o)o.textContent="d = "+d.toFixed(0)+" px · L = 42.0 mm → s = "+(42/d).toFixed(4)+" mm/px";
+}
+function bindCraft(){
+  var cv=$("craftCv");if(!cv)return;
+  function pos(e){var r=cv.getBoundingClientRect();return [(e.clientX-r.left)/r.width*420,(e.clientY-r.top)/r.height*240];}
+  cv.addEventListener("pointerdown",function(e){var p=pos(e),da=Math.hypot(p[0]-CR.a[0],p[1]-CR.a[1]),db=Math.hypot(p[0]-CR.b[0],p[1]-CR.b[1]);if(Math.min(da,db)>40)return;CR.drag=da<=db?0:1;cv.setPointerCapture(e.pointerId);drawCraft();});
+  cv.addEventListener("pointermove",function(e){if(CR.drag===null)return;var p=pos(e);p[0]=Math.max(0,Math.min(420,p[0]));p[1]=Math.max(0,Math.min(240,p[1]));if(CR.drag===0)CR.a=p;else CR.b=p;drawCraft();});
+  function up(){CR.drag=null;drawCraft();}cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+}
+function bindWall(){
+  var cv=$("wallCv");if(!cv)return;
+  cv.addEventListener("click",function(e){var r=cv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*WALL.W,y=(e.clientY-r.top)/r.height*WALL.H,R=WALL.r;if(!R)return;
+    var near=R.bridges.filter(function(b){return Math.hypot((b.x1+b.x2)/2-x,(b.y1+b.y2)/2-y)<=6*WALL.pxmm+6;});
+    if(near.length){WALL.removed.push([(near[0].x1+near[0].x2)/2,(near[0].y1+near[0].y2)/2]);}
+    else{var Lb=R.before[Math.floor(y)*WALL.W+Math.floor(x)];if(Lb>1){var s=R.islands.filter(function(i){return i.id===Lb;})[0];if(s)WALL.removed=WALL.removed.filter(function(p){return Math.hypot(p[0]-s.cx,p[1]-s.cy)>Math.max(60,Math.sqrt(s.n));});}}
+    drawWall();});
+}
+var DOMAIN="wall";
+var PASS={
+ tattoo:function(){return '<h3>'+L.d1_h+'</h3><dl><dt>'+L.js_mirror+'</dt><dd>T = 1 · M = A ⊕ D ⊕ T</dd><dt>'+L.js_prep+'</dt><dd>'+L.js_hollow+'</dd><dt>'+L.js_floor+'</dt><dd>203 dpi ≥ 0.25 mm</dd><dt>'+L.js_sizes+'</dt><dd>40 · 80 · 140 · 220 · 320 mm</dd><dt>'+L.js_paper+'</dt><dd>A4 · Letter · Legal 14"</dd></dl><p class="hint">'+L.js_tat_hint+'</p>';},
+ auto:function(){return '<h3>'+L.d2_h+'</h3><dl><dt>'+L.js_mirror+'</dt><dd>T = 0 · '+L.js_lr+'</dd><dt>'+L.js_mask+'</dt><dd>'+L.js_mask_v+'</dd><dt>'+L.js_marks+'</dt><dd>'+L.js_marks_v+'</dd><dt>'+L.js_sizes+'</dt><dd>150 · 300 · 600 · 900 · 1200 mm</dd><dt>'+L.js_grid+'</dt><dd>1×1 … 4×4 · A3 · Tabloid</dd></dl><p class="hint">'+L.js_auto_hint+'</p>';},
+ wall:function(){return '<h3>'+L.d3_h+'</h3><dl><dt>'+L.js_isl+'</dt><dd>BFS · '+L.js_4n+' · '+L.js_specks+' &lt; 2 mm²</dd><dt>'+L.js_br+'</dt><dd>2.0–6.0 mm · '+L.js_2sup+'</dd><dt>'+L.js_grid+'</dt><dd>'+L.js_up6+'</dd><dt>PDF</dt><dd>'+L.js_sh0+'</dd></dl><p class="hint">'+L.js_wall_hint+'</p>';},
+ craft:function(){return '<h3>'+L.d4_h+'</h3><dl><dt>'+L.js_mirror+'</dt><dd>T = 0 · '+L.js_toner+'</dd><dt>'+L.js_scale+'</dt><dd>A—B · '+L.js_loupe+'</dd><dt>'+L.js_cut+'</dt><dd>0.25 · 0.35 · 0.80 · 1.60 mm</dd><dt>'+L.js_sizes+'</dt><dd>50 · 100 · 200 · 400 mm</dd></dl><p class="mono hint" id="craftOut"></p><p class="hint">'+L.js_craft_hint+'</p>';}
+};
+function renderStand(){
+  var v=$("view"),p=$("passport");
+  document.querySelectorAll("#tabs button").forEach(function(b){b.setAttribute("aria-selected",b.getAttribute("data-d")===DOMAIN?"true":"false");});
+  if(v){v.innerHTML=DOMAIN==="tattoo"?tattooView():DOMAIN==="auto"?autoView():DOMAIN==="wall"?wallView():craftView();}
+  if(p)p.innerHTML=PASS[DOMAIN]();
+  if(DOMAIN==="wall"){drawWall();bindWall();}
+  if(DOMAIN==="craft"){drawCraft();bindCraft();}
+}
+var tabs=$("tabs");if(tabs)tabs.addEventListener("click",function(e){var b=e.target.closest("[data-d]");if(!b)return;DOMAIN=b.getAttribute("data-d");renderStand();});
+
+var STEP=0;
+function phoneHead(title,sub,dom){return '<div class="sb"><span>9:41</span><span>✈ ▮▮</span></div><div class="sh"><div><b>'+title+'</b><div style="color:var(--muted);font-size:11px">'+sub+'</div></div><div class="mini-seg"><span class="on">'+L.badge_lang+'</span><span>2/2</span></div></div>'+(dom?'<div class="dom">'+L.js_ph_doms.map(function(s,i){return '<span class="'+(i===2?"on":"")+'">'+s+'</span>';}).join("")+'</div>':"");}
+function screens(){
+  var P=gridSVG().printed;
+  return [
+    phoneHead(L.js_ph_proj,L.js_ph_shelf,false)+'<div class="sbody"><div class="mcard">🖨 Canon · AirPrint · <span class="mono" style="color:var(--gold)">kx 1.012 ky 0.996</span></div><div class="mcard"><b>SPECIMEN</b><br><span style="color:var(--muted)">'+L.js_ph_demo+'</span></div><div class="mcard"><b>ROAR · '+L.js_ph_wall+'</b><br><span class="mono" style="color:var(--gold)">1400.0 × 2000.0 mm</span><br><span style="color:var(--green)">5×5 A3 · '+L.js_ph_sh.replace("{P}",P)+'</span></div><div class="mcard"><b>'+L.js_ph_sheath+'</b><br><span class="mono" style="color:var(--gold)">92.0 × 260.0 mm</span></div></div><div class="scta">＋ '+L.js_ph_imp+'</div>',
+    phoneHead(L.js_ph_cont,"ROAR",true)+'<div class="sbody"><div class="mcard" style="padding:4px"><canvas id="tourCv" width="270" height="120" style="width:100%;border-radius:10px"></canvas></div><div class="mcard">'+L.js_ph_ab+' <b style="float:right;color:var(--green)">●</b><br>'+L.js_ph_w+' <span class="mono" style="float:right;color:var(--gold)">3.5 mm</span></div><div class="mcard" style="border-color:var(--green);color:var(--green)">'+L.js_ph_is4+'</div></div><div class="scta">'+L.js_ph_nx1+' →</div>',
+    phoneHead(L.js_ph_sz,"ROAR",true)+'<div class="sbody"><div class="mcard"><span style="color:var(--muted)">'+L.js_ph_wh+'</span><br><b class="mono" style="font-size:16px;color:var(--gold)">1400.0 × 2000.0 mm</b></div><div class="mcard" style="display:flex;justify-content:space-around;text-align:center"><div><span style="color:var(--muted);font-size:10px">'+L.js_ph_onp+'</span><br><b style="font-size:26px;color:var(--violet)">F →</b></div><div style="align-self:center;color:var(--gold)">⇄</div><div><span style="color:var(--muted);font-size:10px">'+L.js_ph_onw+'</span><br><b style="font-size:26px">F →</b></div></div><div class="mcard mono">M = 0 ⊕ 0 ⊕ 0 = 0</div><div class="mcard">500 · 1000 · 1500 · <b style="color:var(--gold)">2000</b> · 2500</div></div><div class="scta">'+L.js_ph_nx2+' →</div>',
+    phoneHead(L.js_ph_pp,"ROAR",true)+'<div class="sbody"><div class="mcard" style="display:flex;justify-content:center"><svg id="tourGrid" viewBox="0 0 150 150" width="170" height="170"></svg></div><div class="mcard mono" style="color:var(--gold)">5×5 A3 · '+L.js_w_print.replace("{P}",P)+' · 120 dpi</div><div class="mcard">'+L.js_ph_seam+' X <span class="mono" style="float:right">+1.5 mm</span></div></div><div class="scta">⎙ '+L.js_ph_exp.replace("{N}",P+1)+'</div>'
+  ];
+}
+function renderTour(){
+  var ph=$("phone");if(!ph)return;
+  ph.innerHTML=screens()[STEP];
+  document.querySelectorAll("#steps button").forEach(function(b){b.setAttribute("aria-selected",+b.getAttribute("data-s")===STEP?"true":"false");});
+  var tc=$("tourCv");if(tc){var W=270,H=120,src=rasterize(W,H,function(x){x.font='900 76px system-ui,"Arial Black",Arial';x.textAlign="center";x.textBaseline="middle";x.fillText("ROAR",W/2,H/2+4);}),r=build(src,W,H,1.0,3.5,[]),c=tc.getContext("2d"),im=c.createImageData(W,H);
+    for(var i=0,j=0;i<r.bin.length;i++,j+=4){var v=r.bin[i]?[19,23,31]:[246,243,235];im.data[j]=v[0];im.data[j+1]=v[1];im.data[j+2]=v[2];im.data[j+3]=255;}c.putImageData(im,0,0);}
+  var tg=$("tourGrid");if(tg)tg.innerHTML=gridSVG().svg;
+}
+var steps=$("steps");if(steps)steps.addEventListener("click",function(e){var b=e.target.closest("[data-s]");if(!b)return;STEP=+b.getAttribute("data-s");renderTour();});
+function renderAll(){renderStand();renderTour();}
+syncTheme();renderAll();
+})();
+</script>
+</body>
+</html>

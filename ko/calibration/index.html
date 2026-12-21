@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>무료 1:1 프린터 실물 배율 보정 (kx / ky) &amp; 6×6 대형 벽화 분할 계산기 — StencilScale</title>
+<meta name="description" content="서버 업로드 없는 무료 오프라인 브라우저 도구: 100.0 × 200.0 mm 벡터 보정 PDF를 인쇄해 자로 측정하고 kx / ky 보정값과 최대 6×6장 분할 레이아웃을 계산하세요.">
+<link rel="canonical" href="https://blackpirat888.github.io/StencilScale/ko/calibration/">
+<link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/StencilScale/calibration/">
+<link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/StencilScale/ru/calibration/">
+<link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/StencilScale/de/calibration/">
+<link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/StencilScale/es/calibration/">
+<link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/StencilScale/zh/calibration/">
+<link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/StencilScale/ja/calibration/">
+<link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/StencilScale/ko/calibration/">
+<link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/StencilScale/calibration/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Colibri Labs">
+<meta property="og:title" content="무료 1:1 프린터 실물 배율 보정 (kx / ky) &amp; 6×6 대형 벽화 분할 계산기 — StencilScale">
+<meta property="og:description" content="서버 업로드 없는 무료 오프라인 브라우저 도구: 100.0 × 200.0 mm 벡터 보정 PDF를 인쇄해 자로 측정하고 kx / ky 보정값과 최대 6×6장 분할 레이아웃을 계산하세요.">
+<meta property="og:url" content="https://blackpirat888.github.io/StencilScale/ko/calibration/">
+<meta property="og:image" content="https://blackpirat888.github.io/StencilScale/assets/og-card-1200x630.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#090A0D">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://blackpirat888.github.io/StencilScale/ko/calibration/#software",
+  "name": "무료 1:1 프린터 실물 배율 보정 (kx / ky) & 6×6 대형 벽화 분할 계산기 — StencilScale",
+  "url": "https://blackpirat888.github.io/StencilScale/ko/calibration/",
+  "description": "서버 업로드 없는 무료 오프라인 브라우저 도구: 100.0 × 200.0 mm 벡터 보정 PDF를 인쇄해 자로 측정하고 kx / ky 보정값과 최대 6×6장 분할 레이아웃을 계산하세요.",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "ko",
+  "operatingSystem": "Any",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Colibri Labs",
+    "url": "https://blackpirat888.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "name": "Free browser tool",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://blackpirat888.github.io/StencilScale/ko/calibration/"
+  }
+}</script>
+<script>(function(){try{if(localStorage.getItem('ss-theme')==='light')document.documentElement.classList.add('light');}catch(e){}})();</script>
+<style>
+:root{--bg:#090A0D;--surf:#12151E;--card:#1A1F2C;--line:#2E374B;--text:#F3F5F9;--muted:#9BA6B9;--gold:#E5C158;--onGold:#090A0D;--cyan:#06B6D4;--green:#10B981;--rose:#F43F5E;--amber:#F59E0B;--paper:#F6F3EB}
+html.light{--bg:#F6F3EC;--surf:#FFFDF9;--card:#EFECE4;--line:#D6CEBE;--text:#14181F;--muted:#57534E;--gold:#C89B27;--onGold:#fff;--cyan:#0E7490;--green:#047857;--rose:#BE123C;--amber:#B45309;--paper:#fff}
+html[lang=en] [lang=ru],html[lang=ru] [lang=en]{display:none!important}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold)}.wrap{width:min(1040px,calc(100% - 36px));margin:auto}
+header{border-bottom:1px solid var(--line)}.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800}.brand img{width:34px;height:34px;border-radius:9px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:11px;padding:3px;gap:2px;background:var(--surf)}
+.seg{flex-wrap:wrap}
+.seg button,.seg a{font:inherit;font-size:12.5px;font-weight:700;border:0;background:none;color:var(--muted);padding:6px 9px;border-radius:8px;cursor:pointer;min-height:34px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.seg button:hover,.seg a:hover{color:var(--text)}
+.seg button[aria-pressed=true],.seg a[aria-current=page]{background:var(--gold);color:var(--onGold)}
+.cl-hub-pill{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:750;text-decoration:none;color:var(--gold);background:var(--surf);border:1px solid var(--line)}
+:root:is(:lang(zh),:lang(ja),:lang(ko)) :is(h1,h2){letter-spacing:0;line-height:1.2}:root:lang(ko){word-break:keep-all}
+h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.03em;line-height:1.08;margin:34px 0 10px}
+h2{font-size:26px;margin:0 0 6px;letter-spacing:-.02em}.lead{color:var(--muted);max-width:66ch;margin:0 0 24px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:22px;margin:0 0 20px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:var(--muted)}
+input,select{font:inherit;font-size:17px;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);min-width:130px;min-height:48px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-weight:750;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--gold);color:var(--onGold);border-color:transparent}
+.out{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--card);border-radius:14px;padding:12px}.kpi span{display:block;color:var(--muted);font-size:12px;font-weight:700}.kpi b{font:800 22px ui-monospace,"DejaVu Sans Mono",Menlo,monospace;color:var(--gold)}
+.plate{margin-top:14px;border-radius:14px;padding:12px 14px;font-weight:700;border:1px solid}
+.warn{color:var(--amber);border-color:var(--amber);background:color-mix(in srgb,var(--amber) 12%,transparent)}
+.ok{color:var(--green);border-color:var(--green);background:color-mix(in srgb,var(--green) 12%,transparent)}
+.bad{color:var(--rose);border-color:var(--rose);background:color-mix(in srgb,var(--rose) 12%,transparent)}
+.two{display:grid;grid-template-columns:1fr 280px;gap:20px;align-items:start}
+svg{max-width:100%;height:auto;display:block}
+ol{color:var(--muted);padding-left:20px}footer{color:var(--muted);font-size:14px;padding:26px 0 50px}footer a{color:var(--muted);margin-right:14px}
+@media(max-width:780px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+    <a class="brand" href="../index.html"><img src="../../assets/icon-192.png" alt="" width="34" height="34">StencilScale 1:1</a>
+    <a class="cl-hub-pill" href="https://blackpirat888.github.io/ko/">모든 앱 보기 ↗</a>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <nav class="seg" aria-label="Language">
+      <a href="https://blackpirat888.github.io/StencilScale/calibration/" data-lang="en" hreflang="en" lang="en">EN</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ru/calibration/" data-lang="ru" hreflang="ru" lang="ru">RU</a>
+      <a href="https://blackpirat888.github.io/StencilScale/de/calibration/" data-lang="de" hreflang="de" lang="de">DE</a>
+      <a href="https://blackpirat888.github.io/StencilScale/es/calibration/" data-lang="es" hreflang="es" lang="es">ES</a>
+      <a href="https://blackpirat888.github.io/StencilScale/zh/calibration/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ja/calibration/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ko/calibration/" data-lang="ko" hreflang="ko" lang="ko" aria-current="page">한국어</a>
+    </nav>
+    <div class="seg" id="themeSeg"><button type="button" data-theme="dark" aria-label="Dark">☾</button><button type="button" data-theme="light" aria-label="Light">☀</button></div>
+  </div>
+</div></header>
+<main class="wrap">
+  <h1>지금 쓰시는 프린터, 정말 1:1 실물 크기로 인쇄되고 있나요?</h1>
+  <p class="lead">파일 업로드 없이 브라우저에서 10초 만에 확인하세요. 100% 배율로 시트를 출력한 뒤 자로 테두리를 재어 숫자 두 개만 입력하면 됩니다.</p>
+
+  <section class="card">
+    <h2>1 · 기준 보정 시트(PDF) 다운로드</h2>
+    <p class="lead" style="margin-bottom:14px">순수 벡터 PDF: 100.0 × 200.0 mm 기준 프레임(선 중심 간격), 밀리미터 눈금, 50.0 × 50.0 mm 검수 사각형 및 0.15–0.70 mm 선 굵기 샘플 포함.</p>
+    <div class="row">
+      <button type="button" class="btn primary" data-pdf="a4">PDF 다운로드 · A4</button>
+      <button type="button" class="btn primary" data-pdf="letter">PDF 다운로드 · US Letter</button>
+    </div>
+    <ol>
+      <li>반드시 100% / ‘실제 크기(Actual Size)’로 인쇄하고 ‘용지에 맞춤(Fit to Page)’을 끄세요.</li>
+      <li>프레임 선의 중심과 중심 사이 가로 X(100.0 mm)와 세로 Y(200.0 mm)를 자로 측정합니다.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>2 · kx / ky</h2>
+    <div class="row">
+      <label><span>X 실측값, mm</span><input id="mx" inputmode="decimal" placeholder="100.0"></label>
+      <label><span>Y 실측값, mm</span><input id="my" inputmode="decimal" placeholder="200.0"></label>
+    </div>
+    <div class="out" id="calOut"></div>
+    <div id="calPlate"></div>
+  </section>
+
+  <section class="card">
+    <h2>3 · 대형 벽화 스텐실 용지 분할 플래너</h2>
+    <p class="lead" style="margin-bottom:14px">용지 겹침(오버랩) 10 mm, 가장자리 인쇄 여백 4 mm 기준이며 장수가 더 적게 드는 가로/세로 방향을 자동 선택합니다.</p>
+    <div class="two">
+      <div>
+        <div class="row">
+          <label><span>전체 가로</span><input id="ww" inputmode="decimal" value="1400"></label>
+          <label><span>전체 세로</span><input id="wh" inputmode="decimal" value="2000"></label>
+          <label><span>단위</span><select id="wu"><option value="mm">mm</option><option value="in">in</option></select></label>
+          <label><span>용지 규격</span><select id="wp"><option value="a4">A4 210×297</option><option value="letter">Letter 8.5×11"</option><option value="legal">Legal 8.5×14"</option><option value="a3" selected>A3 297×420</option><option value="tabloid">Tabloid 11×17"</option></select></label>
+        </div>
+        <div class="out" id="layOut"></div>
+        <div id="layPlate"></div>
+      </div>
+      <svg id="laySvg" viewBox="0 0 280 280" width="280" height="280"></svg>
+    </div>
+  </section>
+  <p class="lead">StencilScale 1:1은 프린터별 kx / ky를 저장하고 조립 지도가 포함된 최대 6×6장 분할 PDF를 생성합니다. <a href="../../get/index.html?lang=ko">앱 다운로드 →</a></p>
+</main>
+<footer><div class="wrap">Colibri Labs · <a href="../index.html">StencilScale 1:1</a><a href="../../legal/index.html?lang=ko#privacy">개인정보 처리방침</a><a href="../../legal/index.html?lang=ko#terms">이용약관</a><a href="https://blackpirat888.github.io/ko/">모든 앱 보기 ↗</a><a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></div></footer>
+<div style="text-align:center;padding:10px 16px 22px;font-size:13px;"><a href="../../test-square/index.html?lang=ko" style="color:inherit;opacity:0.8;">1인치 / 100 mm 테스트 사각형 배율 계산기</a> · <a href="../../print-actual-size/index.html?lang=ko" style="color:inherit;opacity:0.8;">가이드: 프린터 3~6% 축소 출력 해결법</a></div>
+<script>
+(function(){
+"use strict";
+var L={"cal_title": "무료 1:1 프린터 실물 배율 보정 (kx / ky) & 6×6 대형 벽화 분할 계산기 — StencilScale", "cal_desc": "서버 업로드 없는 무료 오프라인 브라우저 도구: 100.0 × 200.0 mm 벡터 보정 PDF를 인쇄해 자로 측정하고 kx / ky 보정값과 최대 6×6장 분할 레이아웃을 계산하세요.", "cal_h1": "지금 쓰시는 프린터, 정말 1:1 실물 크기로 인쇄되고 있나요?", "cal_lead": "파일 업로드 없이 브라우저에서 10초 만에 확인하세요. 100% 배율로 시트를 출력한 뒤 자로 테두리를 재어 숫자 두 개만 입력하면 됩니다.", "cal_s1_h": "기준 보정 시트(PDF) 다운로드", "cal_s1_p": "순수 벡터 PDF: 100.0 × 200.0 mm 기준 프레임(선 중심 간격), 밀리미터 눈금, 50.0 × 50.0 mm 검수 사각형 및 0.15–0.70 mm 선 굵기 샘플 포함.", "cal_dl_a4": "PDF 다운로드 · A4", "cal_dl_lt": "PDF 다운로드 · US Letter", "cal_li1": "반드시 100% / ‘실제 크기(Actual Size)’로 인쇄하고 ‘용지에 맞춤(Fit to Page)’을 끄세요.", "cal_li2": "프레임 선의 중심과 중심 사이 가로 X(100.0 mm)와 세로 Y(200.0 mm)를 자로 측정합니다.", "cal_mx": "X 실측값, mm", "cal_my": "Y 실측값, mm", "cal_sx": "가로 배율 X", "cal_sy": "세로 배율 Y", "cal_msg_bad": "숫자를 확인해 주세요: 오차가 15%를 넘습니다(오타일 가능성이 높습니다).", "cal_msg_fit": "인쇄 창에서 ‘용지에 맞춤(Fit to Page)’이 켜져 있는 전형적인 수치입니다! 옵션을 끄고 100%로 다시 인쇄해 측정해 보세요.", "cal_msg_ok": "정확합니다! 프린터가 오차 없이 1:1 실물 크기로 출력하고 있습니다.", "cal_msg_save": "계산된 kx와 ky를 StencilScale 앱에 저장하세요: PDF 내보내기 시 1/kx, 1/ky로 정확히 한 번 보정합니다.", "cal_s3_h": "대형 벽화 스텐실 용지 분할 플래너", "cal_s3_p": "용지 겹침(오버랩) 10 mm, 가장자리 인쇄 여백 4 mm 기준이며 장수가 더 적게 드는 가로/세로 방향을 자동 선택합니다.", "cal_ww": "전체 가로", "cal_wh": "전체 세로", "cal_wu": "단위", "cal_wp": "용지 규격", "cal_k_grid": "분할 그리드", "cal_k_sh": "총 장수", "cal_k_ori": "용지 방향", "cal_land": "가로 방향", "cal_port": "세로 방향", "cal_k_fld": "장당 유효 영역, mm", "cal_k_cov": "전체 커버 범위, m", "cal_over_sug": "6×6장을 초과합니다 — 용지를 {S} 규격으로 변경해 보세요.", "cal_over_max": "A3 / Tabloid에서도 6×6장을 초과합니다 — 전체 크기를 줄여 주세요.", "cal_lay_ok": "앱에서는 빈 타일을 자동으로 건너뛰고 0번 시트에 전체 조립 지도를 출력합니다.", "cal_foot_p": "StencilScale 1:1은 프린터별 kx / ky를 저장하고 조립 지도가 포함된 최대 6×6장 분할 PDF를 생성합니다.", "cal_get_a": "앱 다운로드 →"};
+var D=document.documentElement;
+function $(i){return document.getElementById(i);}
+function store(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+function num(id){var el=$(id);if(!el)return NaN;return parseFloat(String(el.value).replace(",","."));}
+function syncTheme(){
+  var light=D.classList.contains("light");
+  document.querySelectorAll("#themeSeg button").forEach(function(b){b.setAttribute("aria-pressed",(b.getAttribute("data-theme")==="light")===light?"true":"false");});
+}
+var ts=$("themeSeg");if(ts)ts.addEventListener("click",function(e){var b=e.target.closest("[data-theme]");if(!b)return;D.classList.toggle("light",b.getAttribute("data-theme")==="light");store("ss-theme",D.classList.contains("light")?"light":"dark");syncTheme();layout();});
+/* ---------- PDF (pure JS, base-14 Helvetica, vector, uncompressed) ---------- */
+var K=72/25.4;
+function f(v){var s=v.toFixed(3).replace(/0+$/,"").replace(/\.$/,"");return s==="-0"?"0":s;}
+function makePdf(paper){
+  var W=paper==="letter"?215.9:210,H=paper==="letter"?279.4:297,c=[];
+  c.push(f(K)+" 0 0 "+f(-K)+" 0 "+f(H*K)+" cm");                 // mm, origin top-left, y down
+  function L(x1,y1,x2,y2){c.push(f(x1)+" "+f(y1)+" m "+f(x2)+" "+f(y2)+" l S");}
+  function txt(size,x,y,s,bold){var esc=s.replace(/\\/g,"\\\\").replace(/\(/g,"\\(").replace(/\)/g,"\\)");c.push("BT /"+(bold?"F2":"F1")+" "+f(size/K)+" Tf 1 0 0 -1 "+f(x)+" "+f(y)+" Tm ("+esc+") Tj ET");}
+  function ctr(size,x,y,s,bold){txt(size,x-s.length*size/K*(bold?0.3:0.27),y,s,bold);}
+  var fx=(W-100)/2,fy=34;
+  c.push("0 g 0 G");
+  ctr(12,W/2,16,"StencilScale 1:1 - Calibration test sheet (10 seconds)",true);
+  ctr(7,W/2,23,"blackpirat888.github.io/StencilScale/calibration  -  "+(paper==="letter"?"US Letter":"A4")+"  -  print at 100 %",false);
+  c.push("0.25 w []0 d "+f(fx)+" "+f(fy)+" 100 200 re S");
+  c.push("0.12 w");
+  for(var i=0;i<=100;i++)L(fx+i,fy,fx+i,fy+(i%10===0?4:i%5===0?2.8:1.6));
+  for(i=0;i<=200;i++)L(fx,fy+i,fx+(i%10===0?4:i%5===0?2.8:1.6),fy+i);
+  ctr(8,fx+50,fy-2,"X = 100.0 mm",true);txt(8,fx+104,fy+100,"Y = 200.0 mm",true);
+  [0.15,0.20,0.25,0.35,0.50,0.70].forEach(function(w,k){var y=fy+16+k*8;c.push(f(w)+" w []0 d");L(fx+10,y,fx+46,y);c.push("[1 1]0 d");L(fx+54,y,fx+90,y);c.push("[]0 d");txt(6,fx-16,y+1,w.toFixed(2)+" mm",false);});
+  c.push("0.25 w "+f(fx+25)+" "+f(fy+80)+" 50 50 re S");ctr(9,fx+50,fy+107,"50.0 x 50.0 mm",true);
+  // F and arrow as paths (font independent)
+  c.push(f(fx+34)+" "+f(fy+160)+" 4 22 re f "+f(fx+34)+" "+f(fy+160)+" 14 4 re f "+f(fx+34)+" "+f(fy+169)+" 11 4 re f");
+  c.push("1.6 w");L(fx+54,fy+171,fx+68,fy+171);L(fx+63,fy+166,fx+68,fy+171);L(fx+63,fy+176,fx+68,fy+171);
+  var ty=fy+212;
+  ["1. Print at 100 % / Actual size. Turn OFF 'Fit to page'.","2. Measure X (frame 100.0) and Y (200.0) between line centres.","3. Enter X and Y in StencilScale 1:1 or on the web page to get kx / ky."].forEach(function(s){txt(7.5,fx-20,ty,s,false);ty+=5.5;});
+  var content=c.join("\n");
+  var objs=["<< /Type /Catalog /Pages 2 0 R >>","<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+    "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 "+f(W*K)+" "+f(H*K)+"] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>",
+    "<< /Length "+content.length+" >>\nstream\n"+content+"\nendstream",
+    "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
+    "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>",
+    "<< /Title (StencilScale calibration sheet) /Producer (StencilScale web 1.0) >>"];
+  var out="%PDF-1.4\n",offs=[];
+  objs.forEach(function(o,k){offs.push(out.length);out+=(k+1)+" 0 obj\n"+o+"\nendobj\n";});
+  var x=out.length;out+="xref\n0 "+(objs.length+1)+"\n0000000000 65535 f \n";
+  offs.forEach(function(o){out+=("0000000000"+o).slice(-10)+" 00000 n \n";});
+  out+="trailer\n<< /Size "+(objs.length+1)+" /Root 1 0 R /Info 7 0 R >>\nstartxref\n"+x+"\n%%EOF\n";
+  return out;
+}
+window.SS_makePdf=makePdf;
+document.querySelectorAll("[data-pdf]").forEach(function(b){b.addEventListener("click",function(){
+  var p=b.getAttribute("data-pdf"),blob=new Blob([makePdf(p)],{type:"application/pdf"}),u=URL.createObjectURL(blob),a=document.createElement("a");
+  a.href=u;a.download="StencilScale_calibration_"+(p==="letter"?"Letter":"A4")+".pdf";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);});});
+function kpi(l,v){return '<div class="kpi"><span>'+l+'</span><b>'+v+'</b></div>';}
+function calc(){
+  var o=$("calOut"),pl=$("calPlate");if(!o||!pl)return;
+  var x=num("mx"),y=num("my");
+  if(!(x>0)||!(y>0)){o.innerHTML=kpi("kx","—")+kpi("ky","—");pl.innerHTML="";return;}
+  var rx=x/100,ry=y/200;
+  o.innerHTML=kpi("kx",rx.toFixed(4))+kpi("ky",ry.toFixed(4))+kpi(L.cal_sx,(rx*100).toFixed(2)+" %")+kpi(L.cal_sy,(ry*100).toFixed(2)+" %");
+  var band=function(r){return r>=0.935&&r<=0.968;};
+  var msg,cls;
+  if(rx<=0.85||rx>=1.15||ry<=0.85||ry>=1.15){cls="bad";msg=L.cal_msg_bad;}
+  else if(band(rx)&&band(ry)&&Math.abs(rx-ry)<=0.008){cls="warn";msg=L.cal_msg_fit;}
+  else if(Math.abs(rx-1)<=0.002&&Math.abs(ry-1)<=0.002){cls="ok";msg=L.cal_msg_ok;}
+  else{cls="ok";msg=L.cal_msg_save;}
+  pl.innerHTML='<div class="plate '+cls+'">'+msg+'</div>';
+}
+["mx","my"].forEach(function(id){var el=$(id);if(el)el.addEventListener("input",calc);});
+var PAPER={a4:[210000,297000,"A4"],letter:[215900,279400,"Letter"],legal:[215900,355600,'Legal 14"'],a3:[297000,420000,"A3"],tabloid:[279400,431800,'Tabloid 11×17"']};
+function count(art,us,ov){return art<=us?1:Math.ceil((art-us)/(us-ov))+1;}
+function plan(aw,ah,p,land){var pw=land?PAPER[p][1]:PAPER[p][0],ph=land?PAPER[p][0]:PAPER[p][1],m=4000,ov=10000,uw=pw-2*m,uh=ph-2*m,c=count(aw,uw,ov),r=count(ah,uh,ov);return{land:land,uw:uw,uh:uh,cols:c,rows:r,n:c*r,covW:uw+(c-1)*(uw-ov),covH:uh+(r-1)*(uh-ov)};}
+function layout(){
+  var o=$("layOut"),pl=$("layPlate"),sv=$("laySvg");if(!o||!pl||!sv)return;
+  var u=($("wu")||{}).value==="in"?25.4:1,p=($("wp")||{}).value||"a3";
+  var aw=Math.round(num("ww")*u*1000),ah=Math.round(num("wh")*u*1000);
+  if(!(aw>0)||!(ah>0)){o.innerHTML="";pl.innerHTML="";sv.innerHTML="";return;}
+  var a=plan(aw,ah,p,false),b=plan(aw,ah,p,true),Lp=b.n<a.n?b:a;
+  var mm=function(v){return (v/1000).toFixed(1);};
+  o.innerHTML=kpi(L.cal_k_grid,Lp.cols+"×"+Lp.rows)+kpi(L.cal_k_sh,Lp.n)+kpi(L.cal_k_ori,Lp.land?L.cal_land:L.cal_port)+kpi(L.cal_k_fld,mm(Lp.uw)+"×"+mm(Lp.uh))+kpi(L.cal_k_cov,(Lp.covW/1e6).toFixed(2)+"×"+(Lp.covH/1e6).toFixed(2));
+  var msg="",cls="ok";
+  if(Lp.cols>6||Lp.rows>6){cls="warn";var sug=null;["a3","tabloid"].forEach(function(q){if(sug)return;var x=plan(aw,ah,q,false),y=plan(aw,ah,q,true),z=y.n<x.n?y:x;if(z.cols<=6&&z.rows<=6)sug=PAPER[q][2];});
+    msg=sug?L.cal_over_sug.replace("{S}",sug):L.cal_over_max;}
+  else msg=L.cal_lay_ok;
+  pl.innerHTML='<div class="plate '+cls+'">'+msg+'</div>';
+  var cs=getComputedStyle(D),gold=cs.getPropertyValue("--gold").trim(),green=cs.getPropertyValue("--green").trim(),paper=cs.getPropertyValue("--paper").trim();
+  var s=Math.min(268/Lp.covW,268/Lp.covH),ox=(280-Lp.covW*s)/2,oy=(280-Lp.covH*s)/2,offX=(Lp.covW-aw)/2,offY=(Lp.covH-ah)/2,h="";
+  h+='<rect x="'+(ox+offX*s)+'" y="'+(oy+offY*s)+'" width="'+(aw*s)+'" height="'+(ah*s)+'" fill="'+paper+'" stroke="'+gold+'" stroke-width="1.2"/>';
+  for(var r=0;r<Lp.rows;r++)for(var c=0;c<Lp.cols;c++){var X=ox+c*(Lp.uw-10000)*s,Y=oy+r*(Lp.uh-10000)*s;h+='<rect x="'+X+'" y="'+Y+'" width="'+Lp.uw*s+'" height="'+Lp.uh*s+'" fill="none" stroke="'+green+'" stroke-width=".9"/>';if(Lp.cols*Lp.rows<=36)h+='<text x="'+(X+3)+'" y="'+(Y+11)+'" font-size="9" font-weight="800" fill="'+green+'">'+String.fromCharCode(65+r)+(c+1)+'</text>';}
+  sv.innerHTML=h;
+}
+["ww","wh","wu","wp"].forEach(function(id){var el=$(id);if(el){el.addEventListener("input",layout);el.addEventListener("change",layout);}});
+syncTheme();calc();layout();
+})();
+</script>
+</body>
+</html>

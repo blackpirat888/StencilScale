@@ -1,82 +1,117 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PDF Pattern Test Square Wrong Size? 1-Inch &amp; 100 mm Scale Calculator</title>
-<meta name="description" content="Measured 0.94 in instead of 1 inch or 95 mm instead of 100 mm on your sewing or leather PDF pattern? Calculate exact printer scale correction offline in your browser.">
+<title>PDF Pattern Test Square Wrong Size? 1-Inch &amp; 100 mm Scale Calculator | StencilScale</title>
+<meta name="description" content="When a 1-inch test square measures 0.94–0.97 in (or a 100 mm square prints at 94–97 mm), your PDF viewer or mobile AirPrint dialog silently applied Fit to Printable Area instead of Actual Size (100%).">
 <link rel="canonical" href="https://blackpirat888.github.io/StencilScale/test-square/">
+<link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/StencilScale/test-square/?lang=en">
+<link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/StencilScale/test-square/?lang=ru">
+<link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/StencilScale/test-square/?lang=de">
+<link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/StencilScale/test-square/?lang=es">
+<link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/StencilScale/test-square/?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/StencilScale/test-square/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/StencilScale/test-square/?lang=ko">
+<link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/StencilScale/test-square/">
+<link rel="icon" href="../assets/icon-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF Pattern Test Square Wrong Size? 1-Inch & 100 mm Scale Calculator | StencilScale", "url": "https://blackpirat888.github.io/StencilScale/test-square/", "description": "When a 1-inch test square measures 0.94–0.97 in (or a 100 mm square prints at 94–97 mm), your PDF viewer or mobile AirPrint dialog silently applied Fit to Printable Area instead of Actual Size (100%).", "applicationCategory": "UtilitiesApplication", "inLanguage": ["en", "ru", "de", "es", "zh-Hans", "ja", "ko"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Colibri Labs", "url": "https://blackpirat888.github.io/"}}</script>
 <style>
-  body{margin:0 auto;max-width:740px;padding:5vw;color:#18242e;background:#faf8f2;font:18px/1.58 system-ui,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0 auto;max-width:780px;padding:4vw 5vw;color:#18242e;background:#faf8f2;font:17.5px/1.58 system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans","Malgun Gothic",sans-serif}
   a{color:#006257;text-underline-offset:4px}
-  nav,footer{font-size:15px;padding:18px 0;border-bottom:1px solid #cec6b6}
-  footer{border-bottom:none;border-top:1px solid #cec6b6;margin-top:36px}
-  h1{font-size:clamp(30px,5.2vw,48px);letter-spacing:-.03em;line-height:1.08}
-  h2{margin-top:32px;font-size:23px;line-height:1.25}
-  .lead{border-left:4px solid #c9a451;padding-left:18px;font-size:20px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #cec6b6}
+  .seg{display:flex;gap:3px;background:#ece7da;border:1px solid #d4ccb8;border-radius:999px;padding:3px;flex-wrap:wrap}
+  .seg button{border:0;background:none;padding:5px 9px;border-radius:999px;font:700 12.5px/1.2 inherit;color:#42525e;cursor:pointer}
+  .seg button[aria-pressed=true]{background:#00564b;color:#fff}
+  footer{font-size:15px;padding:18px 0;border-top:1px solid #cec6b6;margin-top:36px}
+  h1{font-size:clamp(28px,5vw,46px);letter-spacing:-.03em;line-height:1.1;margin:24px 0 16px}
+  h2{margin-top:30px;font-size:22px;line-height:1.25}
+  .lead{border-left:4px solid #c9a451;padding-left:18px;font-size:19px}
   .calc{background:#fff;border:1px solid #d6cfc2;border-radius:12px;padding:20px;margin:24px 0}
   .row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
-  label{display:flex;flex-direction:column;font-size:15px;font-weight:600;flex:1;min-width:180px}
+  label{display:flex;flex-direction:column;font-size:14.5px;font-weight:650;flex:1;min-width:175px}
   input,select{margin-top:6px;padding:10px;font-size:17px;border:1px solid #b8b0a0;border-radius:8px}
-  .res{background:#eef5f3;padding:14px 16px;border-radius:8px;font-size:17px;margin-top:10px}
-  .cta{display:inline-block;background:#00564b;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin-top:12px}
+  .res{background:#eef5f3;padding:14px 16px;border-radius:8px;font-size:16.5px;margin-top:10px;font-weight:600}
+  .cta{display:inline-block;background:#00564b;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:650;margin-top:12px}
 </style>
 </head>
 <body>
-<nav><a href="https://blackpirat888.github.io/">Colibri Labs</a> / <a href="https://blackpirat888.github.io/StencilScale/">StencilScale 1:1</a> / Test Square Calculator</nav>
+<header>
+  <div style="font-size:15px"><a id="hubCrumb" href="https://blackpirat888.github.io/">Colibri Labs</a> / <a id="homeCrumb" href="../index.html">StencilScale 1:1</a></div>
+  <div class="seg" role="group" aria-label="Language" id="langSeg"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button><button type="button" data-lang="de" aria-pressed="false">DE</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="ko" aria-pressed="false">한국어</button></div>
+</header>
 <article>
-  <h1>Why did my PDF pattern test square print the wrong size?</h1>
-  <p class="lead">When a 1-inch test square measures 0.94–0.97 in (or a 100 mm square prints at 94–97 mm), your PDF viewer or mobile AirPrint dialog silently applied <strong>Fit to Printable Area</strong> instead of <strong>Actual Size (100%)</strong>.</p>
-
+  <h1 id="h1Txt">Why did my PDF pattern test square print the wrong size?</h1>
+  <p class="lead" id="leadTxt">When a 1-inch test square measures 0.94–0.97 in (or a 100 mm square prints at 94–97 mm), your PDF viewer or mobile AirPrint dialog silently applied Fit to Printable Area instead of Actual Size (100%).</p>
   <div class="calc">
-    <h2 style="margin-top:0">Instant Test Square Scale Diagnostic</h2>
+    <h2 style="margin-top:0" id="ch2Txt">Instant Test Square Scale Diagnostic</h2>
     <div class="row">
-      <label>Expected Square Size
-        <input id="exp" type="number" step="0.01" value="100" oninput="calc()">
-      </label>
-      <label>Measured on Paper (Steel Ruler)
-        <input id="meas" type="number" step="0.01" value="95.5" oninput="calc()">
-      </label>
-      <label>Unit
-        <select id="unit" onchange="setUnit()">
-          <option value="mm">Millimeters (100 mm)</option>
-          <option value="in">Inches (1.00 in)</option>
+      <label><span id="lexpTxt">Expected Square Size</span><input id="exp" type="number" step="0.01" value="100"></label>
+      <label><span id="lmeasTxt">Measured on Paper (Steel Ruler)</span><input id="meas" type="number" step="0.01" value="95.5"></label>
+      <label><span id="lunitTxt">Unit</span>
+        <select id="unit">
+          <option value="mm" id="ummOpt">Millimeters (100 mm)</option>
+          <option value="in" id="uinOpt">Inches (1.00 in)</option>
         </select>
       </label>
     </div>
     <div id="out" class="res"></div>
   </div>
-
-  <h2>3 checks before wasting paper on a full pattern</h2>
-  <ol>
-    <li><strong>Match paper standard first:</strong> Printing an A4 PDF on US Letter with Fit enabled shrinks height to ~94%. Printing US Letter on A4 shrinks width to ~97%.</li>
-    <li><strong>Disable Fit / Shrink Oversized Pages:</strong> Select <em>Actual Size</em> or <em>Custom Scale: 100%</em> in Adobe Reader, macOS Preview, or desktop browser print settings.</li>
-    <li><strong>Check both X and Y axes:</strong> Some inkjet feed rollers stretch or compress vertical feed by 0.5–1.5% independently of horizontal width. Single-number zoom cannot fix asymmetric drift.</li>
-  </ol>
-
-  <p><a class="cta" href="https://blackpirat888.github.io/StencilScale/calibration/">Download Free 2-Axis 100 × 200 mm Calibration PDF</a></p>
+  <h2 id="h2Txt">3 checks before wasting paper on a full pattern</h2>
+  <p id="li1Txt">1. Match paper standard first: Printing A4 on US Letter with Fit shrinks height to ~94%; Letter on A4 shrinks width to ~97%.</p>
+  <p id="li2Txt">2. Disable Fit / Shrink Oversized Pages: Select Actual Size or Custom Scale: 100% in Acrobat Reader, macOS Preview, or browser print settings.</p>
+  <p id="li3Txt">3. Check both X and Y axes: Feed rollers can drift vertically by 0.5–1.5% independently of width.</p>
+  <p><a class="cta" id="ctaBtn" href="../calibration/index.html">Open Free 2-Axis 100 × 200 mm Calibration PDF Tool →</a></p>
 </article>
-<footer>Colibri Labs · Zero uploads · All calculations run locally in your browser.</footer>
+<footer>Colibri Labs · <a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></footer>
 <script>
-function setUnit(){
-  const u = document.getElementById('unit').value;
-  document.getElementById('exp').value = (u === 'in') ? '1.00' : '100';
-  document.getElementById('meas').value = (u === 'in') ? '0.95' : '95.5';
-  calc();
-}
-function calc(){
-  const exp = parseFloat(document.getElementById('exp').value);
-  const meas = parseFloat(document.getElementById('meas').value);
-  const out = document.getElementById('out');
-  if(!exp || !meas || exp <= 0 || meas <= 0){ out.textContent = 'Enter positive numbers above.'; return; }
-  const ratio = (meas / exp) * 100;
-  const fix = (exp / meas) * 100;
-  const diff = (meas - exp).toFixed(2);
-  const u = document.getElementById('unit').value;
-  out.innerHTML = '<strong>Printed at ' + ratio.toFixed(2) + '%</strong> (delta: ' + diff + ' ' + u + '). ' +
-    'If Actual Size (100%) still produces this measurement, set custom print scale to <strong>' + fix.toFixed(2) + '%</strong> — or test both X and Y axes with our 100 × 200 mm sheet below.';
-}
-calc();
+(function(){
+  const S={"en": {"title": "PDF Pattern Test Square Wrong Size? 1-Inch & 100 mm Scale Calculator | StencilScale", "h1": "Why did my PDF pattern test square print the wrong size?", "lead": "When a 1-inch test square measures 0.94–0.97 in (or a 100 mm square prints at 94–97 mm), your PDF viewer or mobile AirPrint dialog silently applied Fit to Printable Area instead of Actual Size (100%).", "ch2": "Instant Test Square Scale Diagnostic", "lexp": "Expected Square Size", "lmeas": "Measured on Paper (Steel Ruler)", "lunit": "Unit", "umm": "Millimeters (100 mm)", "uin": "Inches (1.00 in)", "res": "Printed at {R}% (delta: {D} {U}). If Actual Size (100%) still gives this reading, set custom print scale to {F}% — or calibrate X and Y independently below.", "h2": "3 checks before wasting paper on a full pattern", "li1": "1. Match paper standard first: Printing A4 on US Letter with Fit shrinks height to ~94%; Letter on A4 shrinks width to ~97%.", "li2": "2. Disable Fit / Shrink Oversized Pages: Select Actual Size or Custom Scale: 100% in Acrobat Reader, macOS Preview, or browser print settings.", "li3": "3. Check both X and Y axes: Feed rollers can drift vertically by 0.5–1.5% independently of width.", "cta": "Open Free 2-Axis 100 × 200 mm Calibration PDF Tool →"}, "ru": {"title": "Тестовый квадрат PDF напечатался не в размер? Калькулятор 100 мм и 1 дюйма | StencilScale", "h1": "Почему тестовый квадрат на выкройке напечатался меньше?", "lead": "Когда квадрат 100 мм на бумаге равен 94–97 мм (а 1 дюйм — 0.94–0.97\"), программа чтения PDF или мобильный AirPrint незаметно включили «Подогнать под область печати» вместо «Реальный размер (100%)».", "ch2": "Мгновенная диагностика масштаба печати", "lexp": "Эталонный размер квадрата", "lmeas": "Измерено линейкой на бумаге", "lunit": "Единицы", "umm": "Миллиметры (100 мм)", "uin": "Дюймы (1.00 in)", "res": "Отпечатано в масштабе {R}% (отклонение: {D} {U}). Если даже при 100% выходит этот размер, выставьте пользовательский масштаб {F}% — или проверьте оси X и Y отдельно ниже.", "h2": "3 проверки перед печатью всего лекала", "li1": "1. Сверьте формат бумаги: печать A4 на бумаге US Letter с подгонкой сжимает высоту до ~94%.", "li2": "2. Выключите Fit / «Подогнать под страницу»: выберите «Реальный размер» или Масштаб 100%.", "li3": "3. Проверьте обе оси X и Y: ролики подачи могут тянуть вертикаль независимо от ширины.", "cta": "Открыть бесплатный инструмент калибровки 100 × 200 мм →"}, "de": {"title": "PDF-Testquadrat falsche Größe? 100-mm- & 1-Zoll-Skalierungsrechner | StencilScale", "h1": "Warum hat mein PDF-Kontrollquadrat die falsche Größe?", "lead": "Misst ein 100-mm-Testquadrat nur 94–97 mm (bzw. 1 Zoll nur 0,94–0,97\"), hat der Druckdialog automatisch „An Druckbereich anpassen“ statt „Tatsächliche Größe (100 %)“ gewählt.", "ch2": "Sofort-Diagnose für Ihr Kontrollquadrat", "lexp": "Soll-Größe laut Schnittmuster", "lmeas": "Auf Papier gemessen (Stahllineal)", "lunit": "Einheit", "umm": "Millimeter (100 mm)", "uin": "Zoll / Inch (1.00 in)", "res": "Gedruckt mit {R} % (Abweichung: {D} {U}). Falls 100 % diesen Wert liefert, stellen Sie die Skalierung auf {F} % — oder prüfen Sie X- und Y-Achse getrennt.", "h2": "3 Prüfungen vor dem Druck mehrseitiger Schnittmuster", "li1": "1. Papierformat abgleichen: A4 auf US Letter schrumpft vertikal auf ~94 %.", "li2": "2. „An Seite anpassen“ deaktivieren: „Tatsächliche Größe“ oder „Skalierung: 100 %“ wählen.", "li3": "3. X- und Y-Achse separat messen: Einzugswalzen können die Höhe unabhängig von der Breite verziehen.", "cta": "Kostenloses 2-Achsen-Kalibrier-PDF (100 × 200 mm) öffnen →"}, "es": {"title": "¿Cuadrado de prueba PDF con tamaño incorrecto? Calculadora 100 mm y 1 pulgada | StencilScale", "h1": "¿Por qué el cuadrado de prueba de mi patrón PDF salió más pequeño?", "lead": "Cuando un cuadrado de 100 mm mide 94–97 mm en papel (o 1 pulgada mide 0,94–0,97\"), el visor PDF o AirPrint aplicó «Ajustar al área de impresión» en vez de «Tamaño real (100 %)».", "ch2": "Diagnóstico instantáneo de escala de impresión", "lexp": "Tamaño esperado del cuadrado", "lmeas": "Medido en papel (regla metálica)", "lunit": "Unidad", "umm": "Milímetros (100 mm)", "uin": "Pulgadas (1.00 in)", "res": "Impreso al {R} % (diferencia: {D} {U}). Si al 100 % sigue midiendo esto, ajuste la escala personalizada al {F} % o calibre X e Y abajo.", "h2": "3 comprobaciones antes de imprimir todo el patrón", "li1": "1. Coincida el papel: imprimir A4 en hoja Carta con ajuste reduce la altura al ~94 %.", "li2": "2. Desactive Ajustar a la página: elija Tamaño real o Escala personalizada 100 %.", "li3": "3. Mida ambos ejes X e Y: el arrastre del rodillo puede variar en vertical.", "cta": "Abrir herramienta gratuita de calibración 100 × 200 mm →"}, "zh": {"title": "PDF 纸样测试方框尺寸不对？100 mm 与 1 英寸打印缩放计算器 | StencilScale", "h1": "为什么 PDF 图纸上的测试方框打印出来尺寸偏小？", "lead": "当 100 mm 的测试方框实测只有 94–97 mm（或 1 英寸只有 0.94–0.97 英寸）时，通常是 PDF 阅读器或手机隔空打印默认启用了“适应可打印区域”而非“实际大小（100%）”。", "ch2": "测试方框比例即时诊断计算器", "lexp": "图纸标准方框边长", "lmeas": "钢尺纸面实测边长", "lunit": "测量单位", "umm": "毫米 (100 mm)", "uin": "英寸 (1.00 in)", "res": "当前实际打印比例为 {R}%（偏差：{D} {U}）。若设为 100% 仍为此读数，请将自定义缩放设为 {F}%，或使用下方双轴校准工具分别测定 X/Y。", "h2": "打印整套多页纸样前的 3 项必查清单", "li1": "1. 核对纸张规格一致：将 A4 图纸按自适应打印在 Letter 纸上会导致高度缩水至约 94%。", "li2": "2. 关闭“适应页面 / 缩小过大页面”：在浏览器、Acrobat 或 macOS 预览中锁定 100% 实际大小。", "li3": "3. 水平 X 与垂直 Y 双轴分别测量：走纸滚轮可能在纵向产生独立的进纸偏差。", "cta": "打开免费双轴 100 × 200 mm 打印机校准工具 →"}, "ja": {"title": "PDF型紙のテストスクエアのサイズが合わない？ 100 mm・1インチ倍率計算機 | StencilScale", "h1": "なぜ PDF 型紙の確認用四角形が正しいサイズで印刷されないのか？", "lead": "100 mm の確認枠が 94〜97 mm（1インチが 0.94〜0.97 in）になる場合、PDFビューアやスマホ印刷が「実際のサイズ（100%）」ではなく「印刷可能領域に合わせる」を自動適用しています。", "ch2": "テストスクエア倍率・補正値シミュレーター", "lexp": "本来の基準サイズ", "lmeas": "紙の上での実測値（金尺）", "lunit": "単位", "umm": "ミリメートル (100 mm)", "uin": "インチ (1.00 in)", "res": "実際の印刷倍率は {R}% です（誤差: {D} {U}）。100% 設定でもこの値になる場合はカスタム倍率を {F}% に設定するか、下の2軸校正シートで X・Y を個別測定してください。", "h2": "本番の型紙を大量印刷する前の3つのチェック", "li1": "1. 用紙規格の一致：A4 データを Letter 用紙にフィット印刷すると縦が約 94% に縮小されます。", "li2": "2.「用紙に合わせる」をオフ：Acrobat や macOS プレビューで「実際のサイズ / 100%」を選択します。", "li3": "3. 縦（Y）と横（X）の両方を測る：紙送りローラーの癖で縦方向だけ微妙に伸縮することがあります。", "cta": "無料の 2軸 100 × 200 mm 校正 PDF ツールを開く →"}, "ko": {"title": "PDF 패턴 테스트 사각형 크기가 다를 때? 100 mm & 1인치 배율 계산기 | StencilScale", "h1": "왜 PDF 도안의 테스트 사각형이 원래 치수보다 작게 출력될까요?", "lead": "100 mm 기준 사각형이 종이에서 94~97 mm(또는 1인치가 0.94~0.97 in)로 측정된다면 PDF 뷰어나 모바일 인쇄 창이 ‘실제 크기(100%)’ 대신 ‘인쇄 가능 영역에 맞춤’을 자동 적용한 것입니다.", "ch2": "테스트 사각형 배율 즉시 진단기", "lexp": "도안 기준 크기", "lmeas": "종이 실측 크기 (철자 측정)", "lunit": "단위", "umm": "밀리미터 (100 mm)", "uin": "인치 (1.00 in)", "res": "현재 {R}% 배율로 인쇄되었습니다(오차: {D} {U}). 100% 설정에서도 동일하다면 사용자 지정 배율을 {F}%로 입력하거나 아래 2축 보정 도구로 X·Y를 각각 측정하세요.", "h2": "전체 도안을 인쇄하기 전 꼭 확인할 3가지", "li1": "1. 용지 규격 일치: A4 PDF를 US Letter 용지에 맞춤 인쇄하면 세로가 약 94%로 줄어듭니다.", "li2": "2. ‘용지에 맞춤’ 해제: Acrobat, macOS 미리보기, 브라우저 인쇄에서 ‘실제 크기 / 100%’를 선택하세요.", "li3": "3. 가로(X)와 세로(Y) 동시 확인: 급지 롤러 특성상 세로 이송 배율이 가로와 다를 수 있습니다.", "cta": "무료 2축 100 × 200 mm 프린터 보정 도구 열기 →"}};
+  const HL={"en": "en", "ru": "ru", "de": "de", "es": "es", "zh": "zh-Hans", "ja": "ja", "ko": "ko"};
+  const el=id=>document.getElementById(id);
+  const p=new URLSearchParams(location.search);
+  let cur=p.get('lang')||'';
+  if(!S[cur]){try{cur=localStorage.getItem('ss-lang')||'';}catch{}}
+  if(!S[cur])cur='en';
+  function calc(){
+    const c=S[cur]||S.en;
+    const exp=parseFloat(el('exp').value),meas=parseFloat(el('meas').value),u=el('unit').value;
+    if(!exp||!meas||exp<=0||meas<=0){el('out').textContent='—';return;}
+    const ratio=((meas/exp)*100).toFixed(2),fix=((exp/meas)*100).toFixed(2),diff=(meas-exp).toFixed(2);
+    el('out').textContent=c.res.replace('{R}',ratio).replace('{D}',diff).replace('{U}',u).replace('{F}',fix);
+  }
+  function paint(){
+    const c=S[cur]||S.en;
+    document.documentElement.lang=HL[cur]||'en';
+    document.title=c.title;
+    el('h1Txt').textContent=c.h1;el('leadTxt').textContent=c.lead;el('ch2Txt').textContent=c.ch2;
+    el('lexpTxt').textContent=c.lexp;el('lmeasTxt').textContent=c.lmeas;el('lunitTxt').textContent=c.lunit;
+    el('ummOpt').textContent=c.umm;el('uinOpt').textContent=c.uin;
+    el('h2Txt').textContent=c.h2;el('li1Txt').textContent=c.li1;el('li2Txt').textContent=c.li2;el('li3Txt').textContent=c.li3;
+    el('ctaBtn').textContent=c.cta;
+    el('ctaBtn').href=cur==='en'?'../calibration/index.html':'../'+cur+'/calibration/index.html';
+    el('homeCrumb').href=cur==='en'?'../index.html':'../'+cur+'/index.html';
+    el('hubCrumb').href=cur==='en'?'https://blackpirat888.github.io/':'https://blackpirat888.github.io/'+cur+'/';
+    document.querySelectorAll('#langSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===cur)));
+    calc();
+  }
+  el('exp').addEventListener('input',calc);
+  el('meas').addEventListener('input',calc);
+  el('unit').addEventListener('change',()=>{
+    const u=el('unit').value;
+    el('exp').value=u==='in'?'1.00':'100';
+    el('meas').value=u==='in'?'0.95':'95.5';
+    calc();
+  });
+  el('langSeg').addEventListener('click',e=>{
+    const b=e.target.closest('[data-lang]');if(!b)return;
+    cur=b.dataset.lang;
+    try{localStorage.setItem('ss-lang',cur);const u=new URL(location.href);u.searchParams.set('lang',cur);history.replaceState(null,'',u);}catch{}
+    paint();
+  });
+  paint();
+})();
 </script>
 </body>
 </html>

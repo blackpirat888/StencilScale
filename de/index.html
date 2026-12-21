@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StencilScale 1:1 — Maßstabsgetreue 1:1-Schablonen &amp; Schnittmuster · Tattoo · Auto · Wand · Handwerk</title>
+<meta name="description" content="StencilScale 1:1 druckt präzise Schablonen, Schneidemasken und Schnittmuster in exakter Originalgröße 1:1 auf jedem Drucker. Tattoo-Thermotransfer, Airbrush, XL-Wandschablonen bis 6×6 Blatt. 100 % offline.">
+<link rel="canonical" href="https://blackpirat888.github.io/StencilScale/de/">
+<link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/StencilScale/">
+<link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/StencilScale/ru/">
+<link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/StencilScale/de/">
+<link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/StencilScale/es/">
+<link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/StencilScale/zh/">
+<link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/StencilScale/ja/">
+<link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/StencilScale/ko/">
+<link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/StencilScale/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Colibri Labs">
+<meta property="og:title" content="StencilScale 1:1 — Maßstabsgetreue 1:1-Schablonen &amp; Schnittmuster · Tattoo · Auto · Wand · Handwerk">
+<meta property="og:description" content="StencilScale 1:1 druckt präzise Schablonen, Schneidemasken und Schnittmuster in exakter Originalgröße 1:1 auf jedem Drucker. Tattoo-Thermotransfer, Airbrush, XL-Wandschablonen bis 6×6 Blatt. 100 % offline.">
+<meta property="og:url" content="https://blackpirat888.github.io/StencilScale/de/">
+<meta property="og:image" content="https://blackpirat888.github.io/StencilScale/assets/og-card-1200x630.png">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#090A0D">
+<meta name="apple-itunes-app" content="app-id=6849062784">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://blackpirat888.github.io/StencilScale/de/#software",
+      "name": "StencilScale 1:1",
+      "url": "https://blackpirat888.github.io/StencilScale/de/",
+      "operatingSystem": "Android, iOS, iPadOS",
+      "applicationCategory": "DesignApplication",
+      "inLanguage": "de",
+      "downloadUrl": "https://apps.apple.com/app/id6849062784",
+      "installUrl": "https://blackpirat888.github.io/StencilScale/get/",
+      "description": "StencilScale 1:1 druckt präzise Schablonen, Schneidemasken und Schnittmuster in exakter Originalgröße 1:1 auf jedem Drucker. Tattoo-Thermotransfer, Airbrush, XL-Wandschablonen bis 6×6 Blatt. 100 % offline.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "name": "Free Starter — 2 projects"
+        },
+        {
+          "@type": "Offer",
+          "price": "14.99",
+          "priceCurrency": "USD",
+          "name": "Lifetime Pro"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Colibri Labs",
+        "url": "https://blackpirat888.github.io/",
+        "email": "blackpirat888@gmail.com"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://blackpirat888.github.io/StencilScale/de/#faq-schema",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Warum wird mein Ausdruck 4–6 % zu klein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das ist die typische Signatur von „An Seite anpassen (Fit to Page)“. Drucken Sie den kostenlosen Testbogen, messen Sie den 100,0 × 200,0 mm Rahmen und tragen Sie X/Y ein: StencilScale speichert kx/ky pro Drucker."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert die App mit meinem Thermo-Tattoodrucker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Gedruckt wird über AirPrint / Android Print oder per Standard-PDF-Übergabe an die Hersteller-App Ihres Thermodruckers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was sind „schwimmende Inseln“ und Haltestege?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beim Ausschneiden fallen Innenflächen von O, A, R oder 8 heraus. StencilScale erkennt jede Insel per BFS und setzt zwei gegenüberliegende Haltestege (2,0–6,0 mm)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie groß darf eine Wandschablone maximal sein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bis zu 6×6 Blätter: ca. 1,67 × 2,41 m auf A3 oder 1,57 × 2,48 m auf Tabloid. Leere Blätter werden automatisch übersprungen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verlassen meine Vorlagen jemals mein Gerät?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Kein Konto, keine Server, keine Telemetrie. Dateien bleiben lokal bis Sie selbst drucken oder teilen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was zählt als eines der 2 Gratis-Projekte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der erste PDF-Export eines eigenen Projekts — auch eine komplette 6×6-Wand oder ein L+R-Paar zählt nur als 1 Projekt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich aus Procreate importieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja: PNG oder JPG exportieren und öffnen. Auto-Trim misst die echte Motivgröße ab der Tintenkante statt der leeren Leinwand."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script>(function(){try{if(localStorage.getItem('ss-theme')==='light')document.documentElement.classList.add('light');}catch(e){}})();</script>
+<style>
+:root{--bg:#090A0D;--surf:#12151E;--card:#1A1F2C;--line:#2E374B;--text:#F3F5F9;--muted:#9BA6B9;--gold:#E5C158;--onGold:#090A0D;--violet:#8B5CF6;--cyan:#06B6D4;--green:#10B981;--rose:#F43F5E;--amber:#F59E0B;--paper:#F6F3EB;--ink:#13171F}
+html.light{--bg:#F6F3EC;--surf:#FFFDF9;--card:#EFECE4;--line:#D6CEBE;--text:#14181F;--muted:#57534E;--gold:#C89B27;--onGold:#fff;--violet:#6D28D9;--cyan:#0E7490;--green:#047857;--rose:#BE123C;--amber:#B45309;--paper:#fff}
+html[lang=en] [lang=ru],html[lang=ru] [lang=en]{display:none!important}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold)}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;color:var(--text);text-decoration:none;font-weight:800;letter-spacing:-.3px;font-size:18px}
+.brand img{width:38px;height:38px;border-radius:10px}
+nav.main{display:flex;gap:20px;flex-wrap:wrap}nav.main a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}nav.main a:hover{color:var(--text)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:11px;padding:3px;gap:2px;background:var(--surf)}
+.seg{flex-wrap:wrap}
+.seg button,.seg a{font:inherit;font-size:12.5px;font-weight:700;border:0;background:none;color:var(--muted);padding:6px 9px;border-radius:8px;cursor:pointer;min-height:34px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.seg button:hover,.seg a:hover{color:var(--text)}
+.seg button[aria-pressed=true],.seg a[aria-current=page]{background:var(--gold);color:var(--onGold)}
+:root:is(:lang(zh),:lang(ja),:lang(ko)) :is(h1,h2,h3){letter-spacing:0;line-height:1.2}:root:lang(ko){word-break:keep-all}
+.tools{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:14px;border:1px solid var(--line);background:var(--surf);color:var(--text);text-decoration:none;font-weight:750;cursor:pointer;font-size:15px}
+.btn.primary{background:var(--gold);color:var(--onGold);border-color:transparent}
+.btn:hover{filter:brightness(1.08)}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.04em;margin:0 0 18px}
+h2{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.03em;line-height:1.1;margin:0 0 14px}
+h3{margin:0 0 8px;font-size:19px}
+.lead{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 26px}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.pill{border:1px solid var(--line);background:var(--surf);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:650;color:var(--muted)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:22px}
+.stand{padding:0;overflow:hidden}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px;background:var(--card);border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-weight:800;font-size:14px;border:0;border-radius:12px;padding:11px 6px;background:none;color:var(--muted);cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--gold);color:var(--onGold)}
+.stage{display:grid;grid-template-columns:1.25fr 1fr;gap:0}
+.view{padding:18px;display:flex;align-items:center;justify-content:center;min-height:330px;position:relative}
+.view svg,.view canvas{max-width:100%;height:auto;display:block;border-radius:14px}
+.passport{padding:18px 20px;border-left:1px solid var(--line);font-size:14px}
+.passport dl{display:grid;grid-template-columns:auto 1fr;gap:7px 12px;margin:10px 0 0}
+.passport dt{color:var(--muted)}.passport dd{margin:0;font-weight:650}
+.mono{font-family:ui-monospace,"DejaVu Sans Mono",Menlo,monospace}
+.hint{font-size:12.5px;color:var(--muted);margin-top:10px}
+.badge{display:inline-block;border-radius:8px;padding:3px 8px;font-size:12px;font-weight:800}
+.b-rose{background:var(--rose);color:#fff}.b-green{background:var(--green);color:#03140d}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sphere h3{display:flex;gap:10px;align-items:center}
+.sphere ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
+.sphere li{margin:5px 0}
+.tour{display:grid;grid-template-columns:330px 1fr;gap:40px;align-items:center}
+.phone{width:310px;height:640px;border-radius:44px;background:#000;padding:10px;margin:auto;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.scr{height:100%;border-radius:35px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column;font-size:12.5px}
+.sb{display:flex;justify-content:space-between;padding:12px 22px 4px;font-weight:700;font-size:12px}
+.sh{display:flex;justify-content:space-between;align-items:center;padding:4px 14px 8px}
+.sh b{font-size:18px}
+.mini-seg{display:flex;gap:3px}.mini-seg span{border:1px solid var(--line);border-radius:7px;padding:2px 6px;font-size:10px;font-weight:800;color:var(--muted)}.mini-seg .on{background:var(--gold);color:var(--onGold);border-color:var(--gold)}
+.dom{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:0 12px 8px;padding:3px;border:1px solid var(--line);border-radius:11px;background:var(--surf)}
+.dom span{text-align:center;padding:6px 0;border-radius:8px;font-weight:800;font-size:10.5px;color:var(--muted)}.dom .on{background:var(--gold);color:var(--onGold)}
+.sbody{flex:1;padding:0 12px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.mcard{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:9px}
+.scta{margin:8px 12px 18px;height:46px;border-radius:14px;background:var(--gold);color:var(--onGold);font-weight:850;display:flex;align-items:center;justify-content:center;font-size:14px}
+.steps{display:flex;flex-direction:column;gap:10px}
+.steps button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--surf);color:var(--text);border-radius:16px;padding:14px 16px;cursor:pointer;display:flex;gap:14px;align-items:flex-start}
+.steps button b{display:block;font-size:16px}.steps button span.d{color:var(--muted);font-size:14px}
+.steps button[aria-selected=true]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.num{flex:none;width:30px;height:30px;border-radius:9px;background:var(--card);display:grid;place-items:center;font-weight:900;color:var(--gold)}
+.price{display:flex;flex-direction:column;gap:10px}
+.price .amt{font-size:46px;font-weight:900;letter-spacing:-.03em}
+.price ul{margin:0;padding-left:18px;color:var(--muted)}
+.price.pro{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.fine{font-size:12.5px;color:var(--muted);margin-top:14px}
+.fit li{margin:7px 0}.fit .yes li::marker{content:"✓  ";color:var(--green)}.fit .no li::marker{content:"✕  ";color:var(--rose)}
+details{border:1px solid var(--line);border-radius:16px;background:var(--surf);padding:14px 18px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:750;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--gold);font-weight:900}details[open] summary:after{content:"–"}
+details p{color:var(--muted);margin:10px 0 0}
+footer{padding:36px 0 60px;color:var(--muted);font-size:14px}
+footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:none;margin-right:16px}footer a:hover{color:var(--text)}
+@media(max-width:920px){.hero,.stage,.tour,.grid2{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.passport{border-left:0;border-top:1px solid var(--line)}nav.main{display:none}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}.tabs button{font-size:12px}}
+
+html[lang="ru"] .cl-en, html:not([lang="ru"]) .cl-ru { display: none !important; }
+.cl-hub-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 6px 12px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 750; text-decoration: none;
+  color: var(--gold); background: var(--surf);
+  border: 1px solid var(--line); transition: 0.15s ease;
+}
+.cl-hub-pill:hover { border-color: var(--gold); }
+.cl-eco {
+  margin: 28px auto 12px; padding: 22px; border-radius: 22px;
+  background: var(--surf); border: 1px solid var(--line); color: var(--text);
+}
+.cl-eco-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
+}
+.cl-eco-kicker {
+  font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--green); display: block; margin-bottom: 4px;
+}
+.cl-eco-title { margin: 0; font-size: 20px; line-height: 1.25; color: var(--text); }
+.cl-eco-cta {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 10px 16px; border-radius: 12px; font-size: 13.5px; font-weight: 800;
+  text-decoration: none; color: var(--onGold); background: var(--gold);
+  white-space: nowrap;
+}
+.cl-eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.cl-eco-card {
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 14px; border-radius: 15px; text-decoration: none;
+  background: var(--card); border: 1px solid var(--line); color: var(--text); transition: 0.15s ease;
+}
+.cl-eco-card:hover { border-color: var(--gold); transform: translateY(-2px); }
+.cl-eco-card strong { font-size: 15px; color: var(--gold); display: block; margin-bottom: 5px; }
+.cl-eco-card span { font-size: 13px; line-height: 1.45; color: var(--muted); display: block; }
+.cl-eco-tag { margin-top: 9px; font-size: 11.5px; font-weight: 800; color: var(--green); display: inline-block; }
+@media (max-width: 720px) { .cl-eco-grid { grid-template-columns: 1fr; } }
+
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+    <a class="brand" href="./index.html"><img src="../assets/icon-192.png" alt="" width="38" height="38">StencilScale 1:1</a>
+    <a class="cl-hub-pill" href="https://blackpirat888.github.io/de/">Alle Apps ↗</a>
+  </div>
+  <nav class="main">
+    <a href="#spheres">4 Bereiche</a>
+    <a href="#tour">Ablauf</a>
+    <a href="#pricing">Preise</a>
+    <a href="#faq">FAQ</a>
+    <a href="./calibration/index.html">Gratis-Kalibrierung</a>
+    <a href="https://apps.apple.com/app/id6849062784" target="_blank" rel="noopener">App Store</a>
+  </nav>
+  <div class="tools">
+    <nav class="seg" aria-label="Language">
+      <a href="https://blackpirat888.github.io/StencilScale/" data-lang="en" hreflang="en" lang="en">EN</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ru/" data-lang="ru" hreflang="ru" lang="ru">RU</a>
+      <a href="https://blackpirat888.github.io/StencilScale/de/" data-lang="de" hreflang="de" lang="de" aria-current="page">DE</a>
+      <a href="https://blackpirat888.github.io/StencilScale/es/" data-lang="es" hreflang="es" lang="es">ES</a>
+      <a href="https://blackpirat888.github.io/StencilScale/zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+      <a href="https://blackpirat888.github.io/StencilScale/ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <div class="seg" id="themeSeg"><button type="button" data-theme="dark" aria-label="Dark">☾</button><button type="button" data-theme="light" aria-label="Light">☀</button></div>
+  </div>
+</div></header>
+
+<main>
+<section><div class="wrap hero">
+  <div>
+    <div class="kicker">Colibri Labs · Im App Store verfügbar · 100 % offline</div>
+    <h1>Exakt 1:1.<br>Auf jedem Drucker.</h1>
+    <p class="lead">StencilScale verwandelt Fotos oder fertige Skizzen in saubere Schablonen, Lackiermasken oder Schnittmuster im echten Maßstab 1:1 — für Tattoo-Transfers, Kfz-Airbrush, XL-Wandschablonen bis 6×6 Blatt sowie Leder-, Holz- und Glasarbeiten.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://apps.apple.com/app/id6849062784" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg>Laden im App Store</a>
+      <a class="btn" href="../get/index.html?lang=de">Android &amp; Downloads</a>
+      <a class="btn" href="./calibration/index.html">Drucker gratis kalibrieren</a>
+    </div>
+    <div class="pills">
+      <span class="pill">Flugmodus-fähig</span>
+      <span class="pill">Kein Konto · keine Werbung · kein Tracking</span>
+      <span class="pill">AirPrint · Android Print · PDF</span>
+      <span class="pill">2 Projekte gratis · 14,99 $ einmalig</span>
+    </div>
+  </div>
+
+  <div class="card stand">
+    <div class="tabs" role="tablist" id="tabs">
+      <button type="button" role="tab" data-d="tattoo">Tattoo</button>
+      <button type="button" role="tab" data-d="auto">Auto</button>
+      <button type="button" role="tab" data-d="wall">Wand XL</button>
+      <button type="button" role="tab" data-d="craft">Werkstatt</button>
+    </div>
+    <div class="stage">
+      <div class="view" id="view"></div>
+      <div class="passport" id="passport"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="spheres"><div class="wrap">
+  <h2>Vier Fachbereiche, ein klarer 4-Schritte-Ablauf</h2>
+  <p class="lead">Wählen Sie oben Ihren Bereich und alle Voreinstellungen passen sich sofort an: Spiegelung, Thermoschutz oder Haltestege, Größen-Chips, Papierformat und Blattraster.</p>
+  <div class="grid4">
+    <div class="card sphere"><h3>✒ Tattoo · Thermo</h3><ul>
+      <li>Automatische Transfer-Spiegelung (T = 1) mit Doppelspiegel-Schriftprüfung</li><li>Hollow-Black-Schutz: 5×5 mm &gt; 60 % → 1,0 mm Konturwand + 1,5 mm Schraffur</li><li>Gestrichelte Schatten, Mindestlinie 203 dpi ≥ 0,25 mm / 300 dpi ≥ 0,17 mm</li><li>Auto-Trim leerer Procreate-Ränder; 90 / 100 / 110 % Größenleiter auf einem Blatt (≤ 85 mm)</li><li>A4 · US Letter · Legal 14" (Spirit) · schmaler 194-mm-Pfad</li>
+    </ul></div>
+    <div class="card sphere"><h3>🚗 Auto · Motorrad</h3><ul>
+      <li>Direktdruck (T = 0); Schneidemaske mit 2,5-mm-Stegen oder Einweg-Vinylkontur</li><li>Mittellinie und X/Y-Nivellierkreuz für Abklebeband</li><li>Links + Rechts Fahrzeugpaar in einem PDF — zählt als 1 Projekt inkl. Ziffern-Warnhinweis</li><li>Raster 1×1 … 4×4 auf A3, Tabloid 11×17", A4, Letter</li>
+    </ul></div>
+    <div class="card sphere"><h3>▦ Wand · Graffiti XL</h3><ul>
+      <li>BFS-Inseldetektor für geschlossene Innenflächen (O, A, R, B, 8); Splitter &lt; 2 mm² bereinigt</li><li>Zwei-Stützen-Autostege 2,0–6,0 mm (Standard 3,5 mm) + Antippen zum Hinzufügen/Entfernen</li><li>Bis 6×6 Blätter: 1,67 × 2,41 m auf A3, 1,57 × 2,48 m auf Tabloid; leere Blätter übersprungen</li><li>Blatt 0 Montageplan, ▲ 8 mm Kreidefenster, speicherschonendes 1-Bit-Streaming-PDF</li>
+    </ul></div>
+    <div class="card sphere"><h3>⚒ Werkstatt &amp; Handwerk</h3><ul>
+      <li>Lederarbeiten, Holz, Tiffany-Glaskunst, Stickerei &amp; EVA-Cosplay</li><li>Gerade T = 0 + Toner/Bügeleisen-Schalter (T = 1) für Heißtransfer</li><li>2-Punkt-Skalierung A—B mit schwebender 4×-Präzisionslupe</li><li>Feste Schnittbreiten 0,25 · 0,35 Messer · 0,80 Folie · 1,60 Blei mm; Nahtversatz X/Y</li><li>Kostenloser Nachdruck jedes einzelnen Teilblatts (z. B. C4)</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="tour"><div class="wrap tour">
+  <div class="phone"><div class="scr" id="phone"></div></div>
+  <div>
+    <h2>Vier Bildschirme. In drei Sekunden verstanden.</h2>
+    <div class="steps" id="steps">
+      <button type="button" data-s="0"><span class="num">1</span><span><b>Projekte</b><span class="d">Mehrere kx/ky-Druckerprofile, kostenloses SPECIMEN-Demo, Import aus Kamera, Fotos oder Dateien sowie kostenloser Einzelblatt-Nachdruck.</span></span></button>
+      <button type="button" data-s="1"><span class="num">2</span><span><b>Kontur &amp; Haltestege</b><span class="d">Offline-KI-Hintergrundfreistellung (erhält 1:1-Linealkoordinaten), adaptiver XDoG-Umriss, Auto-Trim, Thermoschutz und interaktive BFS-Haltestege.</span></span></button>
+      <button type="button" data-s="2"><span class="num">3</span><span><b>Echte 1:1-Größe &amp; Ausrichtung</b><span class="d">Breite × Höhe in mm/Zoll oder 2-Punkt-Messung A—B mit 4×-Lupe; Vorschau „Auf Papier ↔ Auf Haut/Oberfläche“ (M = A ⊕ D ⊕ T).</span></span></button>
+      <button type="button" data-s="3"><span class="num">4</span><span><b>Papier, kx / ky, bis 6×6 &amp; PDF</b><span class="d">A4, Letter, Legal 14", A3, Tabloid; Leerblatt-Skip, interaktives Raster und PDF mit 50,0 × 50,0 mm Kontrollquadrat.</span></span></button>
+    </div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <h2>Ehrliche Preise</h2>
+  <p class="lead">Kein Abo, kein Benutzerkonto, kein Wasserzeichen, kein Zeitlimit.</p>
+  <div class="grid2">
+    <div class="card price">
+      <h3>Free Starter</h3><div class="amt">$0</div>
+      <ul>
+        <li>2 vollständige PDF-Projekte mit 100 % Funktionsumfang in allen 4 Bereichen</li><li>Eine 6×6-Wand oder ein Links+Rechts-Paar zählt als nur 1 Projekt</li><li>Dauerhaft kostenlos: SPECIMEN-Demo, Kalibrierbogen, erneuter Druck &amp; Einzelblatt-Nachdruck</li><li>Gelöschte Entwürfe vor dem ersten PDF verbrauchen kein Kontingent</li>
+      </ul>
+    </div>
+    <div class="card price pro">
+      <h3>Lifetime Pro</h3><div class="amt">$14.99</div>
+      <div>Einmalkauf · dauerhaft freigeschaltet</div>
+      <ul>
+        <li>Unbegrenzte Projekte in allen 4 Bereichen</li><li>Kein Abo, kein Cloud-Zwang</li><li>Jederzeit per 1-Tap über 2/2 FREE freischaltbar; inkl. „Käufe wiederherstellen“</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fine">Der genaue Preis in lokaler Währung inkl. Steuern wird vor dem Kauf im App Store oder bei Google Play angezeigt.</p>
+  <div class="cta" style="margin-top:18px">
+    <a class="btn primary" href="https://apps.apple.com/app/id6849062784" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg>StencilScale 1:1 im App Store laden</a>
+    <a class="btn" href="../get/index.html?lang=de">Alle Plattformen</a>
+  </div>
+</div></section>
+
+<section><div class="wrap grid2 fit">
+  <div class="card yes"><h3>Perfekt geeignet, wenn Sie…</h3><ul>
+    <li>exakte 1:1-Schablonen direkt vom iPhone, iPad oder Android-Gerät ohne Desktop-PC drucken möchten</li><li>auf Thermotransferpapier drucken und keinen Papierstau durch schwarze Flächen wollen</li><li>Sprühen/Schneiden und herausfallende Buchstaben-Inseln automatisch per Steg sichern wollen</li><li>große Motive über A3-/Tabloid-Blätter mit klarem Montageplan kacheln möchten</li><li>komplett offline arbeiten und lieber einmalig zahlen</li>
+  </ul></div>
+  <div class="card no"><h3>Nicht das richtige Werkzeug, wenn Sie…</h3><ul>
+    <li>einen Cloud-KI-Bildgenerator suchen, der Motive aus Text-Prompts erfindet</li><li>einen Vektor-CAD-/DXF-Editor für CNC-Fräsen oder Schneideplotter benötigen (nicht in v1.0)</li><li>nahtlosen Endlos-Rollendruck ohne Zusammenkleben erwarten (v1.0 druckt Einzelblätter)</li><li>mehrschichtige Farbschablonen benötigen (geplant nach v1.0)</li>
+  </ul></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>Warum wird mein Ausdruck 4–6 % zu klein?</summary><p>Das ist die typische Signatur von „An Seite anpassen (Fit to Page)“. Drucken Sie den kostenlosen Testbogen, messen Sie den 100,0 × 200,0 mm Rahmen und tragen Sie X/Y ein: StencilScale speichert kx/ky pro Drucker.</p></details><details><summary>Funktioniert die App mit meinem Thermo-Tattoodrucker?</summary><p>Ja. Gedruckt wird über AirPrint / Android Print oder per Standard-PDF-Übergabe an die Hersteller-App Ihres Thermodruckers.</p></details><details><summary>Was sind „schwimmende Inseln“ und Haltestege?</summary><p>Beim Ausschneiden fallen Innenflächen von O, A, R oder 8 heraus. StencilScale erkennt jede Insel per BFS und setzt zwei gegenüberliegende Haltestege (2,0–6,0 mm).</p></details><details><summary>Wie groß darf eine Wandschablone maximal sein?</summary><p>Bis zu 6×6 Blätter: ca. 1,67 × 2,41 m auf A3 oder 1,57 × 2,48 m auf Tabloid. Leere Blätter werden automatisch übersprungen.</p></details><details><summary>Verlassen meine Vorlagen jemals mein Gerät?</summary><p>Nein. Kein Konto, keine Server, keine Telemetrie. Dateien bleiben lokal bis Sie selbst drucken oder teilen.</p></details><details><summary>Was zählt als eines der 2 Gratis-Projekte?</summary><p>Der erste PDF-Export eines eigenen Projekts — auch eine komplette 6×6-Wand oder ein L+R-Paar zählt nur als 1 Projekt.</p></details><details><summary>Kann ich aus Procreate importieren?</summary><p>Ja: PNG oder JPG exportieren und öffnen. Auto-Trim misst die echte Motivgröße ab der Tintenkante statt der leeren Leinwand.</p></details>
+</div></section>
+
+<div class="wrap"><aside class="cl-eco" aria-label="Colibri Labs Ecosystem">
+  <div class="cl-eco-top">
+    <div>
+      <span class="cl-eco-kicker">COLIBRI LABS · 100 % OFFLINE-FIRST-ÖKOSYSTEM</span>
+      <h2 class="cl-eco-title">Weitere datenschutzfreundliche Werkzeuge von Colibri Labs</h2>
+    </div>
+    <a class="cl-eco-cta" href="https://blackpirat888.github.io/de/">Alle Colibri Labs Apps entdecken →</a>
+  </div>
+  <div class="cl-eco-grid">
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/CakeStencil/de/">
+      <div><strong>CakeStencil 1:1</strong><span>1:1-Keksschablonen, gebogene Tortentexte, Lambeth-Borten &amp; Backform-Umrechner.</span></div>
+      <b class="cl-eco-tag">Gratis-Web-Studio (0 $) ↗</b>
+    </a>
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/OnSitePair/de/">
+      <div><strong>OnSite Pair</strong><span>Offline Vorher/Nachher-Fotobeweis &amp; signierte SHA-256-PDF-Abnahmeprotokolle.</span></div>
+      <b class="cl-eco-tag">App + Gratis 4:5-Tool ↗</b>
+    </a>
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/de/spoolfit/">
+      <div><strong>SpoolFit 3D</strong><span>Exakter Subset-DP-Druckwarteschlangen-Planer für 3D-Filament-Restspulen.</span></div>
+      <b class="cl-eco-tag">Gratis 3D-Tool (0 $) ↗</b>
+    </a>
+  </div>
+</aside></div>
+</main>
+
+<footer><div class="wrap cols">
+  <div><b>StencilScale 1:1</b> · Colibri Labs · Republik Kasachstan<br><a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></div>
+  <div>
+    <a href="https://apps.apple.com/app/id6849062784" target="_blank" rel="noopener">App Store</a>
+    <a href="../get/index.html?lang=de">Download</a>
+    <a href="./calibration/index.html">Kalibrier-Tool</a>
+    <a href="../legal/index.html?lang=de#privacy">Datenschutz</a>
+    <a href="../legal/index.html?lang=de#terms">Bedingungen</a>
+    <a href="https://blackpirat888.github.io/de/">Alle Apps ↗</a>
+  </div>
+</div></footer>
+<div style="text-align:center;padding:10px 16px 22px;font-size:13px;">
+  <a href="../test-square/index.html?lang=de" style="color:inherit;opacity:0.8;">1-Zoll / 100-mm-Testquadrat-Rechner</a> · <a href="../print-actual-size/index.html?lang=de" style="color:inherit;opacity:0.8;">Anleitung: 3–6 % Druckerschrumpfung beheben</a>
+</div>
+<script>
+(function(){
+"use strict";
+var L={"d1_h": "Tattoo · Thermo", "d2_h": "Auto · Motorrad", "d3_h": "Wand · Graffiti XL", "d4_h": "Werkstatt & Handwerk", "js_mirror": "Spiegelung", "js_prep": "Aufbereitung", "js_hollow": "Hollow-Black: 1,0 mm Wand + 1,5 mm Schraffur", "js_floor": "Linienminimum", "js_sizes": "Größen", "js_paper": "Papier", "js_tat_hint": "Links: Vollfläche überhitzt den Thermokopf. Rechts: dieselbe Fläche nach dem Thermoschutz.", "js_lr": "L + R Paar", "js_mask": "Maske", "js_mask_v": "2,5 mm Stege oder Einweg-Vinyl", "js_marks": "Marken", "js_marks_v": "Mittellinie + X/Y-Nivellierkreuz", "js_grid": "Raster", "js_auto_hint": "Rechte Seite wird gespiegelt. Die App erinnert daran, Ziffern und Schrift auf Seite R zu prüfen.", "js_isl": "Inseln", "js_4n": "4-Nachbarn", "js_specks": "Splitter", "js_br": "Stege", "js_2sup": "2 Stützen ≥ 120°", "js_up6": "bis 6×6 · 1,67 × 2,41 m (A3)", "js_sh0": "Blatt 0, Leer-Skip, ▲ 8 mm", "js_wall_hint": "Derselbe BFS-Autosteg-Algorithmus wie in der App — live im Browser.", "js_toner": "Toner / Bügeleisen → T = 1", "js_scale": "Maßstab", "js_loupe": "4×-Lupe", "js_cut": "Schnittlinie", "js_craft_hint": "Ziehen Sie Fadenkreuz A und B — darüber schwebt live die 4×-Lupe.", "js_w_isl": "Inseln", "js_w_br": "Stege", "js_w_hang": "lose", "js_w_tap": "Steg antippen zum Entfernen, rote Insel antippen zum Wiederherstellen. Rechts: 1,40 × 2,01 m Wand, 5×5 A3, Grau = übersprungene Leerblätter.", "js_w_print": "Druck {P} von 25", "js_ph_doms": ["Tattoo", "Auto", "Wand", "Werkst."], "js_ph_proj": "Projekte", "js_ph_shelf": "Studio-Regal", "js_ph_demo": "Demo · immer gratis", "js_ph_wall": "Wand", "js_ph_sh": "{P} v. 25 Bl.", "js_ph_sheath": "Lederscheide", "js_ph_imp": "Vorlage importieren", "js_ph_cont": "Kontur", "js_ph_ab": "Auto-Stege", "js_ph_w": "Breite", "js_ph_is4": "Inseln: 4 · lose: 0", "js_ph_nx1": "Weiter: 1:1-Größe", "js_ph_sz": "1:1-Größe", "js_ph_wh": "Breite × Höhe", "js_ph_onp": "Auf Papier", "js_ph_onw": "An der Wand", "js_ph_nx2": "Weiter: Papier & Druck", "js_ph_pp": "Papier & Druck", "js_ph_seam": "Nahtversatz", "js_ph_exp": "PDF-Export · {N} S.", "badge_lang": "DE"};
+var D=document.documentElement;
+function $(id){return document.getElementById(id);}
+function store(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+function cssv(n){return getComputedStyle(D).getPropertyValue(n).trim();}
+function syncTheme(){
+  var light=D.classList.contains("light");
+  document.querySelectorAll("#themeSeg button").forEach(function(b){b.setAttribute("aria-pressed",(b.getAttribute("data-theme")==="light")===light?"true":"false");});
+}
+var ts=$("themeSeg");if(ts)ts.addEventListener("click",function(e){var b=e.target.closest("[data-theme]");if(!b)return;D.classList.toggle("light",b.getAttribute("data-theme")==="light");store("ss-theme",D.classList.contains("light")?"light":"dark");syncTheme();renderAll();});
+
+var WU="M106 84 C132 44,188 40,186 88 C184 116,142 118,108 102 Z",WL="M107 108 C140 110,172 132,152 164 C136 186,112 162,105 126 Z",IU="M114 88 C136 60,172 60,172 88 C170 104,142 106,116 98",AN="M103 70 C108 52,118 40,134 34";
+function moth(fill,st,sw,iso){
+  var ex=iso?'<path d="'+IU+'" fill="none" stroke="'+st+'" stroke-width="'+sw*.7+'" stroke-dasharray="'+sw*2.2+' '+sw*1.6+'"/>':"";
+  var h='<path d="'+WU+'" fill="'+fill+'" stroke="'+st+'" stroke-width="'+sw+'"/><path d="'+WL+'" fill="'+fill+'" stroke="'+st+'" stroke-width="'+sw+'"/><path d="'+AN+'" fill="none" stroke="'+st+'" stroke-width="'+sw+'" stroke-linecap="round"/>'+ex;
+  return '<g>'+h+'<g transform="translate(200,0) scale(-1,1)">'+h+'</g><ellipse cx="100" cy="108" rx="7" ry="40" fill="'+(fill==="none"?"none":st)+'" stroke="'+st+'" stroke-width="'+sw+'"/></g>';
+}
+function tattooView(){
+  var p=cssv("--paper"),v=cssv("--violet");
+  return '<svg viewBox="0 0 420 220" width="420"><defs><pattern id="hp" width="5.2" height="5.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5.2" stroke="'+v+'" stroke-width="1.1"/></pattern><clipPath id="hc"><path d="'+WU+'"/><path d="'+WL+'"/><path d="'+WU+'" transform="translate(200,0) scale(-1,1)"/><path d="'+WL+'" transform="translate(200,0) scale(-1,1)"/></clipPath></defs>'+
+    '<g transform="translate(0 10)"><rect width="200" height="200" rx="14" fill="'+p+'"/>'+moth("#111","#111",1.5,false)+'<rect x="126" y="60" width="44" height="44" fill="none" stroke="#F43F5E" stroke-width="2.4" stroke-dasharray="4 3"/><text x="148" y="54" font-size="10" font-weight="800" fill="#F43F5E" text-anchor="middle">5×5 mm · 92%</text></g>'+
+    '<g transform="translate(220 10)"><rect width="200" height="200" rx="14" fill="'+p+'"/><rect width="200" height="200" fill="url(#hp)" clip-path="url(#hc)"/>'+moth("none",v,2,true)+'</g></svg>';
+}
+function autoView(){
+  var p=cssv("--paper"),c=cssv("--cyan"),g=cssv("--gold");
+  var flame='<path d="M10 60 C40 58,60 40,80 44 C70 52,72 58,90 54 C110 46,118 30,140 34 C128 42,130 50,150 48 C168 44,176 36,190 40 C176 56,150 70,120 72 C90 74,60 72,10 70 Z" fill="#13171F"/><path d="M60 64 C80 60,96 62,110 58 C104 64,90 68,66 68 Z" fill="'+p+'"/>';
+  function side(m,l){return '<g transform="translate('+(m?420:0)+' 0) '+(m?"scale(-1,1)":"")+'"><rect x="4" y="4" width="200" height="170" rx="12" fill="'+p+'"/><path d="M22 136 C24 52,88 28,150 34 C188 36,198 64,196 98 C194 130,162 146,112 148 C74 150,38 148,22 136 Z" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-dasharray="4 3"/><g transform="translate(6 34) scale(1.05)">'+flame+'</g><line x1="104" y1="6" x2="104" y2="172" stroke="'+c+'" stroke-width="1.6" stroke-dasharray="6 4"/><line x1="6" y1="90" x2="202" y2="90" stroke="'+c+'" stroke-width="1.3" stroke-dasharray="2 3"/></g><text x="'+(m?314:104)+'" y="160" text-anchor="middle" font-weight="900" font-size="24" fill="#13171F">77</text><rect x="'+(m?378:14)+'" y="12" width="30" height="18" rx="4" fill="#13171F"/><text x="'+(m?393:29)+'" y="25" text-anchor="middle" font-size="12" font-weight="900" fill="'+g+'">'+l+'</text>';}
+  return '<svg viewBox="0 0 420 178" width="420">'+side(false,"L")+side(true,"R")+'</svg>';
+}
+function rasterize(W,H,draw){var c=document.createElement("canvas");c.width=W;c.height=H;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);x.fillStyle="#000";x.strokeStyle="#000";draw(x,W,H);var d=x.getImageData(0,0,W,H).data,b=new Uint8Array(W*H);for(var i=0,j=0;i<b.length;i++,j+=4)b[i]=(d[j]+d[j+1]+d[j+2])<384?1:0;return b;}
+function build(src,W,H,pxmm,wmm,removed){
+  var n=W*H,bin=new Uint8Array(src),lab=new Int32Array(n),q=new Int32Array(n),head=0,tail=0,i,p,x,y;
+  function seed(p){if(bin[p]===0&&lab[p]===0){lab[p]=1;q[tail++]=p;}}
+  function grow(id){while(head<tail){p=q[head++];x=p%W;y=(p/W)|0;if(x>0&&bin[p-1]===0&&lab[p-1]===0){lab[p-1]=id;q[tail++]=p-1;}if(x<W-1&&bin[p+1]===0&&lab[p+1]===0){lab[p+1]=id;q[tail++]=p+1;}if(y>0&&bin[p-W]===0&&lab[p-W]===0){lab[p-W]=id;q[tail++]=p-W;}if(y<H-1&&bin[p+W]===0&&lab[p+W]===0){lab[p+W]=id;q[tail++]=p+W;}}}
+  for(x=0;x<W;x++){seed(x);seed((H-1)*W+x);}for(y=0;y<H;y++){seed(y*W);seed(y*W+W-1);}grow(1);
+  var isl=[],id=2,minPx=2*pxmm*pxmm;
+  for(i=0;i<n;i++){if(bin[i]!==0||lab[i]!==0)continue;head=0;tail=0;var me=id++;lab[i]=me;q[tail++]=i;grow(me);var sx=0,sy=0;for(var k=0;k<tail;k++){sx+=q[k]%W;sy+=(q[k]/W)|0;}if(tail<minPx){for(k=0;k<tail;k++)bin[q[k]]=1;}else isl.push({id:me,n:tail,cx:sx/tail+.5,cy:sy/tail+.5});}
+  var before=Int32Array.from(lab),wpx=Math.max(2,Math.round(wmm*pxmm)),bridges=[];
+  function ray(s,a){var dx=Math.cos(a),dy=Math.sin(a),X=s.cx,Y=s.cy,lx=null,ly=null;for(var t=0;t<W+H;t++){var ix=Math.floor(X),iy=Math.floor(Y);if(ix<0||iy<0||ix>=W||iy>=H)return null;var P=iy*W+ix,Lb=lab[P];if(Lb===s.id){lx=ix;ly=iy;}else if(lx!==null&&bin[P]===0){if(Lb===1)return{x1:lx+.5,y1:ly+.5,x2:ix+.5,y2:iy+.5,a:a,s:s.id,len:Math.hypot(ix-lx,iy-ly)};return null;}X+=dx;Y+=dy;}return null;}
+  function paint(b){var r=wpx/2,vx=b.x2-b.x1,vy=b.y2-b.y1,l2=Math.max(1e-9,vx*vx+vy*vy),ext=1.5/Math.sqrt(l2);for(var Y=Math.max(0,Math.floor(Math.min(b.y1,b.y2)-r-2));Y<=Math.min(H-1,Math.ceil(Math.max(b.y1,b.y2)+r+2));Y++)for(var X=Math.max(0,Math.floor(Math.min(b.x1,b.x2)-r-2));X<=Math.min(W-1,Math.ceil(Math.max(b.x1,b.x2)+r+2));X++){var px=X+.5,py=Y+.5,t=((px-b.x1)*vx+(py-b.y1)*vy)/l2;if(t<-ext||t>1+ext)continue;t=Math.max(0,Math.min(1,t));var qx=b.x1+t*vx,qy=b.y1+t*vy;if((px-qx)*(px-qx)+(py-qy)*(py-qy)<=r*r){bin[Y*W+X]=0;lab[Y*W+X]=1;}}}
+  var pend=isl.slice().sort(function(a,b){return b.n-a.n;});
+  for(var pass=0;pass<4&&pend.length;pass++){var still=[];pend.forEach(function(s){var c=[];for(var k=0;k<16;k++){var b=ray(s,k*Math.PI/8);if(b)c.push(b);}var ch=[];if(c.length){c.sort(function(a,b){return a.len-b.len;});ch.push(c[0]);for(var j=1;j<c.length;j++){var d=Math.abs(c[j].a-c[0].a);d=Math.min(d,2*Math.PI-d);if(d>=2*Math.PI/3-1e-9&&c[j].len<=Math.max(3*c[0].len,c[0].len+30)){ch.push(c[j]);break;}}}
+      ch=ch.filter(function(b){return !removed.some(function(r){return Math.hypot((b.x1+b.x2)/2-r[0],(b.y1+b.y2)/2-r[1])<=6*pxmm;});});
+      if(!ch.length){still.push(s);return;}ch.forEach(function(b){paint(b);bridges.push(b);});for(var k2=0;k2<n;k2++)if(lab[k2]===s.id)lab[k2]=1;});
+    if(still.length===pend.length)break;pend=still;}
+  var done={};bridges.forEach(function(b){done[b.s]=1;});
+  return {bin:bin,before:before,islands:isl,bridges:bridges,hanging:isl.filter(function(s){return !done[s.id];})};
+}
+var WALL={removed:[]};
+function wallView(){
+  return '<div style="width:100%"><canvas id="wallCv" style="width:100%;cursor:pointer"></canvas><div style="display:flex;gap:12px;align-items:center;margin-top:10px"><svg id="wallGrid" viewBox="0 0 150 150" width="150" height="150"></svg><div class="hint" id="wallStat"></div></div></div>';
+}
+function gridSVG(){
+  var uw=289,uh=412,ov=10,cols=5,rows=5,artW=1400,artH=2000,covW=uw+(cols-1)*(uw-ov),covH=uh+(rows-1)*(uh-ov),offX=(covW-artW)/2,offY=(covH-artH)/2;
+  var s=Math.min(146/covW,146/covH),ox=(150-covW*s)/2,oy=(150-covH*s)/2;
+  function ink(x0,y0,x1,y1){for(var t=0;t<=1;t+=0.01){var ax=artW*(0.08+0.84*t),ay=artH*(0.92-0.84*t);if(ax+180>x0&&ax-180<x1&&ay+180>y0&&ay-180<y1)return true;}return false;}
+  var h='<rect x="'+(ox+offX*s)+'" y="'+(oy+offY*s)+'" width="'+(artW*s)+'" height="'+(artH*s)+'" fill="'+cssv("--paper")+'"/>'+
+    '<line x1="'+(ox+(offX+artW*0.08)*s)+'" y1="'+(oy+(offY+artH*0.92)*s)+'" x2="'+(ox+(offX+artW*0.92)*s)+'" y2="'+(oy+(offY+artH*0.08)*s)+'" stroke="#13171F" stroke-width="'+(360*s)+'" stroke-linecap="round"/>';
+  var printed=0;
+  for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){var x0=c*(uw-ov)-offX,y0=r*(uh-ov)-offY,blank=!ink(Math.max(0,x0),Math.max(0,y0),Math.min(artW,x0+uw),Math.min(artH,y0+uh));if(!blank)printed++;
+    var X=ox+c*(uw-ov)*s,Y=oy+r*(uh-ov)*s,w=uw*s,hh=uh*s;
+    h+=blank?'<rect x="'+X+'" y="'+Y+'" width="'+w+'" height="'+hh+'" fill="#6B7280" fill-opacity=".6" stroke="#9AA3B2" stroke-width=".5"/><path d="M'+(X+4)+' '+(Y+4)+' L'+(X+w-4)+' '+(Y+hh-4)+' M'+(X+w-4)+' '+(Y+4)+' L'+(X+4)+' '+(Y+hh-4)+'" stroke="#E5E7EB" stroke-width="1"/>':'<rect x="'+X+'" y="'+Y+'" width="'+w+'" height="'+hh+'" fill="none" stroke="'+cssv("--green")+'" stroke-width=".8"/>';}
+  return {svg:h,printed:printed};
+}
+function drawWall(){
+  var cv=$("wallCv");if(!cv)return;
+  var W=760,H=230,pxmm=2.4;
+  var src=rasterize(W,H,function(x){x.font='900 150px system-ui,"Arial Black",Arial,sans-serif';x.textAlign="center";x.textBaseline="middle";x.fillText("ROAR 8",W/2,H/2+6);});
+  var r=build(src,W,H,pxmm,3.5,WALL.removed);WALL.r=r;WALL.pxmm=pxmm;WALL.W=W;WALL.H=H;
+  cv.width=W;cv.height=H;var ctx=cv.getContext("2d"),im=ctx.createImageData(W,H),d=im.data;
+  var hang={};r.hanging.forEach(function(s){hang[s.id]=1;});
+  for(var i=0,j=0;i<r.bin.length;i++,j+=4){var c=r.bin[i]?[19,23,31]:(hang[r.before[i]]?[244,63,94]:[246,243,235]);d[j]=c[0];d[j+1]=c[1];d[j+2]=c[2];d[j+3]=255;}
+  ctx.putImageData(im,0,0);
+  ctx.strokeStyle="rgba(6,182,212,.55)";ctx.lineCap="round";ctx.lineWidth=12;
+  r.bridges.forEach(function(b){ctx.beginPath();ctx.moveTo(b.x1,b.y1);ctx.lineTo(b.x2,b.y2);ctx.stroke();});
+  var g=$("wallGrid"),G=gridSVG();
+  if(g)g.innerHTML=G.svg;
+  var st=$("wallStat");
+  if(st)st.innerHTML='<span class="badge '+(r.hanging.length?"b-rose":"b-green")+'">'+r.islands.length+' '+L.js_w_isl+' · '+r.bridges.length+' '+L.js_w_br+' · '+r.hanging.length+' '+L.js_w_hang+'</span><br>'+L.js_w_tap+'<br><b class="mono">'+L.js_w_print.replace("{P}",G.printed)+'</b>';
+}
+function craftView(){return '<canvas id="craftCv" width="420" height="240" style="width:100%;touch-action:none;cursor:grab"></canvas>';}
+var CR={a:[120,150],b:[300,100],drag:null};
+function drawCraft(){
+  var cv=$("craftCv");if(!cv)return;var x=cv.getContext("2d"),p=cssv("--paper"),cy=cssv("--cyan"),gd=cssv("--gold");
+  x.fillStyle=p;x.fillRect(0,0,420,240);
+  x.strokeStyle="#13171F";x.lineWidth=2;x.beginPath();x.moveTo(90,30);x.lineTo(330,30);x.lineTo(340,170);x.lineTo(210,225);x.lineTo(80,170);x.closePath();x.stroke();
+  x.setLineDash([4,3]);x.lineWidth=1;x.beginPath();x.moveTo(100,40);x.lineTo(320,40);x.lineTo(328,164);x.lineTo(210,214);x.lineTo(92,164);x.closePath();x.stroke();x.setLineDash([]);
+  for(var i=0;i<8;i++){var hx=110+i*28,hy=56;x.strokeStyle="#13171F";x.beginPath();x.arc(hx,hy,3,0,7);x.stroke();x.strokeStyle=cy;x.beginPath();x.moveTo(hx-7,hy);x.lineTo(hx+7,hy);x.moveTo(hx,hy-7);x.lineTo(hx,hy+7);x.stroke();}
+  x.strokeStyle=gd;x.lineWidth=2;x.setLineDash([6,4]);x.beginPath();x.moveTo(CR.a[0],CR.a[1]);x.lineTo(CR.b[0],CR.b[1]);x.stroke();x.setLineDash([]);
+  [[CR.a,"A"],[CR.b,"B"]].forEach(function(t){x.strokeStyle=cy;x.lineWidth=2;x.beginPath();x.arc(t[0][0],t[0][1],9,0,7);x.moveTo(t[0][0]-16,t[0][1]);x.lineTo(t[0][0]+16,t[0][1]);x.moveTo(t[0][0],t[0][1]-16);x.lineTo(t[0][0],t[0][1]+16);x.stroke();x.fillStyle=cy;x.font="900 15px system-ui";x.fillText(t[1],t[0][0]+12,t[0][1]-12);});
+  if(CR.drag!==null){var pt=CR.drag===0?CR.a:CR.b,Lp=[Math.min(370,Math.max(50,pt[0])),Math.max(50,pt[1]-80)];
+    x.save();x.beginPath();x.arc(Lp[0],Lp[1],44,0,7);x.clip();x.fillStyle="#fff";x.fillRect(Lp[0]-44,Lp[1]-44,88,88);x.translate(Lp[0],Lp[1]);x.scale(4,4);x.translate(-pt[0],-pt[1]);
+    x.strokeStyle="#13171F";x.lineWidth=.5;x.beginPath();x.moveTo(90,30);x.lineTo(330,30);x.lineTo(340,170);x.lineTo(210,225);x.lineTo(80,170);x.closePath();x.stroke();x.restore();
+    x.strokeStyle=gd;x.lineWidth=3;x.beginPath();x.arc(Lp[0],Lp[1],44,0,7);x.stroke();x.strokeStyle=cy;x.lineWidth=1;x.beginPath();x.moveTo(Lp[0]-44,Lp[1]);x.lineTo(Lp[0]+44,Lp[1]);x.moveTo(Lp[0],Lp[1]-44);x.lineTo(Lp[0],Lp[1]+44);x.stroke();}
+  var d=Math.hypot(CR.a[0]-CR.b[0],CR.a[1]-CR.b[1]);
+  var o=$("craftOut");if(o)o.textContent="d = "+d.toFixed(0)+" px · L = 42.0 mm → s = "+(42/d).toFixed(4)+" mm/px";
+}
+function bindCraft(){
+  var cv=$("craftCv");if(!cv)return;
+  function pos(e){var r=cv.getBoundingClientRect();return [(e.clientX-r.left)/r.width*420,(e.clientY-r.top)/r.height*240];}
+  cv.addEventListener("pointerdown",function(e){var p=pos(e),da=Math.hypot(p[0]-CR.a[0],p[1]-CR.a[1]),db=Math.hypot(p[0]-CR.b[0],p[1]-CR.b[1]);if(Math.min(da,db)>40)return;CR.drag=da<=db?0:1;cv.setPointerCapture(e.pointerId);drawCraft();});
+  cv.addEventListener("pointermove",function(e){if(CR.drag===null)return;var p=pos(e);p[0]=Math.max(0,Math.min(420,p[0]));p[1]=Math.max(0,Math.min(240,p[1]));if(CR.drag===0)CR.a=p;else CR.b=p;drawCraft();});
+  function up(){CR.drag=null;drawCraft();}cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+}
+function bindWall(){
+  var cv=$("wallCv");if(!cv)return;
+  cv.addEventListener("click",function(e){var r=cv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*WALL.W,y=(e.clientY-r.top)/r.height*WALL.H,R=WALL.r;if(!R)return;
+    var near=R.bridges.filter(function(b){return Math.hypot((b.x1+b.x2)/2-x,(b.y1+b.y2)/2-y)<=6*WALL.pxmm+6;});
+    if(near.length){WALL.removed.push([(near[0].x1+near[0].x2)/2,(near[0].y1+near[0].y2)/2]);}
+    else{var Lb=R.before[Math.floor(y)*WALL.W+Math.floor(x)];if(Lb>1){var s=R.islands.filter(function(i){return i.id===Lb;})[0];if(s)WALL.removed=WALL.removed.filter(function(p){return Math.hypot(p[0]-s.cx,p[1]-s.cy)>Math.max(60,Math.sqrt(s.n));});}}
+    drawWall();});
+}
+var DOMAIN="wall";
+var PASS={
+ tattoo:function(){return '<h3>'+L.d1_h+'</h3><dl><dt>'+L.js_mirror+'</dt><dd>T = 1 · M = A ⊕ D ⊕ T</dd><dt>'+L.js_prep+'</dt><dd>'+L.js_hollow+'</dd><dt>'+L.js_floor+'</dt><dd>203 dpi ≥ 0.25 mm</dd><dt>'+L.js_sizes+'</dt><dd>40 · 80 · 140 · 220 · 320 mm</dd><dt>'+L.js_paper+'</dt><dd>A4 · Letter · Legal 14"</dd></dl><p class="hint">'+L.js_tat_hint+'</p>';},
+ auto:function(){return '<h3>'+L.d2_h+'</h3><dl><dt>'+L.js_mirror+'</dt><dd>T = 0 · '+L.js_lr+'</dd><dt>'+L.js_mask+'</dt><dd>'+L.js_mask_v+'</dd><dt>'+L.js_marks+'</dt><dd>'+L.js_marks_v+'</dd><dt>'+L.js_sizes+'</dt><dd>150 · 300 · 600 · 900 · 1200 mm</dd><dt>'+L.js_grid+'</dt><dd>1×1 … 4×4 · A3 · Tabloid</dd></dl><p class="hint">'+L.js_auto_hint+'</p>';},
+ wall:function(){return '<h3>'+L.d3_h+'</h3><dl><dt>'+L.js_isl+'</dt><dd>BFS · '+L.js_4n+' · '+L.js_specks+' &lt; 2 mm²</dd><dt>'+L.js_br+'</dt><dd>2.0–6.0 mm · '+L.js_2sup+'</dd><dt>'+L.js_grid+'</dt><dd>'+L.js_up6+'</dd><dt>PDF</dt><dd>'+L.js_sh0+'</dd></dl><p class="hint">'+L.js_wall_hint+'</p>';},
+ craft:function(){return '<h3>'+L.d4_h+'</h3><dl><dt>'+L.js_mirror+'</dt><dd>T = 0 · '+L.js_toner+'</dd><dt>'+L.js_scale+'</dt><dd>A—B · '+L.js_loupe+'</dd><dt>'+L.js_cut+'</dt><dd>0.25 · 0.35 · 0.80 · 1.60 mm</dd><dt>'+L.js_sizes+'</dt><dd>50 · 100 · 200 · 400 mm</dd></dl><p class="mono hint" id="craftOut"></p><p class="hint">'+L.js_craft_hint+'</p>';}
+};
+function renderStand(){
+  var v=$("view"),p=$("passport");
+  document.querySelectorAll("#tabs button").forEach(function(b){b.setAttribute("aria-selected",b.getAttribute("data-d")===DOMAIN?"true":"false");});
+  if(v){v.innerHTML=DOMAIN==="tattoo"?tattooView():DOMAIN==="auto"?autoView():DOMAIN==="wall"?wallView():craftView();}
+  if(p)p.innerHTML=PASS[DOMAIN]();
+  if(DOMAIN==="wall"){drawWall();bindWall();}
+  if(DOMAIN==="craft"){drawCraft();bindCraft();}
+}
+var tabs=$("tabs");if(tabs)tabs.addEventListener("click",function(e){var b=e.target.closest("[data-d]");if(!b)return;DOMAIN=b.getAttribute("data-d");renderStand();});
+
+var STEP=0;
+function phoneHead(title,sub,dom){return '<div class="sb"><span>9:41</span><span>✈ ▮▮</span></div><div class="sh"><div><b>'+title+'</b><div style="color:var(--muted);font-size:11px">'+sub+'</div></div><div class="mini-seg"><span class="on">'+L.badge_lang+'</span><span>2/2</span></div></div>'+(dom?'<div class="dom">'+L.js_ph_doms.map(function(s,i){return '<span class="'+(i===2?"on":"")+'">'+s+'</span>';}).join("")+'</div>':"");}
+function screens(){
+  var P=gridSVG().printed;
+  return [
+    phoneHead(L.js_ph_proj,L.js_ph_shelf,false)+'<div class="sbody"><div class="mcard">🖨 Canon · AirPrint · <span class="mono" style="color:var(--gold)">kx 1.012 ky 0.996</span></div><div class="mcard"><b>SPECIMEN</b><br><span style="color:var(--muted)">'+L.js_ph_demo+'</span></div><div class="mcard"><b>ROAR · '+L.js_ph_wall+'</b><br><span class="mono" style="color:var(--gold)">1400.0 × 2000.0 mm</span><br><span style="color:var(--green)">5×5 A3 · '+L.js_ph_sh.replace("{P}",P)+'</span></div><div class="mcard"><b>'+L.js_ph_sheath+'</b><br><span class="mono" style="color:var(--gold)">92.0 × 260.0 mm</span></div></div><div class="scta">＋ '+L.js_ph_imp+'</div>',
+    phoneHead(L.js_ph_cont,"ROAR",true)+'<div class="sbody"><div class="mcard" style="padding:4px"><canvas id="tourCv" width="270" height="120" style="width:100%;border-radius:10px"></canvas></div><div class="mcard">'+L.js_ph_ab+' <b style="float:right;color:var(--green)">●</b><br>'+L.js_ph_w+' <span class="mono" style="float:right;color:var(--gold)">3.5 mm</span></div><div class="mcard" style="border-color:var(--green);color:var(--green)">'+L.js_ph_is4+'</div></div><div class="scta">'+L.js_ph_nx1+' →</div>',
+    phoneHead(L.js_ph_sz,"ROAR",true)+'<div class="sbody"><div class="mcard"><span style="color:var(--muted)">'+L.js_ph_wh+'</span><br><b class="mono" style="font-size:16px;color:var(--gold)">1400.0 × 2000.0 mm</b></div><div class="mcard" style="display:flex;justify-content:space-around;text-align:center"><div><span style="color:var(--muted);font-size:10px">'+L.js_ph_onp+'</span><br><b style="font-size:26px;color:var(--violet)">F →</b></div><div style="align-self:center;color:var(--gold)">⇄</div><div><span style="color:var(--muted);font-size:10px">'+L.js_ph_onw+'</span><br><b style="font-size:26px">F →</b></div></div><div class="mcard mono">M = 0 ⊕ 0 ⊕ 0 = 0</div><div class="mcard">500 · 1000 · 1500 · <b style="color:var(--gold)">2000</b> · 2500</div></div><div class="scta">'+L.js_ph_nx2+' →</div>',
+    phoneHead(L.js_ph_pp,"ROAR",true)+'<div class="sbody"><div class="mcard" style="display:flex;justify-content:center"><svg id="tourGrid" viewBox="0 0 150 150" width="170" height="170"></svg></div><div class="mcard mono" style="color:var(--gold)">5×5 A3 · '+L.js_w_print.replace("{P}",P)+' · 120 dpi</div><div class="mcard">'+L.js_ph_seam+' X <span class="mono" style="float:right">+1.5 mm</span></div></div><div class="scta">⎙ '+L.js_ph_exp.replace("{N}",P+1)+'</div>'
+  ];
+}
+function renderTour(){
+  var ph=$("phone");if(!ph)return;
+  ph.innerHTML=screens()[STEP];
+  document.querySelectorAll("#steps button").forEach(function(b){b.setAttribute("aria-selected",+b.getAttribute("data-s")===STEP?"true":"false");});
+  var tc=$("tourCv");if(tc){var W=270,H=120,src=rasterize(W,H,function(x){x.font='900 76px system-ui,"Arial Black",Arial';x.textAlign="center";x.textBaseline="middle";x.fillText("ROAR",W/2,H/2+4);}),r=build(src,W,H,1.0,3.5,[]),c=tc.getContext("2d"),im=c.createImageData(W,H);
+    for(var i=0,j=0;i<r.bin.length;i++,j+=4){var v=r.bin[i]?[19,23,31]:[246,243,235];im.data[j]=v[0];im.data[j+1]=v[1];im.data[j+2]=v[2];im.data[j+3]=255;}c.putImageData(im,0,0);}
+  var tg=$("tourGrid");if(tg)tg.innerHTML=gridSVG().svg;
+}
+var steps=$("steps");if(steps)steps.addEventListener("click",function(e){var b=e.target.closest("[data-s]");if(!b)return;STEP=+b.getAttribute("data-s");renderTour();});
+function renderAll(){renderStand();renderTour();}
+syncTheme();renderAll();
+})();
+</script>
+</body>
+</html>
